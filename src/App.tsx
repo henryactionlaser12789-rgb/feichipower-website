@@ -1567,6 +1567,18 @@ function Seo({
   schema?: object;
 }) {
   const location = useLocation();
+  // 预渲染（SSR）时把 head 数据暂存到全局供构建脚本读取；浏览器端仍由下方 useEffect 操作 DOM
+  if (typeof document === 'undefined') {
+    const ssrPath = location.pathname.startsWith('/') ? location.pathname : `/${location.pathname}`;
+    (globalThis as { __SSR_HEAD__?: unknown }).__SSR_HEAD__ = {
+      locale,
+      title,
+      description,
+      schema: schema ?? null,
+      pathname: ssrPath,
+    };
+  }
+
   useEffect(() => {
     const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
     const canonicalOrigin = isLocal ? window.location.origin : 'https://www.feichipower.com';
@@ -9356,6 +9368,26 @@ function RoutedContact() {
   );
 }
 
+// 路由表独立导出，供浏览器端 BrowserRouter 与预渲染脚本（MemoryRouter）共用
+export function AppRoutes() {
+  return (
+    <Routes>
+      <Route path="/" element={<Navigate to="/en/" replace />} />
+      <Route path="/:locale" element={<RoutedHome />} />
+      <Route path="/:locale/" element={<RoutedHome />} />
+      <Route path="/:locale/products" element={<RoutedProducts />} />
+      <Route path="/:locale/products/:slug" element={<RoutedProductDetail />} />
+      <Route path="/:locale/industries" element={<RoutedIndustries />} />
+      <Route path="/:locale/industries/:slug" element={<RoutedIndustryDetail />} />
+      <Route path="/:locale/cases" element={<RoutedCases />} />
+      <Route path="/:locale/resources" element={<RoutedResources />} />
+      <Route path="/:locale/about" element={<RoutedAbout />} />
+      <Route path="/:locale/contact" element={<RoutedContact />} />
+      <Route path="*" element={<Navigate to="/en/" replace />} />
+    </Routes>
+  );
+}
+
 export default function App() {
   const isLocalFileProtocol = typeof window !== 'undefined' && window.location.protocol === 'file:';
 
@@ -9372,20 +9404,7 @@ export default function App() {
   return (
     <ErrorBoundary>
       <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Navigate to="/en/" replace />} />
-          <Route path="/:locale" element={<RoutedHome />} />
-          <Route path="/:locale/" element={<RoutedHome />} />
-          <Route path="/:locale/products" element={<RoutedProducts />} />
-          <Route path="/:locale/products/:slug" element={<RoutedProductDetail />} />
-          <Route path="/:locale/industries" element={<RoutedIndustries />} />
-          <Route path="/:locale/industries/:slug" element={<RoutedIndustryDetail />} />
-          <Route path="/:locale/cases" element={<RoutedCases />} />
-          <Route path="/:locale/resources" element={<RoutedResources />} />
-          <Route path="/:locale/about" element={<RoutedAbout />} />
-          <Route path="/:locale/contact" element={<RoutedContact />} />
-          <Route path="*" element={<Navigate to="/en/" replace />} />
-        </Routes>
+        <AppRoutes />
       </BrowserRouter>
     </ErrorBoundary>
   );
