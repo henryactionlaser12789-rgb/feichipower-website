@@ -10,6 +10,8 @@ export default defineConfig({
     preserveSymlinks: true,
     alias: {
       '@': path.resolve(__dirname, './src'),
+      // Node SSR/预渲染时直接用 ESM 构建（该包 node 条件默认指向 CJS）
+      'react-router-dom': path.resolve(__dirname, 'node_modules/react-router-dom/dist/index.mjs'),
     },
   },
   build: {

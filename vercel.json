@@ -1,0 +1,634 @@
+{
+ "$schema": "https://openapi.vercel.sh/vercel.json",
+ "framework": "vite",
+ "buildCommand": "npm run build",
+ "outputDirectory": "dist",
+ "redirects": [
+  {
+   "source": "/en",
+   "destination": "/en/",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/contact",
+   "destination": "/en/contact/",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/industries/commercial-buildings/",
+   "destination": "/en/industries/commercial-buildings",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/industries/industrial-manufacturing/",
+   "destination": "/en/industries/industrial-manufacturing",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/industries/petrochemical/",
+   "destination": "/en/industries/petrochemical",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/industries/ports-airports/",
+   "destination": "/en/industries/ports-airports",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/industries/rail-transit/",
+   "destination": "/en/industries/rail-transit",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/industries/renewable-energy/",
+   "destination": "/en/industries/renewable-energy",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/products",
+   "destination": "/en/products/",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/products/blokset-switchgear/",
+   "destination": "/en/products/blokset-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/products/box-substation/",
+   "destination": "/en/products/box-substation",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/products/distribution-boxes/",
+   "destination": "/en/products/distribution-boxes",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/products/dry-type-transformers/",
+   "destination": "/en/products/dry-type-transformers",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/products/mdmax-digital-switchgear/",
+   "destination": "/en/products/mdmax-digital-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/products/mv-lv-switchgear/",
+   "destination": "/en/products/mv-lv-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/products/oil-immersed-transformers/",
+   "destination": "/en/products/oil-immersed-transformers",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/products/prefabricated-cabins/",
+   "destination": "/en/products/prefabricated-cabins",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/products/psa-nitrogen-generator/",
+   "destination": "/en/products/psa-nitrogen-generator",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/products/solid-thermal-storage/",
+   "destination": "/en/products/solid-thermal-storage",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/products/svg-statcom",
+   "destination": "/en/products/",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/products/unisafe-switchgear/",
+   "destination": "/en/products/unisafe-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources",
+   "destination": "/en/resources/",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/10kv-35kv-harmonic-passive-active-filter-apf-svg-hybrid-guide/",
+   "destination": "/en/resources/10kv-35kv-harmonic-passive-active-filter-apf-svg-hybrid-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/10kv-35kv-heavy-duty-surge-arrester-substation-overvoltage-insulation-coordination-guide/",
+   "destination": "/en/resources/10kv-35kv-heavy-duty-surge-arrester-substation-overvoltage-insulation-coordination-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/10kv-35kv-intelligent-magnetic-solid-state-soft-starter-guide/",
+   "destination": "/en/resources/10kv-35kv-intelligent-magnetic-solid-state-soft-starter-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/10kv-35kv-neutral-grounding-resistor-arc-suppression-coil-guide/",
+   "destination": "/en/resources/10kv-35kv-neutral-grounding-resistor-arc-suppression-coil-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/10kv-35kv-series-parallel-reactors-fault-current-limiter-guide/",
+   "destination": "/en/resources/10kv-35kv-series-parallel-reactors-fault-current-limiter-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/110kv-220kv-gas-insulated-transmission-lines-gil-vs-xlpe-guide/",
+   "destination": "/en/resources/110kv-220kv-gas-insulated-transmission-lines-gil-vs-xlpe-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/110kv-220kv-optical-electronic-current-voltage-transformer-guide/",
+   "destination": "/en/resources/110kv-220kv-optical-electronic-current-voltage-transformer-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide/",
+   "destination": "/en/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide/",
+   "destination": "/en/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/35kv-110kv-prefabricated-mobile-substation-trailer-skid-guide/",
+   "destination": "/en/resources/35kv-110kv-prefabricated-mobile-substation-trailer-skid-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/35kv-220kv-high-voltage-cable-accessories-gis-termination-stress-cone-guide/",
+   "destination": "/en/resources/35kv-220kv-high-voltage-cable-accessories-gis-termination-stress-cone-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide/",
+   "destination": "/en/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/metal-clad-arc-resistant-switchgear-and-ultrafast-optical-protection-guide/",
+   "destination": "/en/resources/metal-clad-arc-resistant-switchgear-and-ultrafast-optical-protection-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/mining-explosion-proof-mobile-substation-and-underground-distribution-guide/",
+   "destination": "/en/resources/mining-explosion-proof-mobile-substation-and-underground-distribution-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide/",
+   "destination": "/en/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/mobile-modular-digital-substation-35kv-110kv-mmps-engineering-guide/",
+   "destination": "/en/resources/mobile-modular-digital-substation-35kv-110kv-mmps-engineering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/neutral-grounding-resistor-and-arc-suppression-coil-design-guide/",
+   "destination": "/en/resources/neutral-grounding-resistor-and-arc-suppression-coil-design-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide/",
+   "destination": "/en/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide/",
+   "destination": "/en/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/sf6-free-clean-air-and-solid-insulated-switchgear-engineering-guide/",
+   "destination": "/en/resources/sf6-free-clean-air-and-solid-insulated-switchgear-engineering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/smart-vacuum-recloser-and-overhead-distribution-automation-guide/",
+   "destination": "/en/resources/smart-vacuum-recloser-and-overhead-distribution-automation-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/resources/utility-scale-solar-pv-and-bess-1500v-mv-skid-substation-guide/",
+   "destination": "/en/resources/utility-scale-solar-pv-and-bess-1500v-mv-skid-substation-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/es",
+   "destination": "/es/",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/products/blokset-switchgear/",
+   "destination": "/es/products/blokset-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/products/mdmax-digital-switchgear/",
+   "destination": "/es/products/mdmax-digital-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/products/solid-thermal-storage/",
+   "destination": "/es/products/solid-thermal-storage",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/products/unisafe-switchgear/",
+   "destination": "/es/products/unisafe-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide/",
+   "destination": "/es/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide/",
+   "destination": "/es/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide/",
+   "destination": "/es/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide/",
+   "destination": "/es/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide/",
+   "destination": "/es/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide/",
+   "destination": "/es/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja",
+   "destination": "/ja/",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/products/blokset-switchgear/",
+   "destination": "/ja/products/blokset-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/products/mdmax-digital-switchgear/",
+   "destination": "/ja/products/mdmax-digital-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/products/solid-thermal-storage/",
+   "destination": "/ja/products/solid-thermal-storage",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/products/unisafe-switchgear/",
+   "destination": "/ja/products/unisafe-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide/",
+   "destination": "/ja/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide/",
+   "destination": "/ja/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide/",
+   "destination": "/ja/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide/",
+   "destination": "/ja/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide/",
+   "destination": "/ja/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide/",
+   "destination": "/ja/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru",
+   "destination": "/ru/",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/contact",
+   "destination": "/ru/contact/",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/products",
+   "destination": "/ru/products/",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/products/blokset-switchgear/",
+   "destination": "/ru/products/blokset-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/products/box-substation/",
+   "destination": "/ru/products/box-substation",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/products/distribution-boxes/",
+   "destination": "/ru/products/distribution-boxes",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/products/dry-type-transformers/",
+   "destination": "/ru/products/dry-type-transformers",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/products/mdmax-digital-switchgear/",
+   "destination": "/ru/products/mdmax-digital-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/products/mv-lv-switchgear/",
+   "destination": "/ru/products/mv-lv-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/products/oil-immersed-transformers/",
+   "destination": "/ru/products/oil-immersed-transformers",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/products/prefabricated-cabins/",
+   "destination": "/ru/products/prefabricated-cabins",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/products/psa-nitrogen-generator/",
+   "destination": "/ru/products/psa-nitrogen-generator",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/products/solid-thermal-storage/",
+   "destination": "/ru/products/solid-thermal-storage",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/products/svg-statcom",
+   "destination": "/ru/products/",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/products/unisafe-switchgear/",
+   "destination": "/ru/products/unisafe-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources",
+   "destination": "/ru/resources/",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/10kv-35kv-harmonic-passive-active-filter-apf-svg-hybrid-guide/",
+   "destination": "/ru/resources/10kv-35kv-harmonic-passive-active-filter-apf-svg-hybrid-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/10kv-35kv-heavy-duty-surge-arrester-substation-overvoltage-insulation-coordination-guide/",
+   "destination": "/ru/resources/10kv-35kv-heavy-duty-surge-arrester-substation-overvoltage-insulation-coordination-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/10kv-35kv-intelligent-magnetic-solid-state-soft-starter-guide/",
+   "destination": "/ru/resources/10kv-35kv-intelligent-magnetic-solid-state-soft-starter-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/10kv-35kv-neutral-grounding-resistor-arc-suppression-coil-guide/",
+   "destination": "/ru/resources/10kv-35kv-neutral-grounding-resistor-arc-suppression-coil-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/10kv-35kv-series-parallel-reactors-fault-current-limiter-guide/",
+   "destination": "/ru/resources/10kv-35kv-series-parallel-reactors-fault-current-limiter-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/110kv-220kv-gas-insulated-transmission-lines-gil-vs-xlpe-guide/",
+   "destination": "/ru/resources/110kv-220kv-gas-insulated-transmission-lines-gil-vs-xlpe-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/110kv-220kv-optical-electronic-current-voltage-transformer-guide/",
+   "destination": "/ru/resources/110kv-220kv-optical-electronic-current-voltage-transformer-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide/",
+   "destination": "/ru/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide/",
+   "destination": "/ru/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/35kv-110kv-prefabricated-mobile-substation-trailer-skid-guide/",
+   "destination": "/ru/resources/35kv-110kv-prefabricated-mobile-substation-trailer-skid-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/35kv-220kv-high-voltage-cable-accessories-gis-termination-stress-cone-guide/",
+   "destination": "/ru/resources/35kv-220kv-high-voltage-cable-accessories-gis-termination-stress-cone-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide/",
+   "destination": "/ru/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/metal-clad-arc-resistant-switchgear-and-ultrafast-optical-protection-guide/",
+   "destination": "/ru/resources/metal-clad-arc-resistant-switchgear-and-ultrafast-optical-protection-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/mining-explosion-proof-mobile-substation-and-underground-distribution-guide/",
+   "destination": "/ru/resources/mining-explosion-proof-mobile-substation-and-underground-distribution-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide/",
+   "destination": "/ru/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/mobile-modular-digital-substation-35kv-110kv-mmps-engineering-guide/",
+   "destination": "/ru/resources/mobile-modular-digital-substation-35kv-110kv-mmps-engineering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/neutral-grounding-resistor-and-arc-suppression-coil-design-guide/",
+   "destination": "/ru/resources/neutral-grounding-resistor-and-arc-suppression-coil-design-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide/",
+   "destination": "/ru/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide/",
+   "destination": "/ru/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/sf6-free-clean-air-and-solid-insulated-switchgear-engineering-guide/",
+   "destination": "/ru/resources/sf6-free-clean-air-and-solid-insulated-switchgear-engineering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/smart-vacuum-recloser-and-overhead-distribution-automation-guide/",
+   "destination": "/ru/resources/smart-vacuum-recloser-and-overhead-distribution-automation-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/resources/utility-scale-solar-pv-and-bess-1500v-mv-skid-substation-guide/",
+   "destination": "/ru/resources/utility-scale-solar-pv-and-bess-1500v-mv-skid-substation-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh",
+   "destination": "/zh/",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/products/blokset-switchgear/",
+   "destination": "/zh/products/blokset-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/products/mdmax-digital-switchgear/",
+   "destination": "/zh/products/mdmax-digital-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/products/solid-thermal-storage/",
+   "destination": "/zh/products/solid-thermal-storage",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/products/unisafe-switchgear/",
+   "destination": "/zh/products/unisafe-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources/10kv-35kv-harmonic-passive-active-filter-apf-svg-hybrid-guide/",
+   "destination": "/zh/resources/10kv-35kv-harmonic-passive-active-filter-apf-svg-hybrid-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources/10kv-35kv-heavy-duty-surge-arrester-substation-overvoltage-insulation-coordination-guide/",
+   "destination": "/zh/resources/10kv-35kv-heavy-duty-surge-arrester-substation-overvoltage-insulation-coordination-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources/10kv-35kv-intelligent-magnetic-solid-state-soft-starter-guide/",
+   "destination": "/zh/resources/10kv-35kv-intelligent-magnetic-solid-state-soft-starter-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources/10kv-35kv-neutral-grounding-resistor-arc-suppression-coil-guide/",
+   "destination": "/zh/resources/10kv-35kv-neutral-grounding-resistor-arc-suppression-coil-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources/10kv-35kv-series-parallel-reactors-fault-current-limiter-guide/",
+   "destination": "/zh/resources/10kv-35kv-series-parallel-reactors-fault-current-limiter-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources/110kv-220kv-gas-insulated-transmission-lines-gil-vs-xlpe-guide/",
+   "destination": "/zh/resources/110kv-220kv-gas-insulated-transmission-lines-gil-vs-xlpe-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources/110kv-220kv-optical-electronic-current-voltage-transformer-guide/",
+   "destination": "/zh/resources/110kv-220kv-optical-electronic-current-voltage-transformer-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide/",
+   "destination": "/zh/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide/",
+   "destination": "/zh/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources/35kv-110kv-prefabricated-mobile-substation-trailer-skid-guide/",
+   "destination": "/zh/resources/35kv-110kv-prefabricated-mobile-substation-trailer-skid-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources/35kv-220kv-high-voltage-cable-accessories-gis-termination-stress-cone-guide/",
+   "destination": "/zh/resources/35kv-220kv-high-voltage-cable-accessories-gis-termination-stress-cone-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide/",
+   "destination": "/zh/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide/",
+   "destination": "/zh/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide/",
+   "destination": "/zh/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide/",
+   "destination": "/zh/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide",
+   "statusCode": 301
+  }
+ ],
+ "rewrites": [
+  {
+   "source": "/((?!assets/|images/|downloads/).*)",
+   "destination": "/index.html"
+  }
+ ]
+}
