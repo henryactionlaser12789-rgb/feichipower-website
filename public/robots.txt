@@ -41,5 +41,5 @@ Allow: /
 
 # LLM Machine Readable Index
 # https://llmstxt.org specification
-Sitemap: https://feichipower.com/sitemap.xml
-# LLMs.txt Context: https://feichipower.com/llms.txt
+Sitemap: https://www.feichipower.com/sitemap.xml
+# LLMs.txt Context: https://www.feichipower.com/llms.txt

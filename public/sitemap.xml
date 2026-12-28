@@ -2,31 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <!-- Core Main Navigation Pages (English - Global Main) -->
   <url>
-    <loc>https://feichipower.com/en/</loc>
+    <loc>https://www.feichipower.com/en/</loc>
     <lastmod>2026-10-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://feichipower.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://feichipower.com/zh/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://feichipower.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://feichipower.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://feichipower.com/ru/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://feichipower.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.feichipower.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.feichipower.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.feichipower.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.feichipower.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.feichipower.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.feichipower.com/en/"/>
   </url>
   <url>
-    <loc>https://feichipower.com/en/products/</loc>
+    <loc>https://www.feichipower.com/en/products/</loc>
     <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://feichipower.com/en/resources/</loc>
+    <loc>https://www.feichipower.com/en/resources/</loc>
     <lastmod>2026-10-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://feichipower.com/en/contact/</loc>
+    <loc>https://www.feichipower.com/en/contact/</loc>
     <lastmod>2026-10-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -34,169 +34,282 @@
 
   <!-- Core Product Line Pages -->
   <url>
-    <loc>https://feichipower.com/en/products/box-substation</loc>
+    <loc>https://www.feichipower.com/en/products/box-substation</loc>
     <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://feichipower.com/en/products/mv-lv-switchgear</loc>
+    <loc>https://www.feichipower.com/en/products/mv-lv-switchgear</loc>
     <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://feichipower.com/en/products/prefabricated-cabins</loc>
+    <loc>https://www.feichipower.com/en/products/prefabricated-cabins</loc>
     <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://feichipower.com/en/products/dry-type-transformers</loc>
+    <loc>https://www.feichipower.com/en/products/dry-type-transformers</loc>
     <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://feichipower.com/en/products/oil-immersed-transformers</loc>
+    <loc>https://www.feichipower.com/en/products/oil-immersed-transformers</loc>
     <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://feichipower.com/en/products/distribution-boxes</loc>
+    <loc>https://www.feichipower.com/en/products/distribution-boxes</loc>
     <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://feichipower.com/en/products/psa-nitrogen-generator</loc>
-    <lastmod>2026-10-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
-    <loc>https://feichipower.com/en/products/svg-statcom</loc>
+    <loc>https://www.feichipower.com/en/products/psa-nitrogen-generator</loc>
     <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
 
   <!-- Industry Solutions -->
-  <url><loc>https://feichipower.com/en/industries/renewable-energy</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
-  <url><loc>https://feichipower.com/en/industries/rail-transit</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
-  <url><loc>https://feichipower.com/en/industries/industrial-manufacturing</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
-  <url><loc>https://feichipower.com/en/industries/commercial-buildings</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
-  <url><loc>https://feichipower.com/en/industries/petrochemical</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
-  <url><loc>https://feichipower.com/en/industries/ports-airports</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
+  <url><loc>https://www.feichipower.com/en/industries/renewable-energy</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
+  <url><loc>https://www.feichipower.com/en/industries/rail-transit</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
+  <url><loc>https://www.feichipower.com/en/industries/industrial-manufacturing</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
+  <url><loc>https://www.feichipower.com/en/industries/commercial-buildings</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
+  <url><loc>https://www.feichipower.com/en/industries/petrochemical</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
+  <url><loc>https://www.feichipower.com/en/industries/ports-airports</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
 
   <!-- Russian & CIS Market Pages (Yandex & Google RU High Priority SEO) -->
   <url>
-    <loc>https://feichipower.com/ru/</loc>
+    <loc>https://www.feichipower.com/ru/</loc>
     <lastmod>2026-10-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://feichipower.com/ru/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://feichipower.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.feichipower.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.feichipower.com/en/"/>
   </url>
-  <url><loc>https://feichipower.com/ru/products/</loc><lastmod>2026-10-29</lastmod><priority>0.9</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ru/products/box-substation</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ru/products/mv-lv-switchgear</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ru/products/prefabricated-cabins</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ru/products/dry-type-transformers</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ru/products/oil-immersed-transformers</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ru/products/distribution-boxes</loc><lastmod>2026-10-29</lastmod><priority>0.9</priority></url>
-  <url><loc>https://feichipower.com/ru/products/psa-nitrogen-generator</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ru/products/svg-statcom</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ru/contact/</loc><lastmod>2026-10-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.feichipower.com/ru/products/</loc><lastmod>2026-10-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ru/products/box-substation</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ru/products/mv-lv-switchgear</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ru/products/prefabricated-cabins</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ru/products/dry-type-transformers</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ru/products/oil-immersed-transformers</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ru/products/distribution-boxes</loc><lastmod>2026-10-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.feichipower.com/ru/products/psa-nitrogen-generator</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ru/contact/</loc><lastmod>2026-10-29</lastmod><priority>0.9</priority></url>
 
   <!-- Technical Whitepapers Direct Indexing (English & Russian & Multi-language) -->
-  <url><loc>https://feichipower.com/en/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide</loc><lastmod>2026-11-04</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide</loc><lastmod>2026-11-04</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/zh/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide</loc><lastmod>2026-11-04</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ja/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide</loc><lastmod>2026-11-04</lastmod><priority>0.90</priority></url>
-  <url><loc>https://feichipower.com/es/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide</loc><lastmod>2026-11-04</lastmod><priority>0.90</priority></url>
-  <url><loc>https://feichipower.com/en/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide</loc><lastmod>2026-11-05</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide</loc><lastmod>2026-11-05</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/zh/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide</loc><lastmod>2026-11-05</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ja/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide</loc><lastmod>2026-11-05</lastmod><priority>0.90</priority></url>
-  <url><loc>https://feichipower.com/es/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide</loc><lastmod>2026-11-05</lastmod><priority>0.90</priority></url>
-  <url><loc>https://feichipower.com/en/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/zh/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide</loc><lastmod>2026-11-03</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ja/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
-  <url><loc>https://feichipower.com/es/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
-  <url><loc>https://feichipower.com/en/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/zh/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ja/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
-  <url><loc>https://feichipower.com/es/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
-  <url><loc>https://feichipower.com/en/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/zh/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ja/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
-  <url><loc>https://feichipower.com/es/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
-  <url><loc>https://feichipower.com/en/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/zh/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ja/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
-  <url><loc>https://feichipower.com/es/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
-  <url><loc>https://feichipower.com/en/resources/metal-clad-arc-resistant-switchgear-and-ultrafast-optical-protection-guide</loc><lastmod>2026-10-30</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/metal-clad-arc-resistant-switchgear-and-ultrafast-optical-protection-guide</loc><lastmod>2026-10-30</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/en/resources/mobile-modular-digital-substation-35kv-110kv-mmps-engineering-guide</loc><lastmod>2026-10-30</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/mobile-modular-digital-substation-35kv-110kv-mmps-engineering-guide</loc><lastmod>2026-10-30</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/en/resources/smart-vacuum-recloser-and-overhead-distribution-automation-guide</loc><lastmod>2026-10-30</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/smart-vacuum-recloser-and-overhead-distribution-automation-guide</loc><lastmod>2026-10-30</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/en/resources/sf6-free-clean-air-and-solid-insulated-switchgear-engineering-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/sf6-free-clean-air-and-solid-insulated-switchgear-engineering-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/en/resources/utility-scale-solar-pv-and-bess-1500v-mv-skid-substation-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/utility-scale-solar-pv-and-bess-1500v-mv-skid-substation-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/en/resources/neutral-grounding-resistor-and-arc-suppression-coil-design-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/neutral-grounding-resistor-and-arc-suppression-coil-design-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/en/resources/mining-explosion-proof-mobile-substation-and-underground-distribution-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/mining-explosion-proof-mobile-substation-and-underground-distribution-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide</loc><lastmod>2026-11-04</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide</loc><lastmod>2026-11-04</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/zh/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide</loc><lastmod>2026-11-04</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ja/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide</loc><lastmod>2026-11-04</lastmod><priority>0.90</priority></url>
+  <url><loc>https://www.feichipower.com/es/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide</loc><lastmod>2026-11-04</lastmod><priority>0.90</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide</loc><lastmod>2026-11-05</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide</loc><lastmod>2026-11-05</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/zh/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide</loc><lastmod>2026-11-05</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ja/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide</loc><lastmod>2026-11-05</lastmod><priority>0.90</priority></url>
+  <url><loc>https://www.feichipower.com/es/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide</loc><lastmod>2026-11-05</lastmod><priority>0.90</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/zh/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide</loc><lastmod>2026-11-03</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ja/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
+  <url><loc>https://www.feichipower.com/es/resources/mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/zh/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ja/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
+  <url><loc>https://www.feichipower.com/es/resources/high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/zh/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ja/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
+  <url><loc>https://www.feichipower.com/es/resources/110kv-220kv-power-transformer-and-autotransformer-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/zh/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ja/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
+  <url><loc>https://www.feichipower.com/es/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide</loc><lastmod>2026-11-03</lastmod><priority>0.90</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/metal-clad-arc-resistant-switchgear-and-ultrafast-optical-protection-guide</loc><lastmod>2026-10-30</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/metal-clad-arc-resistant-switchgear-and-ultrafast-optical-protection-guide</loc><lastmod>2026-10-30</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/mobile-modular-digital-substation-35kv-110kv-mmps-engineering-guide</loc><lastmod>2026-10-30</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/mobile-modular-digital-substation-35kv-110kv-mmps-engineering-guide</loc><lastmod>2026-10-30</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/smart-vacuum-recloser-and-overhead-distribution-automation-guide</loc><lastmod>2026-10-30</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/smart-vacuum-recloser-and-overhead-distribution-automation-guide</loc><lastmod>2026-10-30</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/sf6-free-clean-air-and-solid-insulated-switchgear-engineering-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/sf6-free-clean-air-and-solid-insulated-switchgear-engineering-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/utility-scale-solar-pv-and-bess-1500v-mv-skid-substation-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/utility-scale-solar-pv-and-bess-1500v-mv-skid-substation-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/neutral-grounding-resistor-and-arc-suppression-coil-design-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/neutral-grounding-resistor-and-arc-suppression-coil-design-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/mining-explosion-proof-mobile-substation-and-underground-distribution-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/mining-explosion-proof-mobile-substation-and-underground-distribution-guide</loc><lastmod>2026-10-29</lastmod><priority>0.95</priority></url>
 
   <!-- Week 31-38 Technical Whitepapers & Sizing Engines -->
-  <url><loc>https://feichipower.com/en/resources/110kv-220kv-optical-electronic-current-voltage-transformer-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/110kv-220kv-optical-electronic-current-voltage-transformer-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/zh/resources/110kv-220kv-optical-electronic-current-voltage-transformer-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/110kv-220kv-optical-electronic-current-voltage-transformer-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/110kv-220kv-optical-electronic-current-voltage-transformer-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/zh/resources/110kv-220kv-optical-electronic-current-voltage-transformer-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
 
-  <url><loc>https://feichipower.com/en/resources/35kv-110kv-prefabricated-mobile-substation-trailer-skid-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/35kv-110kv-prefabricated-mobile-substation-trailer-skid-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/zh/resources/35kv-110kv-prefabricated-mobile-substation-trailer-skid-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/35kv-110kv-prefabricated-mobile-substation-trailer-skid-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/35kv-110kv-prefabricated-mobile-substation-trailer-skid-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/zh/resources/35kv-110kv-prefabricated-mobile-substation-trailer-skid-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
 
-  <url><loc>https://feichipower.com/en/resources/10kv-35kv-harmonic-passive-active-filter-apf-svg-hybrid-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/10kv-35kv-harmonic-passive-active-filter-apf-svg-hybrid-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/zh/resources/10kv-35kv-harmonic-passive-active-filter-apf-svg-hybrid-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/10kv-35kv-harmonic-passive-active-filter-apf-svg-hybrid-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/10kv-35kv-harmonic-passive-active-filter-apf-svg-hybrid-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/zh/resources/10kv-35kv-harmonic-passive-active-filter-apf-svg-hybrid-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
 
-  <url><loc>https://feichipower.com/en/resources/110kv-220kv-gas-insulated-transmission-lines-gil-vs-xlpe-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/110kv-220kv-gas-insulated-transmission-lines-gil-vs-xlpe-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/zh/resources/110kv-220kv-gas-insulated-transmission-lines-gil-vs-xlpe-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/110kv-220kv-gas-insulated-transmission-lines-gil-vs-xlpe-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/110kv-220kv-gas-insulated-transmission-lines-gil-vs-xlpe-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/zh/resources/110kv-220kv-gas-insulated-transmission-lines-gil-vs-xlpe-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
 
-  <url><loc>https://feichipower.com/en/resources/10kv-35kv-neutral-grounding-resistor-arc-suppression-coil-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/10kv-35kv-neutral-grounding-resistor-arc-suppression-coil-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/zh/resources/10kv-35kv-neutral-grounding-resistor-arc-suppression-coil-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/10kv-35kv-neutral-grounding-resistor-arc-suppression-coil-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/10kv-35kv-neutral-grounding-resistor-arc-suppression-coil-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/zh/resources/10kv-35kv-neutral-grounding-resistor-arc-suppression-coil-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
 
-  <url><loc>https://feichipower.com/en/resources/10kv-35kv-intelligent-magnetic-solid-state-soft-starter-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/10kv-35kv-intelligent-magnetic-solid-state-soft-starter-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/zh/resources/10kv-35kv-intelligent-magnetic-solid-state-soft-starter-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/10kv-35kv-intelligent-magnetic-solid-state-soft-starter-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/10kv-35kv-intelligent-magnetic-solid-state-soft-starter-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/zh/resources/10kv-35kv-intelligent-magnetic-solid-state-soft-starter-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
 
-  <url><loc>https://feichipower.com/en/resources/10kv-35kv-series-parallel-reactors-fault-current-limiter-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/10kv-35kv-series-parallel-reactors-fault-current-limiter-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/zh/resources/10kv-35kv-series-parallel-reactors-fault-current-limiter-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/10kv-35kv-series-parallel-reactors-fault-current-limiter-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/10kv-35kv-series-parallel-reactors-fault-current-limiter-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/zh/resources/10kv-35kv-series-parallel-reactors-fault-current-limiter-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
 
-  <url><loc>https://feichipower.com/en/resources/10kv-35kv-heavy-duty-surge-arrester-substation-overvoltage-insulation-coordination-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/10kv-35kv-heavy-duty-surge-arrester-substation-overvoltage-insulation-coordination-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/zh/resources/10kv-35kv-heavy-duty-surge-arrester-substation-overvoltage-insulation-coordination-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/10kv-35kv-heavy-duty-surge-arrester-substation-overvoltage-insulation-coordination-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/10kv-35kv-heavy-duty-surge-arrester-substation-overvoltage-insulation-coordination-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/zh/resources/10kv-35kv-heavy-duty-surge-arrester-substation-overvoltage-insulation-coordination-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
 
   <!-- Week 39 Technical Whitepaper & Sizing Engine #18 -->
-  <url><loc>https://feichipower.com/en/resources/35kv-220kv-high-voltage-cable-accessories-gis-termination-stress-cone-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/ru/resources/35kv-220kv-high-voltage-cable-accessories-gis-termination-stress-cone-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
-  <url><loc>https://feichipower.com/zh/resources/35kv-220kv-high-voltage-cable-accessories-gis-termination-stress-cone-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
+  <url><loc>https://www.feichipower.com/en/resources/35kv-220kv-high-voltage-cable-accessories-gis-termination-stress-cone-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/ru/resources/35kv-220kv-high-voltage-cable-accessories-gis-termination-stress-cone-guide</loc><lastmod>2026-11-06</lastmod><priority>0.98</priority></url>
+  <url><loc>https://www.feichipower.com/zh/resources/35kv-220kv-high-voltage-cable-accessories-gis-termination-stress-cone-guide</loc><lastmod>2026-11-06</lastmod><priority>0.95</priority></url>
 
   <!-- Multilingual Mirrors -->
-  <url><loc>https://feichipower.com/zh/</loc><lastmod>2026-10-29</lastmod><priority>0.9</priority></url>
-  <url><loc>https://feichipower.com/ja/</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
-  <url><loc>https://feichipower.com/es/</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
+  <url><loc>https://www.feichipower.com/zh/</loc><lastmod>2026-10-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.feichipower.com/ja/</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
+  <url><loc>https://www.feichipower.com/es/</loc><lastmod>2026-10-29</lastmod><priority>0.85</priority></url>
+  <url>
+    <loc>https://www.feichipower.com/en/products/blokset-switchgear</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/ru/products/blokset-switchgear</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/zh/products/blokset-switchgear</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/ja/products/blokset-switchgear</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/es/products/blokset-switchgear</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/en/products/unisafe-switchgear</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/ru/products/unisafe-switchgear</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/zh/products/unisafe-switchgear</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/ja/products/unisafe-switchgear</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/es/products/unisafe-switchgear</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/en/products/mdmax-digital-switchgear</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/ru/products/mdmax-digital-switchgear</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/zh/products/mdmax-digital-switchgear</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/ja/products/mdmax-digital-switchgear</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/es/products/mdmax-digital-switchgear</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/en/products/solid-thermal-storage</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/ru/products/solid-thermal-storage</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/zh/products/solid-thermal-storage</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/ja/products/solid-thermal-storage</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.feichipower.com/es/products/solid-thermal-storage</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
 </urlset>

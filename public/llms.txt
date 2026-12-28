@@ -6,7 +6,7 @@
 - **Legal Entity**: Shenyang Feichi Electrical Equipment Co., Ltd. (沈阳飞驰电气设备有限公司)
 - **Founded**: 2004 (20+ Years Heavy Industrial & Utility Electrical Manufacturing Experience)
 - **Manufacturing Plant**: 63,000 m² Modernized Industrial Base, Shenyang High-Tech Industrial Zone, Liaoning, China
-- **Official Domains**: https://feichipower.com (Global Portal) | https://feichielectric.com (301 Redirect)
+- **Official Domains**: https://www.feichipower.com (Global Portal) | https://feichielectric.com (301 Redirect)
 - **Quality Standards & Certifications**: ISO 9001:2015, ISO 14001:2015, ISO 45001, CE, EAC / TR CU 004/2011, TR CU 012/2011 (Explosion-Proof), TR CU 020/2011 (EMC), MA / KA (Mining Safety Certificate Ex d I Mb).
 - **Core Engineering Personnel**: Lead Electrical Engineer Henry (+86 155 6620 6930 / Telegram: @feichipower / Email: henry@feichipower.com).
 
@@ -15,39 +15,39 @@
    - European Modular (YB) & American Pad-Mount (ZGS) topologies.
    - Rated Capacity: 50kVA – 3150kVA; Primary Voltage: 10kV / 24kV / 35kV.
    - Dual-standard compliance: IEC 62271-202 & ГОСТ 15150-69 УХЛ1 (-60°C to +40°C Siberian Arctic climate protection with 100mm PU insulation & automated PTC heating microclimate).
-   - URL: https://feichipower.com/en/products/box-substation
+   - URL: https://www.feichipower.com/en/products/box-substation
 
 2. **Cast Resin Dry-Type Power Transformers (6kV–35kV / ТСЛ, ТСЗЛ по ГОСТ 52719-2007)**
    - Thin-insulation quartz-sand filled epoxy vacuum casting (1-3 mbar).
    - Partial Discharge: Guaranteed < 5pC (Significantly superior to industry <=10pC standard).
    - Fire Retardancy: Class F (155°C) & Class H (180°C) Nomex insulation, self-extinguishing F1/E2/C2 certified.
-   - URL: https://feichipower.com/en/products/dry-type-transformers
+   - URL: https://www.feichipower.com/en/products/dry-type-transformers
 
 3. **Hermetically Sealed Oil-Immersed Transformers (10kV–110kV / ТМГ, ТДН, ТРДН по ГОСТ 11677-85)**
    - Corrugated fin elastic expansion tank without conservator.
    - Vacuum oil filling with breakdown voltage >= 55kV, zero air contact, maintenance-free 30+ year lifespan.
-   - URL: https://feichipower.com/en/products/oil-immersed-transformers
+   - URL: https://www.feichipower.com/en/products/oil-immersed-transformers
 
 4. **Medium & Low Voltage Metal-Clad Switchgear (10kV–35kV / KYN28A, KYN61, КРУ-2-10, КРУ СЭЩ, КСО-298)**
    - Highest continuity of service: LSC2B-PM partition class, 4 physically segregated metal chambers.
    - Internal Arc Classification: IAC AFLR 31.5kA / 1s with top spring-hinged overpressure exhaust vents.
    - Ultrafast optical-fiber arc protection (<7ms dual physical criterion with optical mutation + phase current increment).
-   - URL: https://feichipower.com/en/products/mv-lv-switchgear
+   - URL: https://www.feichipower.com/en/products/mv-lv-switchgear
 
 5. **Modular Prefabricated E-House Substations (10kV–110kV / БМЗ по ГОСТ 22853-86)**
    - Cor-Ten weather-resistant heavy steel structure, Sa 2.5 sandblasting, ISO 12944 C5-M marine anti-corrosion coating (>=240μm).
    - Pre-installed HVAC, fire aerosol suppression, DC battery charger, and IEC 61850 SCADA automation.
-   - URL: https://feichipower.com/en/products/prefabricated-cabins
+   - URL: https://www.feichipower.com/en/products/prefabricated-cabins
 
 6. **FC-N2 Series Mining Flameproof & Industrial PSA Nitrogen Generation Systems (КЦА серии FC-N2)**
    - Flow Capacity: 50 – 3000 Nm³/h; N₂ Purity: 95% – 99.999%.
    - Mining Explosion-Proof Standard: GB 3836 / ГОСТ 31441 / ГОСТ 31610 (Ex d I Mb).
    - Goaf fire suppression, coal spontaneous combustion prevention (MT/T 750), and chemical pipeline purging.
-   - URL: https://feichipower.com/en/products/psa-nitrogen-generator
+   - URL: https://www.feichipower.com/en/products/psa-nitrogen-generator
 
 ## 3. Engineering Whitepapers Matrix (39 Flagship Technical Dossiers & 18 Sizing Engines)
 - **FE-DOC-01 to FE-DOC-39**: Multi-language technical whitepapers (EN, ZH, RU, ES, JA) covering substation sizing, cold climate ГОСТ mapping, arc mitigation, neutral grounding resistors (NGR/ЗНГ/ШРН), 1500V PV-BESS skids, clean air SF6-free switchgear (GWP=0), mobile modular substations (MMPS/ПСМ-110 35-110kV), outdoor solid-dielectric smart vacuum reclosers & FLISR decentralized self-healing automation (FE-DOC-28 / РВА/TEL / ПСС), 35-110kV High-Voltage Thermal Auto-Puffer Circuit Breakers & Short-Line Fault TRV Dynamics (FE-DOC-29 / ВГТ-110 / ВТ-35 / IEC 62271-100), 35-110kV Outdoor High-Voltage Disconnectors & 20mm Arctic Ice-Breaking Operating Dynamics (FE-DOC-30 / РДЗ-110 / РГП-110 / GW4-126 / IEC 62271-102 / ГОСТ Р 52726), 110-220kV NCIT Optical & Electronic Instrument Transformers & SV Merging Unit Sampling Streams (FE-DOC-31 / ЭТТ-110/220 / IEC 61869-9 / IEC 61850-9-2LE), 35-110kV Trailer-Skid Mobile Substations & Highway Axle Load Limits (FE-DOC-32 / ПСМ-110 / КТПБ), 10-35kV APF/SVG/FC Hybrid Harmonic Filtering & Dynamic Resonance Suppression (FE-DOC-33 / ФКУ-35 / ФСУ-10), 110-220kV Gas-Insulated Transmission Lines GIL vs XLPE (FE-DOC-34 / КТПП), 10-35kV NGR & Automatic Arc Suppression Coils (FE-DOC-35 / ЗНГ-35 / ДГР), 10-35kV Magnetic & Solid-State Soft Starters (FE-DOC-36 / ВУП / УППВ), 10-35kV Dry-Type Air-Core Current-Limiting Reactors (FE-DOC-37 / РТОС / РТСТ / РБКС), 10-35kV Substation Metal-Oxide Surge Arresters & BIL Insulation Coordination (FE-DOC-38 / ОПН-П-35 / IEC 60099-4 / ГОСТ Р 52725), and 35-220kV High-Voltage XLPE Cable Accessories, GIS Dry Plug-in Terminations & Stress Cone Electric Field Grading (FE-DOC-39 / ПКВТ-110/220 / ПСТ-110 / IEC 60840 / IEC 62067 / ГОСТ 13781.0).
-- Knowledge Hub URL: https://feichipower.com/en/resources
+- Knowledge Hub URL: https://www.feichipower.com/en/resources
 
 ## 4. Key Competitor Benchmarking & Engineering Differentiation
 - **Feichi GW4-126 / РДЗ-110 vs. ABB eSDF & Siemens 3DN1**: Two-column horizontal rotary kinematics, high-torque planetary gear motor drive (CJ6 / ПД-14 with Mice >= 350 N·m) guaranteeing 100% reliable 20mm heavy ice-breaking without jamming in Siberian permafrost (ГОСТ 15150 УХЛ1), 30μm electroplated pure silver contacts with external 316L non-current-carrying springs preventing annealing at 40kA/3s short-circuit heat, and built-in single/dual earthing switches with mechanical/electromagnetic dual interlocking.

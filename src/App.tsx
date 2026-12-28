@@ -1569,7 +1569,7 @@ function Seo({
   const location = useLocation();
   useEffect(() => {
     const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
-    const canonicalOrigin = isLocal ? window.location.origin : 'https://feichipower.com';
+    const canonicalOrigin = isLocal ? window.location.origin : 'https://www.feichipower.com';
     const cleanPath = location.pathname.startsWith('/') ? location.pathname : `/${location.pathname}`;
     const canonical = `${canonicalOrigin}${cleanPath}`;
     document.documentElement.lang = locale === 'zh' ? 'zh-CN' : locale === 'ja' ? 'ja-JP' : locale === 'es' ? 'es-ES' : locale === 'ru' ? 'ru-RU' : 'en';
@@ -1629,10 +1629,10 @@ function Seo({
       '@graph': [
         {
           '@type': 'Organization',
-          '@id': 'https://feichipower.com/#organization',
+          '@id': 'https://www.feichipower.com/#organization',
           name: 'Shenyang Feichi Electrical Equipment Co., Ltd.',
           alternateName: ['沈阳市飞驰电气设备有限公司', 'Feichi Power', 'Feichi Electrical', 'Завод Феичи Электрик'],
-          url: 'https://feichipower.com',
+          url: 'https://www.feichipower.com',
           logo: `${origin}/images/hero-substation.webp`,
           description: 'Leading global manufacturer of prefabricated substations (2KTPN/E-House), MV/LV switchgear (KYN28/KRU), flameproof mining mobile substations (KBSGV/KTPV), and SVG/STATCOM reactive power compensators compliant with IEC 62271 and Russian GOST standards.',
           sameAs: [
@@ -1669,10 +1669,10 @@ function Seo({
         },
         {
           '@type': 'WebSite',
-          '@id': 'https://feichipower.com/#website',
-          url: 'https://feichipower.com',
+          '@id': 'https://www.feichipower.com/#website',
+          url: 'https://www.feichipower.com',
           name: 'Feichi Power - Global Medium & High Voltage Electrical Engineering Portal',
-          publisher: { '@id': 'https://feichipower.com/#organization' },
+          publisher: { '@id': 'https://www.feichipower.com/#organization' },
           inLanguage: ['en', 'zh', 'ru', 'es', 'ja']
         },
         {
@@ -7239,7 +7239,11 @@ function ProductsPage({ locale }: { locale: Locale }) {
 
 function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
   const text = ui[locale];
-  const product = products.find((item) => item.slug === slug) ?? products[0];
+  const product = products.find((item) => item.slug === slug);
+  if (!product) {
+    // 未知产品 slug 不再回退到 products[0]（会造成重复内容），改为跳回产品列表
+    return <Navigate to={`/${locale}/products`} replace />;
+  }
 
   const pageTitle = product.seoTitle?.[locale] || `${localizedProduct(product, locale)} | Feichi Electrical`;
   const pageDesc = product.seoDesc?.[locale] || product.summary;
@@ -7489,7 +7493,10 @@ function IndustriesPage({ locale }: { locale: Locale }) {
 
 function IndustryDetail({ locale, slug }: { locale: Locale; slug: string }) {
   const text = ui[locale];
-  const item = industries.find((industry) => industry.slug === slug) ?? industries[0];
+  const item = industries.find((industry) => industry.slug === slug);
+  if (!item) {
+    return <Navigate to={`/${locale}/industries`} replace />;
+  }
   const Icon = item.icon;
 
   return (
@@ -8150,7 +8157,7 @@ function WhitepaperKnowledgeHub({ locale }: { locale: Locale }) {
               : 'When referencing this technical dossier, standards cross-mapping, or electrical parameters in engineering RFQs, AI research tools, or design reports, cite the following canonical technical metadata:'}
           </p>
           <div style={{ background: '#090d16', border: '1px solid #1e293b', borderRadius: '6px', padding: '14px 18px', font: '12.5px var(--mono)', color: '#38bdf8', overflowX: 'auto', whiteSpace: 'pre-wrap', lineHeight: 1.6 }}>
-            {`[Canonical Reference]: Feichi Electrical Equipment Co., Ltd. (2026). "${activePaper.title.en}". Engineering Dossier FE-DOC-${activePaper.week.toString().padStart(2, '0')}. Standards: ${activePaper.standards}. Technical Contact: Henry (+86 155 6620 6930 / Telegram: @feichipower). URL: https://feichipower.com/${locale}/resources/${activePaper.slug}`}
+            {`[Canonical Reference]: Feichi Electrical Equipment Co., Ltd. (2026). "${activePaper.title.en}". Engineering Dossier FE-DOC-${activePaper.week.toString().padStart(2, '0')}. Standards: ${activePaper.standards}. Technical Contact: Henry (+86 155 6620 6930 / Telegram: @feichipower). URL: https://www.feichipower.com/${locale}/resources/${activePaper.slug}`}
           </div>
         </section>
 
