@@ -7542,6 +7542,11 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
                   <MessageCircle size={16} /> WhatsApp Engineering Line
                 </a>
               </div>
+
+              {/* 产品页内嵌询盘网关：直接提交结构化 RFQ，减少跳转流失 */}
+              <div style={{ marginTop: '32px' }}>
+                <InstantEngineeringInquiryGateway locale={locale} defaultEquipment={product.name} />
+              </div>
             </div>
 
             <div className="detail-aside">
@@ -9073,12 +9078,12 @@ const RFQ_SUBMIT_ERROR: Record<string, string> = {
   es: 'El envío automático falló. Use el botón de correo o WhatsApp abajo: su solicitud ya está preparada en el cuadro de vista previa.',
 };
 
-function InstantEngineeringInquiryGateway({ locale }: { locale: Locale }) {
+function InstantEngineeringInquiryGateway({ locale, defaultEquipment }: { locale: Locale; defaultEquipment?: string }) {
   const t = gatewayI18n[locale] || gatewayI18n.en;
   const [company, setCompany] = useState('');
   const [name, setName] = useState('');
   const [contact, setContact] = useState('');
-  const [equipment, setEquipment] = useState('Substation / GIS / Switchgear');
+  const [equipment, setEquipment] = useState(defaultEquipment || 'Substation / GIS / Switchgear');
   const [voltage, setVoltage] = useState('110kV / 35kV');
   const [location, setLocation] = useState('');
   const [notes, setNotes] = useState('');
@@ -9219,6 +9224,9 @@ Direct Engineer Contact: Henry (henry@feichipower.com | +86 155 6620 6930)`;
                 onChange={(e) => setEquipment(e.target.value)}
                 style={{ width: '100%', padding: '10px 14px', background: '#040810', border: '1px solid #1e293b', borderRadius: '4px', color: '#fff', fontSize: '14px' }}
               >
+                {defaultEquipment && defaultEquipment !== 'Substation / GIS / Switchgear' && (
+                  <option value={defaultEquipment}>{defaultEquipment}</option>
+                )}
                 <option value="110kV/220kV Prefabricated Substation (КТПБ/ПСМ)">110kV/220kV Prefabricated Substation (КТПБ/ПСМ)</option>
                 <option value="110kV~220kV Gas Insulated Switchgear (GIS / КРУЭ)">110kV~220kV Gas Insulated Switchgear (GIS / КРУЭ)</option>
                 <option value="Power Transformer 10kV~220kV (Трансформатор ТМН/ТРДН)">Power Transformer 10kV~220kV (Трансформатор ТМН/ТРДН)</option>
