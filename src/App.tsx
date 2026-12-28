@@ -7890,8 +7890,11 @@ function CasesPage({ locale }: { locale: Locale }) {
   );
 }
 
-function WhitepaperKnowledgeHub({ locale }: { locale: Locale }) {
-  const [selectedId, setSelectedId] = useState<string>('week-01');
+function WhitepaperKnowledgeHub({ locale, initialSlug }: { locale: Locale; initialSlug?: string }) {
+  const [selectedId, setSelectedId] = useState<string>(() => {
+    const initial = initialSlug ? whitepapersList.find((p) => p.slug === initialSlug) : null;
+    return initial ? initial.id : 'week-01';
+  });
   const [activeCategory, setActiveCategory] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
 
@@ -9338,6 +9341,39 @@ function RoutedCases() {
   );
 }
 
+function ResourceDetailPage({ locale, slug }: { locale: Locale; slug: string }) {
+  const paper = whitepapersList.find((p) => p.slug === slug);
+  if (!paper) {
+    return <Navigate to={`/${locale}/resources`} replace />;
+  }
+  const title = (paper.title as Record<string, string>)[locale] || paper.title.en;
+  const summary = (paper.summary as Record<string, string>)[locale] || paper.summary.en;
+  return (
+    <>
+      <Seo locale={locale} title={`${title} | Feichi Electrical`} description={summary} />
+      <main>
+        <PageHero
+          eyebrow="ENGINEERING WHITEPAPER / TECHNICAL GUIDE"
+          title={title}
+          copy={summary}
+          image="/images/switchgear.webp"
+        />
+        <section className="section">
+          <div className="wrap">
+            <WhitepaperKnowledgeHub locale={locale} initialSlug={slug} />
+          </div>
+        </section>
+      </main>
+    </>
+  );
+}
+
+function RoutedResourceDetail() {
+  const { locale: rawLocale, slug } = useParams();
+  const locale = pickLocale(rawLocale);
+  return <ResourceDetailPage locale={locale} slug={slug || ''} />;
+}
+
 function RoutedResources() {
   const { locale: rawLocale } = useParams();
   const locale = pickLocale(rawLocale);
@@ -9381,6 +9417,7 @@ export function AppRoutes() {
       <Route path="/:locale/industries/:slug" element={<RoutedIndustryDetail />} />
       <Route path="/:locale/cases" element={<RoutedCases />} />
       <Route path="/:locale/resources" element={<RoutedResources />} />
+      <Route path="/:locale/resources/:slug" element={<RoutedResourceDetail />} />
       <Route path="/:locale/about" element={<RoutedAbout />} />
       <Route path="/:locale/contact" element={<RoutedContact />} />
       <Route path="*" element={<Navigate to="/en/" replace />} />
