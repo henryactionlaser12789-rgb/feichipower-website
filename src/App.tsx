@@ -8930,6 +8930,18 @@ const gatewayI18n: Record<Locale, {
   },
 };
 
+// 询盘真实投递端点：FormSubmit AJAX 转发到工程邮箱（首次提交后需由 henry@feichipower.com 点击一次激活链接）。
+// 后续若接入自有后端（Vercel Function / Resend），只需替换此常量。
+const RFQ_SUBMIT_ENDPOINT = 'https://formsubmit.co/ajax/henry@feichipower.com';
+
+const RFQ_SUBMIT_ERROR: Record<string, string> = {
+  en: 'Automatic delivery failed. Please use the Email or WhatsApp button below — your requisition is already prepared in the preview box.',
+  zh: '自动投递失败。请点击下方邮件或 WhatsApp 按钮发送——您的询价单已在预览框中准备好。',
+  ru: 'Автоматическая отправка не удалась. Используйте кнопку E-mail или WhatsApp ниже — опросный лист уже готов в поле предпросмотра.',
+  ja: '自動送信に失敗しました。下のメールまたは WhatsApp ボタンから送信してください。技術仕様はプレビュー欄に作成済みです。',
+  es: 'El envío automático falló. Use el botón de correo o WhatsApp abajo: su solicitud ya está preparada en el cuadro de vista previa.',
+};
+
 function InstantEngineeringInquiryGateway({ locale }: { locale: Locale }) {
   const t = gatewayI18n[locale] || gatewayI18n.en;
   const [company, setCompany] = useState('');
@@ -8941,6 +8953,8 @@ function InstantEngineeringInquiryGateway({ locale }: { locale: Locale }) {
   const [notes, setNotes] = useState('');
   const [copied, setCopied] = useState(false);
   const [ticket, setTicket] = useState<string | null>(null);
+  const [sending, setSending] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
 
   const specText = `[FEICHI POWER EPC REQUISITION SHEET / ОПРОСНЫЙ ЛИСТ]
 --------------------------------------------------
@@ -8966,10 +8980,42 @@ Direct Engineer Contact: Henry (henry@feichipower.com | +86 155 6620 6930)`;
     setTimeout(() => setCopied(false), 3000);
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (sending) return;
+    setSubmitError(null);
+    setSending(true);
     const newTicket = `FC-RFQ-${new Date().getFullYear()}-${Math.floor(100000 + Math.random() * 900000)}`;
-    setTicket(newTicket);
+    const payload = {
+      _subject: `[Engineering RFQ] ${equipment} - ${company || 'Global Project'} (${newTicket})`,
+      _template: 'table',
+      _captcha: 'false',
+      'Ticket ID': newTicket,
+      Company: company,
+      'Contact person': name,
+      'Email / Phone / WhatsApp': contact,
+      Equipment: equipment,
+      'Voltage & capacity': voltage,
+      'Project location': location || 'N/A',
+      'Technical requirements': notes || 'Standard IEC / GOST compliant configuration.',
+      'Page URL': typeof window !== 'undefined' ? window.location.href : '',
+      Locale: locale,
+    };
+    try {
+      const res = await fetch(RFQ_SUBMIT_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      const data = (await res.json().catch(() => ({}))) as { success?: string | boolean };
+      const ok = res.ok && (data.success === true || data.success === 'true');
+      if (!ok) throw new Error('delivery failed');
+      setTicket(newTicket);
+    } catch {
+      setSubmitError(RFQ_SUBMIT_ERROR[locale] || RFQ_SUBMIT_ERROR.en);
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -9000,6 +9046,7 @@ Direct Engineer Contact: Henry (henry@feichipower.com | +86 155 6620 6930)`;
         </div>
       ) : (
         <form onSubmit={handleSubmit}>
+        <input type="text" name="_honey" autoComplete="off" tabIndex={-1} aria-hidden="true" style={{ position: 'absolute', left: '-9999px', opacity: 0, pointerEvents: 'none' }} />
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px', marginBottom: '20px' }}>
             <div>
               <label style={{ display: 'block', color: '#cbd5e1', fontSize: '13px', fontWeight: 700, marginBottom: '6px' }}>{t.companyName}</label>
@@ -9103,9 +9150,15 @@ Direct Engineer Contact: Henry (henry@feichipower.com | +86 155 6620 6930)`;
             </pre>
           </div>
 
+          {submitError && (
+            <div role="alert" style={{ background: 'rgba(239,68,68,0.12)', border: '1px solid #ef4444', color: '#fca5a5', padding: '12px 14px', borderRadius: '4px', marginBottom: '16px', fontSize: '13px', lineHeight: 1.6 }}>
+              {submitError}
+            </div>
+          )}
+
           <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
-            <button type="submit" className="button button-orange" style={{ cursor: 'pointer' }}>
-              {t.btnSubmit}
+            <button type="submit" className="button button-orange" disabled={sending} style={{ cursor: sending ? 'wait' : 'pointer', opacity: sending ? 0.7 : 1 }}>
+              {sending ? (locale === 'zh' ? '正在发送…' : 'Sending…') : t.btnSubmit}
             </button>
             <a className="button button-dark" href={emailUrl}>
               {t.btnEmail}
