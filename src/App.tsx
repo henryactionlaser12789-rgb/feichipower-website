@@ -1072,6 +1072,121 @@ const products: ProductItem[] = [
   },
 ];
 
+// 4 个新增产品页的工程 FAQ（原数据缺 productFaqs，导致 TECHNICAL DOSSIER 下无 FAQ 与 FAQPage 结构化数据）
+const extraProductFaqs: Record<string, Record<Locale, ProductDetailFaq[]>> = {
+  'blokset-switchgear': {
+    en: [
+      { q: 'What does the Schneider Electric authorization cover for Blokset switchgear?', a: 'Feichi holds a Schneider Electric Blokset license certificate, available for review in our certificate library. Panels are built to the Blokset design and technical standard, with type-tested Form 4b internal segregation and IEC 61439-1/2 compliance; the license copy is attached to the technical dossier sent with every quotation.' },
+      { q: 'Which ratings can be quoted for Blokset?', a: 'AC 380 V / 400 V / 690 V at 50/60 Hz; main busbar up to 6300 A with short-circuit withstand up to 100 kA (220 kA dynamic peak); enclosure IP31 / IP42 / IP54 depending on the switchroom environment.' },
+      { q: 'What information do you need to size a Blokset lineup?', a: 'Single-line diagram, busbar rating and fault level, number and type of withdrawable feeders (ACB/MCCB), Form 4b segregation requirement, IP degree, cable entry direction and available panel dimensions. Send the SLD through the RFQ form and we return a panel-by-panel configuration.' },
+    ],
+    zh: [
+      { q: '施耐德授权对 Blokset 意味着什么？', a: '我们持有施耐德 Blokset 授权证书，可在证书库查验。柜体按 Blokset 设计与技术标准生产，通过 Form 4b 内部隔离型式试验，满足 IEC 61439-1/2；报价技术包中附授权证书副本。' },
+      { q: 'Blokset 可报价的参数范围？', a: 'AC 380 V / 400 V / 690 V，50/60 Hz；主母线至 6300 A，短路耐受至 100 kA（动稳定 220 kA）；防护等级 IP31 / IP42 / IP54，按配电室环境选配。' },
+      { q: 'Blokset 选型需要提供哪些资料？', a: '单线图、母线额定电流与短路容量、馈线数量与型式（ACB/MCCB 抽出式）、是否需要 Form 4b 分隔、IP 等级、进出线方向及柜体可用尺寸。通过询价表单发 SLD，我们返回逐柜配置。' },
+    ],
+    ru: [
+      { q: 'Что означает авторизация Schneider Electric для Blokset?', a: 'У нас есть лицензионный сертификат Schneider Electric на Blokset — его можно проверить в разделе сертификатов. Шкафы изготавливаются по конструкции и техническому стандарту Blokset, с разделением Form 4b и соответствием IEC 61439-1/2; копия лицензии прилагается к техническому предложению.' },
+      { q: 'Какие параметры доступны для предложения?', a: 'AC 380 / 400 / 690 В, 50/60 Гц; главная шина до 6300 А, стойкость к КЗ до 100 кА (динамическая 220 кА); IP31 / IP42 / IP54 по условиям помещения.' },
+      { q: 'Что нужно для расчёта линейки Blokset?', a: 'Однолинейная схема, ток шины и ток КЗ, количество и тип выкатных присоединений (ACB/MCCB), требование Form 4b, степень защиты, направление ввода кабеля и габариты шкафов.' },
+    ],
+    es: [
+      { q: '¿Qué cubre la autorización de Schneider Electric para Blokset?', a: 'Contamos con certificado de licencia Schneider Electric para Blokset, disponible en nuestra biblioteca de certificados. Los tableros se fabrican conforme al diseño y estándar técnico Blokset, con segregación Form 4b y cumplimiento IEC 61439-1/2; la copia de la licencia se adjunta al dossier técnico.' },
+      { q: '¿Qué rangos se pueden cotizar?', a: 'AC 380 / 400 / 690 V a 50/60 Hz; barra principal hasta 6300 A, resistencia a cortocircuito hasta 100 kA (220 kA pico); gabinete IP31 / IP42 / IP54 según el cuarto eléctrico.' },
+      { q: '¿Qué datos se necesitan para dimensionar la línea?', a: 'Diagrama unifilar, corriente de barra y nivel de falla, número y tipo de salidas extraíbles (ACB/MCCB), requisito Form 4b, grado IP, entrada de cables y dimensiones disponibles.' },
+    ],
+    ja: [
+      { q: 'Blokset における Schneider Electric 認可とは何ですか？', a: '当社は Schneider Electric の Blokset ライセンス証明書を保有しており、証明書ライブラリで確認いただけます。Blokset の設計・技術標準に従い、Form 4b 分離と IEC 61439-1/2 を満たして製造し、技術資料に認可証のコピーを添付します。' },
+      { q: '見積可能な定格は？', a: 'AC 380 / 400 / 690 V、50/60 Hz、主母線 6300 A まで、短絡耐量 100 kA（動的 220 kA）、保護等級は設置環境に応じて IP31 / IP42 / IP54。' },
+      { q: '選定に必要な情報は？', a: '単線結線図、母線定格電流と短絡容量、引出形フィーダー数と形式（ACB/MCCB）、Form 4b の要否、IP 等級、ケーブル引込方向、設置可能な盤寸法。' },
+    ],
+  },
+  'unisafe-switchgear': {
+    en: [
+      { q: 'What does the ABB authorization cover for UniSafe switchgear?', a: 'Feichi holds the ABB UniSafe license certificate, available in our certificate library. Panels follow the ABB UniSafe design for 12 / 17.5 / 24 kV to IEC 62271-200, with VD4/HVX circuit-breaker compatibility, five-prevention mechanical interlocking and IAC AFLR arc-proof verification.' },
+      { q: 'Which ratings can be quoted for UniSafe?', a: '12 kV / 17.5 kV / 24 kV at 50/60 Hz; main busbar 630 A to 4000 A; short-circuit withstand 25 kA to 50 kA/3 s with 125 kA peak; IP4X enclosure and IP2X between compartments.' },
+      { q: 'What do you need to prepare a UniSafe quotation?', a: 'Single-line diagram, system voltage and fault level, incoming/outgoing feeders and transformer ratings, relay and metering requirements, IP degree and cable termination type. Send the SLD and we return a bay-by-bay configuration with bay widths.' },
+    ],
+    zh: [
+      { q: 'ABB 授权对 UniSafe 开关柜意味着什么？', a: '我们持有 ABB UniSafe 授权证书，可在证书库查验。柜体按 ABB UniSafe 设计，覆盖 12 / 17.5 / 24 kV，满足 IEC 62271-200，兼容 VD4/HVX 断路器，具备五防机械联锁与 IAC AFLR 内部燃弧验证。' },
+      { q: 'UniSafe 可报价的参数范围？', a: '12 / 17.5 / 24 kV，50/60 Hz；主母线 630–4000 A；短路耐受 25–50 kA/3 s，峰值 125 kA；外壳 IP4X，隔室间 IP2X。' },
+      { q: 'UniSafe 报价需要什么资料？', a: '单线图、系统电压与短路电流、进出线回路与变压器容量、继保与计量要求、IP 等级、电缆终接形式。发 SLD 后我们返回逐间隔配置与柜宽。' },
+    ],
+    ru: [
+      { q: 'Что даёт авторизация ABB для UniSafe?', a: 'У нас есть лицензионный сертификат ABB UniSafe (доступен в разделе сертификатов). Шкафы выполнены по конструкции ABB UniSafe для 12 / 17,5 / 24 кВ по IEC 62271-200, совместимы с выключателями VD4/HVX, имеют пятизамковую механическую блокировку и проверку на внутреннюю дугу IAC AFLR.' },
+      { q: 'Какие параметры доступны?', a: '12 / 17,5 / 24 кВ, 50/60 Гц; главная шина 630–4000 А; стойкость к КЗ 25–50 кА/3 с, пик 125 кА; IP4X оболочка, IP2X между отсеками.' },
+      { q: 'Что нужно для расчёта предложения?', a: 'Однолинейная схема, напряжение и ток КЗ, входящие/отходящие присоединения и мощность трансформаторов, требования к РЗА и учёту, степень защиты, тип кабельных оконцеваний.' },
+    ],
+    es: [
+      { q: '¿Qué cubre la autorización ABB para UniSafe?', a: 'Contamos con certificado de licencia ABB UniSafe, disponible en la biblioteca de certificados. Las celdas siguen el diseño ABB UniSafe para 12 / 17,5 / 24 kV según IEC 62271-200, con compatibilidad de interruptores VD4/HVX, enclavamiento mecánico de cinco puntos y verificación de arco interno IAC AFLR.' },
+      { q: '¿Qué rangos se pueden cotizar?', a: '12 / 17,5 / 24 kV a 50/60 Hz; barra principal de 630 a 4000 A; resistencia a cortocircuito de 25 a 50 kA/3 s con pico de 125 kA; IP4X en envolvente e IP2X entre compartimientos.' },
+      { q: '¿Qué información se necesita?', a: 'Diagrama unifilar, tensión y nivel de falla, celdas de entrada/salida y potencia de transformadores, requisitos de protecciones y medición, grado IP y tipo de terminal de cable.' },
+    ],
+    ja: [
+      { q: 'UniSafe の ABB 認可とは？', a: '当社は ABB UniSafe のライセンス証明書を保有しています（証明書ライブラリで確認可能）。ABB UniSafe 設計に従い 12 / 17.5 / 24 kV、IEC 62271-200 に適合し、VD4/HVX 遮断器互換、五防機械インターロック、IAC AFLR 内部アーク検証を備えます。' },
+      { q: '見積可能な定格は？', a: '12 / 17.5 / 24 kV、50/60 Hz、主母線 630〜4000 A、短絡耐量 25〜50 kA/3 s（ピーク 125 kA）、外被 IP4X、区画間 IP2X。' },
+      { q: '見積に必要な情報は？', a: '単線結線図、系統電圧と短絡電流、入出力回路と変圧器容量、保護リレーと計測要件、IP 等級、ケーブル終端方式。' },
+    ],
+  },
+  'mdmax-digital-switchgear': {
+    en: [
+      { q: 'What makes MDmax a digital switchgear?', a: 'MDmax is manufactured under ABB authorization and adds condition monitoring to the standard draw-out platform: non-contact infrared and wireless thermal sensors on busbar joints, micro-switch contacts tracking drawer engagement depth and operating cycles, and connectivity to SCADA, DCS, energy management systems and cloud dashboards.' },
+      { q: 'Which ratings can be quoted for MDmax?', a: 'AC 380 V / 415 V / 690 V at 50/60 Hz; main busbar up to 6300 A; short-circuit withstand 80 kA/1 s or 100 kA/1 s; enclosure IP30 / IP40 / IP54.' },
+      { q: 'Is the monitoring optional or standard?', a: 'Thermal monitoring and drawer-status sensing are specified per project. Tell us which circuits need continuous temperature trending, predictive-maintenance alerts or SCADA integration, and we configure the sensor set and gateway accordingly.' },
+    ],
+    zh: [
+      { q: 'MDmax 的“数字化”体现在哪里？', a: 'MDmax 在 ABB 授权下制造，在标准抽出式平台上增加状态监测：母线接头采用非接触红外与无线测温传感器，微动开关监测抽屉插入深度与操作次数，并可接入 SCADA、DCS、能源管理系统与云平台。' },
+      { q: 'MDmax 可报价的参数范围？', a: 'AC 380 V / 415 V / 690 V，50/60 Hz；主母线至 6300 A；短路耐受 80 kA/1 s 或 100 kA/1 s；防护等级 IP30 / IP40 / IP54。' },
+      { q: '监测是标配还是选配？', a: '测温与抽屉状态监测按项目配置。告诉我们哪些回路需要连续温度趋势、预测性维护告警或 SCADA 接入，我们据此配置传感器与网关。' },
+    ],
+    ru: [
+      { q: 'В чём «цифровая» особенность MDmax?', a: 'MDmax выпускается под авторизацией ABB и дополняет стандартную выкатную платформу мониторингом состояния: бесконтактные инфракрасные и беспроводные датчики температуры на местах соединения шин, микропереключатели контроля глубины вкатывания и числа операций, подключение к SCADA, DCS, АСУ энергосбыта и облачным панелям.' },
+      { q: 'Какие параметры доступны?', a: 'AC 380 / 415 / 690 В, 50/60 Гц; главная шина до 6300 А; стойкость к КЗ 80 кА/1 с или 100 кА/1 с; IP30 / IP40 / IP54.' },
+      { q: 'Мониторинг входит в стандарт?', a: 'Температурный мониторинг и контроль положения аппаратов задаются проектом. Укажите, каким присоединениям нужны температурные тренды, предиктивные оповещения или связь со SCADA, — подберём состав датчиков и шлюз.' },
+    ],
+    es: [
+      { q: '¿Qué hace digital al MDmax?', a: 'El MDmax se fabrica bajo autorización ABB y añade monitoreo de condición a la plataforma extraíble estándar: sensores térmicos sin contacto (infrarrojo y wireless) en las uniones de barra, microinterruptores que registran la profundidad de inserción y los ciclos de operación, y conectividad con SCADA, DCS, sistemas de gestión de energía y paneles en la nube.' },
+      { q: '¿Qué rangos se pueden cotizar?', a: 'AC 380 / 415 / 690 V a 50/60 Hz; barra principal hasta 6300 A; resistencia a cortocircuito de 80 kA/1 s o 100 kA/1 s; gabinete IP30 / IP40 / IP54.' },
+      { q: '¿El monitoreo es estándar u opcional?', a: 'El monitoreo térmico y de estado de gavetas se especifica por proyecto. Indíquenos qué circuitos requieren tendencia de temperatura, alertas de mantenimiento predictivo o integración SCADA y configuramos sensores y gateway.' },
+    ],
+    ja: [
+      { q: 'MDmax の「デジタル」とは何ですか？', a: 'MDmax は ABB の認可のもとで製造され、標準の引出形プラットフォームに状態監視を追加します。母線接続部の非接触赤外線・ワイヤレス温度センサー、引出し挿入深さと操作回数を監視するマイクロスイッチ、SCADA・DCS・エネルギー管理・クラウドダッシュボードへの接続に対応します。' },
+      { q: '見積可能な定格は？', a: 'AC 380 / 415 / 690 V、50/60 Hz、主母線 6300 A まで、短絡耐量 80 kA/1 s または 100 kA/1 s、保護等級 IP30 / IP40 / IP54。' },
+      { q: '監視機能は標準ですか？', a: '温度監視と引出し状態の検知はプロジェクトごとに指定します。温度トレンド、予知保全アラート、SCADA 連携が必要な回路をご指定いただければ、センサー構成とゲートウェイを決定します。' },
+    ],
+  },
+  'solid-thermal-storage': {
+    en: [
+      { q: 'How does the FC-GXDZ solid thermal storage system work?', a: 'It converts off-peak night-valley electricity or surplus wind/solar power into heat stored in solid ceramic media heated safely up to 750 °C, then delivers continuous clean steam, space heating or process heat on demand. Output is modular from 50 kW to 20 MW.' },
+      { q: 'What voltage and protection options are available?', a: 'AC 0.4 kV / 6 kV / 10 kV, including direct high-voltage heating; IP43 for indoor plants and IP54 for containerized outdoor installations. Standards: GB/T 39288 and IEC 60335.' },
+      { q: 'Can it run unmanned and replace a gas or coal boiler?', a: 'The unit uses a PLC control system designed for fully unattended operation, with integrated fast-acting vacuum contactor and HV fuse protection. It is intended for district heating and industrial steam loads where off-peak or surplus renewable electricity is available.' },
+    ],
+    zh: [
+      { q: 'FC-GXDZ 固体蓄热系统如何工作？', a: '系统利用夜间谷电或富余风电/光伏，将电能转化为热能储存在固体陶瓷蓄热体中（安全加热至 750 ℃），按需连续输出清洁蒸汽、采暖或工业工艺热。输出容量模块化，50 kW 至 20 MW。' },
+      { q: '电压与防护等级有哪些选择？', a: 'AC 0.4 kV / 6 kV / 10 kV，可选高压直热；室内厂房 IP43，集装箱室外型 IP54；执行 GB/T 39288、IEC 60335。' },
+      { q: '能否无人值守运行？', a: '采用 PLC 智能自动控制系统，支持完全无人值守运行，集成快速真空接触器与高压熔断器保护。适用于有谷电或富余可再生能源电力的区域供热与工业蒸汽负荷。' },
+    ],
+    ru: [
+      { q: 'Как работает система твердотельного теплового накопления FC-GXDZ?', a: 'Установка преобразует ночную электроэнергию по льготному тарифу или избытки ветровой/солнечной генерации в тепло, накапливаемое в твёрдом керамическом теплоаккумуляторе с нагревом до 750 °C, и по требованию выдаёт непрерывный чистый пар, тепло на отопление или технологический нагрев. Модульная мощность от 50 кВт до 20 МВт.' },
+      { q: 'Какие напряжения и степень защиты доступны?', a: 'AC 0,4 / 6 / 10 кВ, включая прямое высоковольтное нагревание; IP43 для помещения и IP54 для контейнерного исполнения. Стандарты: GB/T 39288, IEC 60335.' },
+      { q: 'Может ли работать без обслуживающего персонала?', a: 'Да, ПЛК-система управления рассчитана на полностью беспилотную работу; защита — быстродействующий вакуумный контактор и высоковольтные предохранители. Применяется для районного отопления и технологического пара при наличии льготной ночной или возобновляемой электроэнергии.' },
+    ],
+    es: [
+      { q: '¿Cómo funciona el sistema de almacenamiento térmico sólido FC-GXDZ?', a: 'Convierte electricidad nocturna de valle o excedente eólico/solar en calor almacenado en un medio cerámico sólido que se calienta de forma segura hasta 750 °C, y entrega de forma continua vapor limpio, calefacción o calor de proceso según demanda. Potencia modular de 50 kW a 20 MW.' },
+      { q: '¿Qué tensiones y grados de protección ofrece?', a: 'AC 0,4 / 6 / 10 kV, incluido calentamiento directo en alta tensión; IP43 para sala interior e IP54 para ejecución contenerizada exterior. Normas: GB/T 39288 e IEC 60335.' },
+      { q: '¿Puede operar sin personal?', a: 'El control PLC está diseñado para operación totalmente desatendida, con contactor de vacío rápido y protección por fusibles de alta tensión integrados. Se destina a calefacción de distrito y vapor industrial donde hay electricidad de valle o renovable excedente.' },
+    ],
+    ja: [
+      { q: 'FC-GXDZ 固体蓄熱システムの仕組みは？', a: '夜間のオフピーク電力や余剰風力・太陽光電力を、最大 750 ℃ まで安全に加熱できる固体セラミック蓄熱体に熱として貯め、必要に応じて清潔な蒸気・暖房・工業プロセス熱を連続供給します。出力は 50 kW〜20 MW でモジュール構成可能です。' },
+      { q: '電圧と保護等級の選択肢は？', a: 'AC 0.4 / 6 / 10 kV（高圧直接加熱を含む）。屋内プラントは IP43、コンテナ屋外型は IP54。準拠規格は GB/T 39288、IEC 60335。' },
+      { q: '無人運転は可能ですか？', a: 'PLC 制御により完全無人運転に対応し、高速真空接触器と高圧ヒューズ保護を統合しています。オフピーク電力や余剰再エネ電力が得られる地域暖房・工業用蒸気負荷に適用します。' },
+    ],
+  },
+};
+products.forEach((item) => {
+  if (!item.productFaqs && extraProductFaqs[item.slug]) item.productFaqs = extraProductFaqs[item.slug];
+});
+
 interface IndustryItem {
   slug: string;
   icon: typeof Sun;
@@ -7261,17 +7376,33 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
   const pageDesc = product.seoDesc?.[locale] || product.summary;
 
   // Generate Product-specific FAQ Schema for Rich Snippets
+  const SITE_ORIGIN_LD = 'https://www.feichipower.com';
+  const crumbLabels = { en: ['Home', 'Products'], zh: ['首页', '产品中心'], ru: ['Главная', 'Продукция'], es: ['Inicio', 'Productos'], ja: ['ホーム', '製品'] }[locale] || ['Home', 'Products'];
   const productFaqSchema = product.productFaqs?.[locale] ? {
     '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: product.productFaqs[locale].map((f) => ({
-      '@type': 'Question',
-      name: f.q,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: f.a,
+    '@graph': [
+      {
+        '@type': 'FAQPage',
+        '@id': `${SITE_ORIGIN_LD}/${locale}/products/${product.slug}#faq`,
+        mainEntity: product.productFaqs[locale].map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: f.a,
+          },
+        })),
       },
-    })),
+      {
+        '@type': 'BreadcrumbList',
+        '@id': `${SITE_ORIGIN_LD}/${locale}/products/${product.slug}#breadcrumb`,
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: crumbLabels[0], item: `${SITE_ORIGIN_LD}/${locale}/` },
+          { '@type': 'ListItem', position: 2, name: crumbLabels[1], item: `${SITE_ORIGIN_LD}/${locale}/products/` },
+          { '@type': 'ListItem', position: 3, name: localizedProduct(product, locale), item: `${SITE_ORIGIN_LD}/${locale}/products/${product.slug}` },
+        ],
+      },
+    ],
   } : undefined;
 
   return (
