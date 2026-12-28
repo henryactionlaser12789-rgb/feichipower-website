@@ -49,6 +49,76 @@ function alternatesFor(pathname, allPaths) {
   return map;
 }
 
+const SECTION_LABELS = {
+  en: { home: 'Home', products: 'Products', industries: 'Industries', resources: 'Resources', about: 'About us', contact: 'Contact' },
+  ru: { home: 'Главная', products: 'Продукция', industries: 'Отрасли', resources: 'Ресурсы', about: 'О компании', contact: 'Контакты' },
+  zh: { home: '首页', products: '产品中心', industries: '行业应用', resources: '技术资源', about: '关于我们', contact: '联系我们' },
+  ja: { home: 'ホーム', products: '製品', industries: '業界別', resources: '技術資料', about: '会社概要', contact: 'お問い合わせ' },
+  es: { home: 'Inicio', products: 'Productos', industries: 'Industrias', resources: 'Recursos', about: 'Empresa', contact: 'Contacto' },
+};
+
+const stripHtml = (s) => String(s || '').replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+
+/**
+ * 兜底结构化数据：页面既没有人工 override，也没有 <Seo schema> 时，
+ * 用 canonical + 渲染后的 H1 + 路径层级合成 WebPage/TechArticle + BreadcrumbList。
+ */
+function buildFallbackLd(pathname, head, content, locale, allPaths) {
+  const labels = SECTION_LABELS[locale] || SECTION_LABELS.en;
+  const canonical = head.canonical || ORIGIN + pathname;
+  const h1Match = content.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i);
+  const h1 = h1Match ? stripHtml(h1Match[1]) : '';
+  const pageName = h1 || stripHtml(head.title) || pathname;
+  const segs = pathname.split('/').filter(Boolean);
+  const section = segs[1] || '';
+  const isArticle = section === 'resources' && segs.length >= 3;
+  const isDetail = segs.length >= 3;
+
+  const pick = (candidate) => {
+    if (allPaths.has(candidate)) return candidate;
+    const alt = candidate.endsWith('/') ? candidate.slice(0, -1) : candidate + '/';
+    return allPaths.has(alt) ? alt : candidate;
+  };
+
+  const crumbs = [{ name: labels.home, item: pick(`/${locale}/`) }];
+  if (section && labels[section]) {
+    const base = pick(`/${locale}/${section}/`);
+    crumbs.push({ name: labels[section], item: base });
+    if (isDetail && segs.length >= 3) crumbs.push({ name: pageName, item: canonical });
+  } else if (isDetail) {
+    crumbs.push({ name: pageName, item: canonical });
+  }
+
+  const breadcrumb = {
+    '@type': 'BreadcrumbList',
+    '@id': canonical + '#breadcrumb',
+    itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: ORIGIN + c.item })),
+  };
+
+  const pageNode = isArticle
+    ? {
+        '@type': 'TechArticle',
+        '@id': canonical + '#article',
+        headline: pageName,
+        description: stripHtml(head.description),
+        inLanguage: LANG_MAP[locale] || locale,
+        mainEntityOfPage: canonical,
+        url: canonical,
+        publisher: { '@type': 'Organization', name: 'Feichi Electrical', url: ORIGIN + '/' },
+      }
+    : {
+        '@type': 'WebPage',
+        '@id': canonical + '#webpage',
+        name: pageName,
+        description: stripHtml(head.description),
+        inLanguage: LANG_MAP[locale] || locale,
+        url: canonical,
+        isPartOf: { '@type': 'WebSite', name: 'Feichi Power', url: ORIGIN + '/' },
+      };
+
+  return { '@context': 'https://schema.org', '@graph': [pageNode, breadcrumb] };
+}
+
 function buildHtml(template, { pathname, locale, content, head, alternates }) {
   let html = template;
   html = html.replace(/<html[^>]*>/, `<html lang="${LANG_MAP[locale] || 'en'}">`);
@@ -111,13 +181,16 @@ async function main() {
         const ov = overrides[pathname];
         const locale = pathname.split('/')[1] || 'en';
         const rawLd = ov?.jsonLd ?? (ssrHead.schema ? [ssrHead.schema] : []);
-        const jsonLd = Array.isArray(rawLd) ? rawLd : rawLd ? [rawLd] : [];
+        let jsonLd = Array.isArray(rawLd) ? rawLd : rawLd ? [rawLd] : [];
         const head = {
           title: ov?.title || ssrHead.title || '',
           description: ov?.description || ssrHead.description || '',
           canonical: ov?.canonical || ORIGIN + pathname,
           jsonLd,
         };
+        if (jsonLd.length === 0) {
+          head.jsonLd = [buildFallbackLd(pathname, head, content, locale, allPaths)];
+        }
         const alternates = ov?.hreflang || alternatesFor(pathname, allPaths);
         const html = buildHtml(template, { pathname, locale, content, head, alternates });
         const outPath = path.join(distDir, ...pathname.split('/').filter(Boolean), 'index.html');

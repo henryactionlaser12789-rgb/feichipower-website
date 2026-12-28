@@ -7890,7 +7890,8 @@ function CasesPage({ locale }: { locale: Locale }) {
   );
 }
 
-function WhitepaperKnowledgeHub({ locale, initialSlug }: { locale: Locale; initialSlug?: string }) {
+function WhitepaperKnowledgeHub({ locale, initialSlug, titleAs = 'h1' }: { locale: Locale; initialSlug?: string; titleAs?: 'h1' | 'h2' }) {
+  const HeadingTag = titleAs;
   const [selectedId, setSelectedId] = useState<string>(() => {
     const initial = initialSlug ? whitepapersList.find((p) => p.slug === initialSlug) : null;
     return initial ? initial.id : 'week-01';
@@ -8083,7 +8084,7 @@ function WhitepaperKnowledgeHub({ locale, initialSlug }: { locale: Locale; initi
               {activePaper.categoryLabel[locale]}
             </span>
           </div>
-          <h1 style={{ font: '900 clamp(22px, 3vw, 32px)/1.2 var(--display)', color: '#ffffff', margin: '0 0 10px' }}>{displayTitle}</h1>
+          <HeadingTag style={{ font: '900 clamp(22px, 3vw, 32px)/1.2 var(--display)', color: '#ffffff', margin: '0 0 10px' }}>{displayTitle}</HeadingTag>
           {subtitle && (
             <p style={{ fontSize: '15px', color: '#94a3b8', lineHeight: 1.6, margin: '0 0 16px', maxWidth: '850px' }}>
               {subtitle}
@@ -8562,7 +8563,7 @@ function ResourcesPage({ locale }: { locale: Locale }) {
             />
 
             {/* 12-Week Interactive Engineering Knowledge Hub */}
-            <WhitepaperKnowledgeHub locale={locale} />
+            <WhitepaperKnowledgeHub locale={locale} titleAs="h2" />
 
             <div style={{ marginTop: '60px' }}>
               <SectionTitle
@@ -9352,14 +9353,9 @@ function ResourceDetailPage({ locale, slug }: { locale: Locale; slug: string }) 
     <>
       <Seo locale={locale} title={`${title} | Feichi Electrical`} description={summary} />
       <main>
-        <PageHero
-          eyebrow="ENGINEERING WHITEPAPER / TECHNICAL GUIDE"
-          title={title}
-          copy={summary}
-          image="/images/switchgear.webp"
-        />
         <section className="section">
           <div className="wrap">
+            <p className="eyebrow">ENGINEERING WHITEPAPER / TECHNICAL GUIDE</p>
             <WhitepaperKnowledgeHub locale={locale} initialSlug={slug} />
           </div>
         </section>
