@@ -182,6 +182,18 @@ async function main() {
         const locale = pathname.split('/')[1] || 'en';
         const rawLd = ov?.jsonLd ?? (ssrHead.schema ? [ssrHead.schema] : []);
         let jsonLd = Array.isArray(rawLd) ? rawLd : rawLd ? [rawLd] : [];
+        // override 与页面 <Seo schema> 同时存在时，按 @type 去重合并（例如商品页保留 Product override 并补上 FAQPage）
+        if (ov?.jsonLd && ssrHead.schema) {
+          const typesOf = (node) => (node && Array.isArray(node['@graph']) ? node['@graph'].map((n) => n['@type']) : [node && node['@type']]);
+          const present = new Set(jsonLd.flatMap(typesOf).filter(Boolean));
+          const extra = Array.isArray(ssrHead.schema) ? ssrHead.schema : [ssrHead.schema];
+          for (const node of extra) {
+            const nodeTypes = typesOf(node).filter(Boolean);
+            if (nodeTypes.length && nodeTypes.every((tp) => present.has(tp))) continue;
+            jsonLd.push(node);
+            nodeTypes.forEach((tp) => present.add(tp));
+          }
+        }
         const head = {
           title: ov?.title || ssrHead.title || '',
           description: ov?.description || ssrHead.description || '',
