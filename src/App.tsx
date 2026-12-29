@@ -9138,11 +9138,14 @@ Direct Engineer Contact: Henry (henry@feichipower.com | +86 155 6620 6930)`;
       'Page URL': typeof window !== 'undefined' ? window.location.href : '',
       Locale: locale,
     };
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 20000);
     try {
       const res = await fetch(RFQ_SUBMIT_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify(payload),
+        signal: controller.signal,
       });
       const data = (await res.json().catch(() => ({}))) as { success?: string | boolean };
       const ok = res.ok && (data.success === true || data.success === 'true');
@@ -9151,6 +9154,7 @@ Direct Engineer Contact: Henry (henry@feichipower.com | +86 155 6620 6930)`;
     } catch {
       setSubmitError(RFQ_SUBMIT_ERROR[locale] || RFQ_SUBMIT_ERROR.en);
     } finally {
+      clearTimeout(timeoutId);
       setSending(false);
     }
   };
