@@ -256,6 +256,18 @@ async function main() {
             present.add(n['@type']);
           }
         }
+        // 面包屑：override 里个别 ListItem 缺少 item 字段，Google 报「路径」错误。按位置补齐 URL。
+        for (const node of jsonLd) {
+          if (!node || node['@type'] !== 'BreadcrumbList' || !Array.isArray(node.itemListElement)) continue;
+          const segs = pathname.split('/').filter(Boolean);
+          for (const li of node.itemListElement) {
+            if (!li || typeof li !== 'object' || li.item) continue;
+            const pos = Number(li.position || 0);
+            if (pos <= 1) li.item = `${ORIGIN}/${locale}/`;
+            else if (pos === 2) li.item = `${ORIGIN}/${locale}/${segs[1] || ''}/`;
+            else li.item = ORIGIN + pathname;
+          }
+        }
         const head = {
           title: clampMeta(ov?.title || ssrHead.title || '', 65),
           description: clampMeta(ov?.description || ssrHead.description || '', 160),
