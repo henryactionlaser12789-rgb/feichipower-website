@@ -53,6 +53,7 @@ const localeLabels: Record<Locale, string> = {
 import { TechnicalDrawingPlaceholder } from './TechnicalDrawing';
 import { trackRouteChange, trackRfqResult } from './lib/analytics';
 import { resourceHasLocale } from './resourceLocales';
+import { localizedProductText } from './productTranslations';
 
 const heroImage = '/images/syfcdq/feichi_overseas_substation_hero.webp';
 const factoryGateImage = '/images/syfcdq/feichi_factory_gate_hero.webp';
@@ -7418,7 +7419,12 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
 
   const rawPageTitle = product.seoTitle?.[locale] || localizedProduct(product, locale);
   const pageTitle = product.seoTitle?.[locale] || `${shortSeoTitle(rawPageTitle, product.slug, 50)} | Feichi Electrical`;
-  const pageDesc = product.seoDesc?.[locale] || product.summary;
+  const pText = localizedProductText(product.slug, locale);
+  const pSummary = pText?.summary ?? product.summary;
+  const pTag = pText?.tag ?? product.tag;
+  const pHighlights = pText?.highlights ?? product.highlights;
+  const pApplications = pText?.applications ?? product.applications;
+  const pageDesc = product.seoDesc?.[locale] || pSummary;
   const guideLabels = PRODUCT_GUIDE_LABELS[locale] || PRODUCT_GUIDE_LABELS.en;
   // 反向内链：列出把该产品列为相关设备的工程白皮书（仅限当前语言有独立页面的）
   const productGuides = whitepapersList
@@ -7437,8 +7443,9 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
       '@type': 'Product',
       '@id': `${productUrlLD}#product`,
       name: localizedProduct(product, locale),
+      description: pSummary,
       url: productUrlLD,
-      category: product.tag,
+      category: pTag,
       brand: { '@type': 'Brand', name: 'Feichi Electrical' },
       manufacturer: { '@type': 'Organization', name: 'Shenyang Feichi Electrical Equipment Co., Ltd.' },
       additionalProperty: specLabels.map((label, i) => ({ '@type': 'PropertyValue', name: label, value: specValues[i] })).filter((entry) => Boolean(entry.value)),
@@ -7470,7 +7477,7 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
     <>
       <Seo locale={locale} title={pageTitle} description={pageDesc} schema={productSchema} />
       <main>
-        <PageHero eyebrow={`EQUIPMENT SYSTEM / ${product.tag}`} title={localizedProduct(product, locale)} copy={product.summary} image={product.image} />
+        <PageHero eyebrow={`EQUIPMENT SYSTEM / ${pTag}`} title={localizedProduct(product, locale)} copy={pSummary} image={product.image} />
 
         <section className="section detail-section">
           <div className="wrap detail-grid">
@@ -7524,7 +7531,7 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
               <div className="detail-features">
                 <h3>Key Design & Engineering Highlights</h3>
                 <ul className="check-list">
-                  {product.highlights.map((item, idx) => (
+                  {pHighlights.map((item, idx) => (
                     <li key={idx}>
                       <Check size={18} />
                       <span>{item}</span>
@@ -7614,7 +7621,7 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
               <div className="aside-box">
                 <span className="card-index">RECOMMENDED APPLICATIONS</span>
                 <ul className="app-tag-list">
-                  {product.applications.map((app, i) => (
+                  {pApplications.map((app, i) => (
                     <li key={i}>{app}</li>
                   ))}
                 </ul>
