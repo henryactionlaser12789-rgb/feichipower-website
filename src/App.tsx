@@ -1,4 +1,4 @@
-import { Component, useEffect, useState, useMemo, type ErrorInfo, type ReactNode } from 'react';
+import { Component, useEffect, useState, useMemo, type ErrorInfo, type ReactNode, type CSSProperties } from 'react';
 import { BrowserRouter, Link, NavLink, Navigate, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom';
 import {
   ArrowDownRight,
@@ -52,6 +52,7 @@ const localeLabels: Record<Locale, string> = {
 
 import { TechnicalDrawingPlaceholder } from './TechnicalDrawing';
 import { trackRouteChange, trackRfqResult } from './lib/analytics';
+import { resourceHasLocale } from './resourceLocales';
 
 const heroImage = '/images/syfcdq/feichi_overseas_substation_hero.webp';
 const factoryGateImage = '/images/syfcdq/feichi_factory_gate_hero.webp';
@@ -8178,26 +8179,15 @@ function WhitepaperKnowledgeHub({ locale, initialSlug, titleAs = 'h1' }: { local
         {filteredPapers.map((paper) => {
           const isCurrent = paper.id === selectedId;
           const pTitle = formatPaperTitle(paper.title[locale] || paper.title.en);
-          return (
-            <div
-              key={paper.id}
-              onClick={() => {
-                setSelectedId(paper.id);
-                const el = document.getElementById('active-whitepaper-reader');
-                if (el) el.scrollIntoView({ behavior: 'smooth' });
-              }}
-              style={{
-                background: isCurrent ? 'linear-gradient(145deg, rgba(249,115,22,0.15), rgba(15,23,42,0.9))' : 'var(--panel)',
-                border: isCurrent ? '1.5px solid var(--orange)' : '1px solid var(--border)',
-                borderRadius: '8px',
-                padding: '16px',
-                cursor: 'pointer',
-                transition: 'all 0.2s',
-                display: 'flex',
-                flexDirection: 'column',
-                justifyContent: 'space-between',
-              }}
-            >
+          // 只有当该语言的独立页面确实存在（sitemap 收录 → 已预渲染）时才输出可抓取链接
+          const localized = resourceHasLocale(paper.slug, locale);
+          const select = () => {
+            setSelectedId(paper.id);
+            const el = document.getElementById('active-whitepaper-reader');
+            if (el) el.scrollIntoView({ behavior: 'smooth' });
+          };
+          const cardBody = (
+            <>
               <div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px' }}>
                   <span style={{ fontSize: '11px', fontWeight: 800, color: 'var(--orange)', background: 'rgba(249,115,22,0.12)', padding: '2px 8px', borderRadius: '4px', border: '1px solid var(--orange-glow)' }}>
@@ -8215,6 +8205,30 @@ function WhitepaperKnowledgeHub({ locale, initialSlug, titleAs = 'h1' }: { local
               <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '12.5px', fontWeight: 600, color: isCurrent ? 'var(--orange)' : 'var(--muted)' }}>
                 <BookOpen size={13} /> {locale === 'zh' ? (isCurrent ? '正在阅读' : '查看完整解析') : isCurrent ? 'Currently Reading' : 'Read Guide'}
               </div>
+            </>
+          );
+          const cardStyle: CSSProperties = {
+            background: isCurrent ? 'linear-gradient(145deg, rgba(249,115,22,0.15), rgba(15,23,42,0.9))' : 'var(--panel)',
+            border: isCurrent ? '1.5px solid var(--orange)' : '1px solid var(--border)',
+            borderRadius: '8px',
+            padding: '16px',
+            cursor: 'pointer',
+            transition: 'all 0.2s',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'space-between',
+          };
+          return localized ? (
+            <a
+              key={paper.id}
+              href={`/${locale}/resources/${paper.slug}`}
+              style={{ ...cardStyle, textDecoration: 'none', color: 'inherit' }}
+            >
+              {cardBody}
+            </a>
+          ) : (
+            <div key={paper.id} onClick={select} style={cardStyle}>
+              {cardBody}
             </div>
           );
         })}
