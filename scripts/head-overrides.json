@@ -440,21 +440,8 @@
     ]
   },
   "/en/industries/renewable-energy": {
-    "title": "Solar, Wind & BESS Substations | Feichi Electrical",
-    "description": "Step-up and collection substations for utility-scale solar, wind and battery storage, built around Feichi compact substations and E-House cabins.",
-    "canonical": "https://www.feichipower.com/en/industries/renewable-energy",
-    "jsonLd": {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "name": "Solar, Wind & BESS Substations",
-      "url": "https://www.feichipower.com/en/industries/renewable-energy",
-      "inLanguage": "en",
-      "isPartOf": {
-        "@type": "WebSite",
-        "name": "Feichi Electrical",
-        "url": "https://www.feichipower.com/en/"
-      }
-    }
+    "title": "Solar & Renewable Energy Solutions | Feichi Electrical",
+    "description": "Step-up and collection substations for utility-scale solar, wind and battery storage, built on Feichi compact substations and E-House cabins."
   },
   "/en/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide": {
     "title": "35-110 kV Modular Prefabricated Substation & GIS Guide",
@@ -2103,5 +2090,141 @@
   },
   "/es/resources/iec-62271-202-vs-gb-17467-substation-type-test-certification-guide": {
     "title": "IEC 62271-202 vs GB/T 17467: ensayos de tipo | Feichi"
+  },
+  "/en/industries/commercial-buildings": {
+    "title": "Commercial Infrastructure & Campuses | Feichi Electrical",
+    "description": "Epoxy cast resin dry-type transformers and low-noise distribution panels for basements and rooftop plant rooms: tight footprint, zero fire hazard."
+  },
+  "/zh/industries/commercial-buildings": {
+    "title": "商业楼宇与公共基础设施 | Feichi Electrical",
+    "description": "环氧浇注干式变压器与低噪声模块化配电柜，适配地下室与屋顶配电房，占地小、无火灾隐患。"
+  },
+  "/ja/industries/commercial-buildings": {
+    "title": "商業施設・キャンパス給電 | Feichi Electrical",
+    "description": "エポキシ注型乾式変圧器と低騒音の分電盤。地下・屋上電気室の限られたスペースに適合し、火災リスクを抑えます。"
+  },
+  "/es/industries/commercial-buildings": {
+    "title": "Edificios Comerciales e Infraestructura | Feichi Electrical",
+    "description": "Transformadores secos de resina epoxi y paneles de distribución de bajo ruido para sótanos y azoteas: espacio reducido y sin riesgo de incendio."
+  },
+  "/ru/industries/commercial-buildings": {
+    "title": "Коммерческая недвижимость, ЦОД и объекты ЖКХ | Feichi",
+    "description": "Сухие трансформаторы с эпоксидной заливкой и малошумные распределительные панели для подвалов и электрощитовых на крыше: компактно и без риска возгорания."
+  },
+  "/en/industries/industrial-manufacturing": {
+    "title": "Heavy Industry & Manufacturing Solutions | Feichi Electrical",
+    "description": "Rugged power distribution for automation lines, heavy motor drives and industrial heating, protected against voltage sags and harmonic loads."
+  },
+  "/zh/industries/industrial-manufacturing": {
+    "title": "重型制造与工矿配电 | Feichi Electrical",
+    "description": "面向自动化产线、重载电机驱动与工业加热的耐用型配电方案，抵御电压暂降与谐波负载。"
+  },
+  "/ja/industries/industrial-manufacturing": {
+    "title": "重工業・製造プラント配電 | Feichi Electrical",
+    "description": "自動化ライン、大型モータドライブ、工業加熱を電圧降下と高調波から守る堅牢な配電ソリューション。"
+  },
+  "/es/industries/industrial-manufacturing": {
+    "title": "Industria Pesada y Manufactura | Feichi Electrical",
+    "description": "Distribución eléctrica robusta para líneas de automatización, motores pesados y calentamiento industrial, protegida frente a caídas de tensión y armónicos."
+  },
+  "/ru/industries/industrial-manufacturing": {
+    "title": "Тяжелая промышленность и металлургия | Feichi Electrical",
+    "description": "Надёжное распределение питания для автоматизированных линий, мощных приводов и промышленного нагрева: защита от просадок напряжения и гармоник."
+  },
+  "/en/industries/petrochemical": {
+    "title": "Petrochemical & Process Plants Solutions | Feichi Electrical",
+    "description": "Power distribution and FC-N2 PSA nitrogen systems with positive-pressure cabins and explosion-proof purging for mines, refineries and chemical plants."
+  },
+  "/zh/industries/petrochemical": {
+    "title": "石油化工与矿用防爆 | Feichi Electrical",
+    "description": "面向矿山、炼油与化工厂的配电与 FC-N2 制氮系统：正压通风舱体与防爆氮气置换。"
+  },
+  "/ja/industries/petrochemical": {
+    "title": "石油化学・鉱山防爆 | Feichi Electrical",
+    "description": "炭鉱・製油所・化学プラント向けの配電と FC-N2 PSA 窒素発生装置。正圧換気キャビンと防爆窒素パージを装備。"
+  },
+  "/es/industries/petrochemical": {
+    "title": "Petroquímica y Minería Segura | Feichi Electrical",
+    "description": "Distribución eléctrica y sistemas de nitrógeno PSA FC-N2 con cabinas presurizadas y purga antideflagrante para minas, refinerías y plantas químicas."
+  },
+  "/ru/industries/petrochemical": {
+    "title": "Нефтегазовый сектор и горнорудная безопасность | Feichi",
+    "description": "Распределение питания и азотные станции FC-N2 PSA: кабины с избыточным давлением и взрывозащищённая азотная продувка для шахт, НПЗ и химпроизводств."
+  },
+  "/en/industries/ports-airports": {
+    "title": "Ports, Logistics & Airports Solutions | Feichi Electrical",
+    "description": "Outdoor prefabricated substations and shore-to-ship frequency converters built for coastal humidity, salt fog and heavy gantry crane loads."
+  },
+  "/zh/industries/ports-airports": {
+    "title": "港口物流与航空枢纽 | Feichi Electrical",
+    "description": "户外预装式变电站与岸电变频系统，耐受沿海潮湿、盐雾及重型门机负荷。"
+  },
+  "/ja/industries/ports-airports": {
+    "title": "港湾・物流ハブ・空港電力 | Feichi Electrical",
+    "description": "屋外プレハブ変電所と接岸電源用周波数変換装置。沿岸の湿気・塩害・ガントリークレーンの重負荷に対応します。"
+  },
+  "/es/industries/ports-airports": {
+    "title": "Puertos, Aeropuertos y Logística | Feichi Electrical",
+    "description": "Subestaciones prefabricadas exterior y convertidores de frecuencia para buques, resistentes a humedad costera, niebla salina y cargas de grúa."
+  },
+  "/ru/industries/ports-airports": {
+    "title": "Морские порты, логистические хабы и аэропорты | Feichi",
+    "description": "Наружные комплектные подстанции и преобразователи частоты для питания судов: стойкость к приморской влажности, солевому туману и нагрузкам кранов."
+  },
+  "/en/industries/rail-transit": {
+    "title": "Rail Transit & Traction Power Solutions | Feichi Electrical",
+    "description": "Metal-clad MV switchgear and dry-type transformers built to rail traction power standards for 24/7 metro and railway supply."
+  },
+  "/zh/industries/rail-transit": {
+    "title": "城市轨道交通与牵引供电 | Feichi Electrical",
+    "description": "符合轨道交通牵引供电标准的金属铠装中压开关柜与干式变压器，保障地铁与铁路全天候供电。"
+  },
+  "/ja/industries/rail-transit": {
+    "title": "鉄道・軌道交通電力システム | Feichi Electrical",
+    "description": "鉄道牽引電力規格に適合する金属閉鎖形中圧開閉装置と乾式変圧器。地下鉄・鉄道の 24 時間安定給電を支えます。"
+  },
+  "/es/industries/rail-transit": {
+    "title": "Tracción y Transporte Ferroviario | Feichi Electrical",
+    "description": "Celdas de MT con aislamiento metálico y transformadores secos conformes a normas de tracción ferroviaria para suministro 24/7 en metro y ferrocarril."
+  },
+  "/ru/industries/rail-transit": {
+    "title": "Железнодорожный транспорт и тяговые подстанции | Feichi",
+    "description": "Ячейки КРУ с металлической изоляцией и сухие трансформаторы по нормам тягового электроснабжения для метро и железных дорог 24/7."
+  },
+  "/zh/industries/renewable-energy": {
+    "title": "光伏与新能源并网 | Feichi Electrical",
+    "description": "面向地面光伏、风电与储能的升压汇集变电站，基于飞驰紧凑型箱变与预制舱 E-House。"
+  },
+  "/ja/industries/renewable-energy": {
+    "title": "太陽光・再生可能エネルギー | Feichi Electrical",
+    "description": "大規模太陽光・風力・蓄電池向けの昇圧・集電用変電所。Feichi のコンパクト変電所と E-House で構成。"
+  },
+  "/es/industries/renewable-energy": {
+    "title": "Energía Solar y Renovable | Feichi Electrical",
+    "description": "Subestaciones de elevación y colectoras para solar, eólica y almacenamiento a escala de utilidad, con subestaciones compactas y cabinas E-House de Feichi."
+  },
+  "/ru/industries/renewable-energy": {
+    "title": "Солнечная и ветровая энергетика (ВИЭ) | Feichi Electrical",
+    "description": "Повышающие и сборные подстанции для солнечных, ветровых и накопительных электростанций на базе КТП и блок-модулей E-House Feichi."
+  },
+  "/en/products/distribution-boxes": {
+    "title": "XL-21 / JP Power Distribution Board | Feichi Electrical",
+    "description": "Wall-mounted and floor-standing low-voltage distribution boxes for motor control, lighting and branch circuits: standard XL-21 / JP models or custom builds."
+  },
+  "/zh/products/distribution-boxes": {
+    "title": "XL-21 动力配电箱 / 综合配电柜 | Feichi Electrical",
+    "description": "壁挂式与落地式低压配电箱，用于电机控制、照明与动力支路，标准 XL-21 / JP 柜型或按需定制。"
+  },
+  "/ja/products/distribution-boxes": {
+    "title": "XL-21 / JP 動力分電盤・総合配電盤 | Feichi Electrical",
+    "description": "壁掛け・床上設置の低圧分電盤。電動機制御、照明、動力分岐に使用でき、XL-21 / JP 標準型または特注製作に対応。"
+  },
+  "/es/products/distribution-boxes": {
+    "title": "Cuadros de distribución XL-21 / JP | Feichi Electrical",
+    "description": "Cuadros de baja tensión de pared o de piso para control de motores, alumbrado y circuitos derivados: modelos XL-21 / JP estándar o a medida."
+  },
+  "/ru/products/distribution-boxes": {
+    "title": "Низковольтные шкафы XL-21 / JP | Feichi Electrical",
+    "description": "Низковольтные распределительные щиты настенного и напольного исполнения для управления двигателями, освещения и ответвлений: стандарт XL-21 / JP или под заказ."
   }
 }
