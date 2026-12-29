@@ -743,12 +743,231 @@
    "source": "/ru/industries/",
    "destination": "/ru/industries",
    "statusCode": 301
-  }
- ],
- "rewrites": [
+  },
   {
-   "source": "/((?!assets/|images/|downloads/).*)",
-   "destination": "/index.html"
+   "source": "/es/industries/commercial-buildings/",
+   "destination": "/es/industries/commercial-buildings",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/industries/industrial-manufacturing/",
+   "destination": "/es/industries/industrial-manufacturing",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/industries/petrochemical/",
+   "destination": "/es/industries/petrochemical",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/industries/ports-airports/",
+   "destination": "/es/industries/ports-airports",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/industries/rail-transit/",
+   "destination": "/es/industries/rail-transit",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/industries/renewable-energy/",
+   "destination": "/es/industries/renewable-energy",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/products/box-substation/",
+   "destination": "/es/products/box-substation",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/products/distribution-boxes/",
+   "destination": "/es/products/distribution-boxes",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/products/dry-type-transformers/",
+   "destination": "/es/products/dry-type-transformers",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/products/mv-lv-switchgear/",
+   "destination": "/es/products/mv-lv-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/products/oil-immersed-transformers/",
+   "destination": "/es/products/oil-immersed-transformers",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/products/prefabricated-cabins/",
+   "destination": "/es/products/prefabricated-cabins",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/products/psa-nitrogen-generator/",
+   "destination": "/es/products/psa-nitrogen-generator",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/industries/commercial-buildings/",
+   "destination": "/ja/industries/commercial-buildings",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/industries/industrial-manufacturing/",
+   "destination": "/ja/industries/industrial-manufacturing",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/industries/petrochemical/",
+   "destination": "/ja/industries/petrochemical",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/industries/ports-airports/",
+   "destination": "/ja/industries/ports-airports",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/industries/rail-transit/",
+   "destination": "/ja/industries/rail-transit",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/industries/renewable-energy/",
+   "destination": "/ja/industries/renewable-energy",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/products/box-substation/",
+   "destination": "/ja/products/box-substation",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/products/distribution-boxes/",
+   "destination": "/ja/products/distribution-boxes",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/products/dry-type-transformers/",
+   "destination": "/ja/products/dry-type-transformers",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/products/mv-lv-switchgear/",
+   "destination": "/ja/products/mv-lv-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/products/oil-immersed-transformers/",
+   "destination": "/ja/products/oil-immersed-transformers",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/products/prefabricated-cabins/",
+   "destination": "/ja/products/prefabricated-cabins",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/products/psa-nitrogen-generator/",
+   "destination": "/ja/products/psa-nitrogen-generator",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/industries/commercial-buildings/",
+   "destination": "/ru/industries/commercial-buildings",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/industries/industrial-manufacturing/",
+   "destination": "/ru/industries/industrial-manufacturing",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/industries/petrochemical/",
+   "destination": "/ru/industries/petrochemical",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/industries/ports-airports/",
+   "destination": "/ru/industries/ports-airports",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/industries/rail-transit/",
+   "destination": "/ru/industries/rail-transit",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/industries/renewable-energy/",
+   "destination": "/ru/industries/renewable-energy",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/industries/commercial-buildings/",
+   "destination": "/zh/industries/commercial-buildings",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/industries/industrial-manufacturing/",
+   "destination": "/zh/industries/industrial-manufacturing",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/industries/petrochemical/",
+   "destination": "/zh/industries/petrochemical",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/industries/ports-airports/",
+   "destination": "/zh/industries/ports-airports",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/industries/rail-transit/",
+   "destination": "/zh/industries/rail-transit",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/industries/renewable-energy/",
+   "destination": "/zh/industries/renewable-energy",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/products/box-substation/",
+   "destination": "/zh/products/box-substation",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/products/distribution-boxes/",
+   "destination": "/zh/products/distribution-boxes",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/products/dry-type-transformers/",
+   "destination": "/zh/products/dry-type-transformers",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/products/mv-lv-switchgear/",
+   "destination": "/zh/products/mv-lv-switchgear",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/products/oil-immersed-transformers/",
+   "destination": "/zh/products/oil-immersed-transformers",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/products/prefabricated-cabins/",
+   "destination": "/zh/products/prefabricated-cabins",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/products/psa-nitrogen-generator/",
+   "destination": "/zh/products/psa-nitrogen-generator",
+   "statusCode": 301
   }
  ],
  "headers": [
