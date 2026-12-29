@@ -9750,8 +9750,25 @@ const PRODUCT_UI_ZH: Record<string, string> = {
   "FACTORY WITNESS & TESTING": "工厂见证与试验",
   "Factory Acceptance Testing (FAT) with video live-stream verification or 3rd-party inspector witness (SGS / BV / TÜV).": "工厂验收试验（FAT），支持视频实时见证或第三方检验机构（SGS / BV / TÜV）现场见证。",
 };
+const PRODUCT_UI_RU: Record<string, string> = {
+  "Engineering Specifications & Operational Parameters": "Технические характеристики и рабочие параметры",
+  "Feichi Electrical supports full engineering customization based on your voltage rating, short-circuit withstand requirements, installation footprint, environmental severity class, and component vendor list.": "Feichi Electrical выполняет полную инженерную адаптацию под ваше напряжение, требования к стойкости КЗ, габариты установки, класс окружающей среды и перечень комплектующих.",
+  "Key Design & Engineering Highlights": "Ключевые конструктивные и инженерные особенности",
+  "TECHNICAL DOSSIER & SYSTEM ARCHITECTURE": "ТЕХНИЧЕСКОЕ ДОСЬЕ И АРХИТЕКТУРА СИСТЕМЫ",
+  "Engineering FAQs & Technical Q&A": "Инженерные вопросы и ответы",
+  "Download Technical Catalog": "Скачать технический каталог",
+  "WhatsApp Engineering Line": "Инженерная линия WhatsApp",
+  "RECOMMENDED APPLICATIONS": "РЕКОМЕНДУЕМЫЕ ПРИМЕНЕНИЯ",
+  "TECHNICAL SPECIFICATIONS & CAD": "ТЕХНИЧЕСКИЕ ХАРАКТЕРИСТИКИ И CAD",
+  "Manufactured by Shenyang Feichi Electrical Equipment Co., Ltd.": "Производитель: Shenyang Feichi Electrical Equipment Co., Ltd.",
+  "Browse Engineering Whitepapers & CAD": "Инженерные материалы и CAD",
+  "FACTORY WITNESS & TESTING": "ЗАВОДСКИЕ ИСПЫТАНИЯ И ПРИЁМКА",
+  "Factory Acceptance Testing (FAT) with video live-stream verification or 3rd-party inspector witness (SGS / BV / TÜV).": "Приёмо-сдаточные испытания (FAT) с онлайн-трансляцией или участием инспектора SGS / BV / TÜV."
+};
 function productUiLabel(key: string, locale: string): string {
-  return locale === 'zh' ? (PRODUCT_UI_ZH[key] || key) : key;
+  if (locale === 'zh') return PRODUCT_UI_ZH[key] || key;
+  if (locale === 'ru') return PRODUCT_UI_RU[key] || key;
+  return key;
 }
 
 const RELATED_LABELS: Record<string, { title: string; all: string; cta: string; tag: string }> = {
