@@ -7386,6 +7386,12 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
   const rawPageTitle = product.seoTitle?.[locale] || localizedProduct(product, locale);
   const pageTitle = product.seoTitle?.[locale] || `${shortSeoTitle(rawPageTitle, product.slug, 50)} | Feichi Electrical`;
   const pageDesc = product.seoDesc?.[locale] || product.summary;
+  const guideLabels = PRODUCT_GUIDE_LABELS[locale] || PRODUCT_GUIDE_LABELS.en;
+  // 反向内链：列出把该产品列为相关设备的工程白皮书（仅限当前语言有独立页面的）
+  const productGuides = whitepapersList
+    .filter((p) => resourceHasLocale(p.slug, locale) && relatedProductSlugs(p.slug).includes(product.slug))
+    .slice(0, 4)
+    .map((p) => ({ ...p, localizedTitle: formatPaperTitle((p.title as Record<string, string>)[locale] || p.title.en) }));
 
   // Generate Product-specific FAQ Schema for Rich Snippets
   const SITE_ORIGIN_LD = 'https://www.feichipower.com';
@@ -7599,6 +7605,35 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
             </div>
           </div>
         </section>
+
+        {/* Related Engineering Guides */}
+        {productGuides.length > 0 && (
+          <section className="section" style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }}>
+            <div className="wrap">
+              <p className="eyebrow">{guideLabels.eyebrow}</p>
+              <h2 style={{ font: '900 clamp(20px, 2.4vw, 28px)/1.2 var(--display)', margin: '0 0 10px', color: '#ffffff' }}>{guideLabels.title}</h2>
+              <p style={{ color: '#94a3b8', fontSize: '15px', lineHeight: 1.6, margin: '0 0 22px', maxWidth: '760px' }}>{guideLabels.copy}</p>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '16px' }}>
+                {productGuides.map((g) => (
+                  <a
+                    key={g.slug}
+                    href={`/${locale}/resources/${g.slug}`}
+                    style={{ display: 'block', padding: '18px 20px', background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.1)', borderRadius: '6px', textDecoration: 'none', color: 'inherit' }}
+                  >
+                    <span style={{ display: 'block', fontSize: '11px', letterSpacing: '0.12em', textTransform: 'uppercase', color: '#f88400', marginBottom: '8px' }}>
+                      {g.categoryLabel[locale] || g.categoryLabel.en}
+                    </span>
+                    <strong style={{ display: 'block', fontSize: '15.5px', lineHeight: 1.4, color: '#ffffff' }}>{g.localizedTitle}</strong>
+                    <span style={{ display: 'inline-block', marginTop: '10px', fontSize: '13px', fontWeight: 600, color: 'var(--cyan)' }}>{guideLabels.read} →</span>
+                  </a>
+                ))}
+              </div>
+              <div style={{ marginTop: '22px' }}>
+                <a className="button button-outline" href={`/${locale}/resources/`}>{guideLabels.all}</a>
+              </div>
+            </div>
+          </section>
+        )}
       </main>
     </>
   );
@@ -8073,28 +8108,6 @@ function WhitepaperKnowledgeHub({ locale, initialSlug, titleAs = 'h1' }: { local
   const activePaper = useMemo(() => {
     return whitepapersList.find((p) => p.id === selectedId) || whitepapersList[0];
   }, [selectedId]);
-
-  const formatPaperTitle = (rawTitle: string) => {
-    if (!rawTitle) return '';
-    // Format "Subject: Subtitle" into a clean headline or trim technical formula noise in card/header display
-    if (rawTitle.includes('Technical Whitepaper:')) {
-      const parts = rawTitle.split('Technical Whitepaper:');
-      return parts[0].trim();
-    }
-    if (rawTitle.includes('工程选型指南：')) {
-      const parts = rawTitle.split('工程选型指南：');
-      return parts[0].trim();
-    }
-    if (rawTitle.includes('：')) {
-      const parts = rawTitle.split('：');
-      return parts[0].trim();
-    }
-    if (rawTitle.includes(': ')) {
-      const parts = rawTitle.split(': ');
-      return parts[0].trim();
-    }
-    return rawTitle;
-  };
 
   const title = (activePaper.title as Record<string, string>)[locale] || activePaper.title.en;
   const displayTitle = formatPaperTitle(title);
@@ -9637,6 +9650,28 @@ function shortSeoDescription(raw: string, max = 152): string {
   return s.replace(/\.+$/, '') + '…';
 }
 
+
+function formatPaperTitle(rawTitle: string): string {
+  if (!rawTitle) return '';
+  // Format "Subject: Subtitle" into a clean headline or trim technical formula noise in card/header display
+  if (rawTitle.includes('Technical Whitepaper:')) {
+    return rawTitle.split('Technical Whitepaper:')[0].trim();
+  }
+  if (rawTitle.includes('工程选型指南：')) {
+    return rawTitle.split('工程选型指南：')[0].trim();
+  }
+  if (rawTitle.includes('：')) return rawTitle.split('：')[0].trim();
+  if (rawTitle.includes(': ')) return rawTitle.split(': ')[0].trim();
+  return rawTitle;
+}
+
+const PRODUCT_GUIDE_LABELS: Record<string, { eyebrow: string; title: string; copy: string; read: string; all: string }> = {
+  en: { eyebrow: 'ENGINEERING WHITEPAPERS', title: 'Technical guides for this equipment', copy: 'Sizing methods, IEC/GOST test requirements and failure-mode analysis written by our design office.', read: 'Read the guide', all: 'All technical guides' },
+  zh: { eyebrow: '工程白皮书', title: '该设备相关的技术指南', copy: '由设计部门编写的选型计算方法、IEC/GOST 试验要求与失效模式分析。', read: '阅读全文', all: '查看全部技术指南' },
+  ru: { eyebrow: 'ТЕХНИЧЕСКИЕ БЕЛЫЕ КНИГИ', title: 'Технические руководства по этому оборудованию', copy: 'Методики расчёта, требования стандартов IEC/ГОСТ и анализ отказов от нашего конструкторского бюро.', read: 'Читать руководство', all: 'Все технические руководства' },
+  es: { eyebrow: 'GUÍAS TÉCNICAS', title: 'Guías de ingeniería para este equipo', copy: 'Métodos de dimensionamiento, requisitos de ensayo IEC/GOST y análisis de fallas por nuestra oficina de diseño.', read: 'Leer la guía', all: 'Todas las guías técnicas' },
+  ja: { eyebrow: '技術ホワイトペーパー', title: 'この設備に関連する技術ガイド', copy: '設計部門がまとめた選定計算、IEC/GOST 試験要件、故障モード解析。', read: 'ガイドを読む', all: '技術ガイド一覧' },
+};
 
 const RELATED_LABELS: Record<string, { title: string; all: string; cta: string; tag: string }> = {
   en: { title: 'Related equipment for this application', all: 'View all products', cta: 'Send your SLD for a 24-hour engineering review', tag: 'Product' },
