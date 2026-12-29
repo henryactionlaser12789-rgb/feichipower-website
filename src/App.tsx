@@ -836,6 +836,39 @@ const products: ProductItem[] = [
       shortCircuitWithstand: '15 kA - 35 kA (1s)',
     },
     applications: ['Factory Motor Control Centers', 'Commercial HVAC & Pump Stations', 'Residential Distribution', 'Workshop Lighting & Socket Power'],
+    productFaqs: {
+      en: [
+        { q: 'What voltage and incoming current does the XL-21 / JP distribution board support?', a: 'Rated voltage covers AC 220 V / 380 V / 415 V / 690 V at 50/60 Hz, with an incoming breaker rating of 63 A to 800 A selected from your single-line diagram.' },
+        { q: 'What is the short-circuit withstand of this distribution board?', a: 'Short-time withstand is 15 kA to 35 kA for 1 s, depending on the main breaker and busbar arrangement, built to IEC 61439-1 / GB/T 7251.12.' },
+        { q: 'Can the cabinet be installed outdoors?', a: 'The standard indoor version is IP30 and the weatherproof outdoor version is IP54; both are rated for an ambient temperature of -25°C to +40°C.' },
+        { q: 'Can I specify breaker brands and extra functions?', a: 'Yes. ABB, Schneider Electric, Chint or other IEC-compliant breakers can be fitted, with optional smart metering, leakage protection and surge arresters in a powder-coated cold-rolled steel enclosure.' }
+      ],
+      zh: [
+        { q: 'XL-21 / JP 配电箱支持哪些电压和进线电流？', a: '额定电压覆盖 AC 220 V / 380 V / 415 V / 690 V，频率 50/60 Hz；进线断路器额定电流 63 A 至 800 A，按您的单线图选配。' },
+        { q: '这个配电箱的短路耐受能力是多少？', a: '按所选主断路器和母排布置，短时耐受电流为 15 kA 至 35 kA（1 s），依据 IEC 61439-1 / GB/T 7251.12 制造。' },
+        { q: '配电箱可以户外安装吗？', a: '标准户内型为 IP30，户外防雨型为 IP54；适用环境温度均为 -25°C 至 +40°C。' },
+        { q: '断路器品牌和附加功能可以定制吗？', a: '可以。可选 ABB、施耐德电气、正泰等符合 IEC 的断路器，并选配智能计量、漏电保护与浪涌保护器；箱体为冷轧钢板静电喷塑。' }
+      ],
+      ja: [
+        { q: 'XL-21 / JP 配電盤の定格電圧と主幹ブレーカーの容量は？', a: '定格電圧は AC 220 V / 380 V / 415 V / 690 V、周波数 50/60 Hz。主幹ブレーカーの定格電流は 63 A〜800 A で、単線結線図に合わせて選定します。' },
+        { q: '短絡耐量はどのくらいですか？', a: '主幹ブレーカーと母線配置に応じて 15 kA〜35 kA（1 秒）。IEC 61439-1 / GB/T 7251.12 に準拠して製作しています。' },
+        { q: '屋外に設置できますか？', a: '標準の屋内形は IP30、防雨形は IP54 です。いずれも周囲温度 -25°C〜+40°C の範囲で使用できます。' },
+        { q: 'ブレーカーのメーカーや付加機能は選べますか？', a: 'はい。ABB、シュナイダーエレクトリック、正泰など IEC 準拠のブレーカーを搭載でき、スマートメータ、漏電保護、避雷器をオプションで追加できます。筐体は冷間圧延鋼板の粉体塗装です。' }
+      ],
+      es: [
+        { q: '¿Qué tensión y corriente de entrada admite el cuadro XL-21 / JP?', a: 'La tensión nominal cubre AC 220 V / 380 V / 415 V / 690 V a 50/60 Hz, con interruptor de entrada de 63 A a 800 A seleccionado según su diagrama unifilar.' },
+        { q: '¿Cuál es la resistencia a cortocircuito del cuadro?', a: 'La resistencia de corta duración es de 15 kA a 35 kA durante 1 s, según el interruptor principal y la disposición de barras, conforme a IEC 61439-1 / GB/T 7251.12.' },
+        { q: '¿Se puede instalar en el exterior?', a: 'La versión interior estándar es IP30 y la versión intemperie es IP54; ambas están clasificadas para una temperatura ambiente de -25 °C a +40 °C.' },
+        { q: '¿Puedo especificar la marca de los interruptores y funciones adicionales?', a: 'Sí. Se pueden montar interruptores ABB, Schneider Electric, Chint u otras marcas conformes a IEC, con medición inteligente, protección diferencial y pararrayos opcionales, en envolvente de acero laminado en frío con pintura en polvo.' }
+      ],
+      ru: [
+        { q: 'На какое напряжение и ток рассчитан щит XL-21 / JP?', a: 'Номинальное напряжение — AC 220 / 380 / 415 / 690 В, частота 50/60 Гц; вводной автомат на 63–800 А подбирается по вашей однолинейной схеме.' },
+        { q: 'Какова стойкость щита к току короткого замыкания?', a: 'Кратковременная стойкость — 15–35 кА в течение 1 с в зависимости от вводного автомата и шинной системы; изготовление по IEC 61439-1 / GB/T 7251.12.' },
+        { q: 'Можно ли установить щит на улице?', a: 'Стандартное внутреннее исполнение — IP30, уличное всепогодное — IP54; температура окружающей среды от -25 °C до +40 °C.' },
+        { q: 'Можно ли выбрать бренд выключателей и дополнительные функции?', a: 'Да. Устанавливаются автоматы ABB, Schneider Electric, Chint и других производителей по IEC; опционально — учёт электроэнергии, УЗО и ограничители перенапряжений. Корпус — холоднокатаная сталь с порошковой окраской.' }
+      ]
+    },
+
   },
   {
     slug: 'psa-nitrogen-generator',
