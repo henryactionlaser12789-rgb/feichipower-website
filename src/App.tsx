@@ -9611,6 +9611,31 @@ function shortSeoDescription(raw: string, max = 152): string {
   return s.replace(/\.+$/, '') + '…';
 }
 
+
+const RELATED_LABELS: Record<string, { title: string; all: string; cta: string; tag: string }> = {
+  en: { title: 'Related equipment for this application', all: 'View all products', cta: 'Send your SLD for a 24-hour engineering review', tag: 'Product' },
+  zh: { title: '与该应用相关的设备', all: '查看全部产品', cta: '发送单线图，24 小时内获得工程评审', tag: '产品' },
+  ru: { title: 'Оборудование для этой задачи', all: 'Вся продукция', cta: 'Пришлите однолинейную схему — расчёт за 24 часа', tag: 'Продукция' },
+  es: { title: 'Equipos relacionados con esta aplicación', all: 'Ver todos los productos', cta: 'Envíe su diagrama unifilar para revisión en 24 h', tag: 'Producto' },
+  ja: { title: 'この用途に関連する設備', all: '製品一覧', cta: '単線結線図を送信して 24 時間以内に技術レビュー', tag: '製品' },
+};
+
+// 文章页原本没有任何指向产品页的内链；按主题关键词把每篇文章关联到 3 个产品页，兼顾内链权重与转化路径。
+function relatedProductSlugs(slug: string): string[] {
+  const rules: Array<[RegExp, string[]]> = [
+    [/sf6|rmu|ring-main|kyn28|gcs|mns|switchgear/, ['unisafe-switchgear', 'mv-lv-switchgear', 'blokset-switchgear']],
+    [/transformer|dga|scb14/, ['dry-type-transformers', 'oil-immersed-transformers', 'box-substation']],
+    [/nitrogen|psa|coal-mine/, ['psa-nitrogen-generator', 'prefabricated-cabins', 'distribution-boxes']],
+    [/svg|statcom|harmonic|power-quality/, ['mv-lv-switchgear', 'distribution-boxes', 'box-substation']],
+    [/sld|ats|bus-transfer|dual-power/, ['mv-lv-switchgear', 'distribution-boxes', 'mdmax-digital-switchgear']],
+    [/substation|ktp|kbsgzy|ehouse|e-house|modular|iec-62271-202|photovoltaic/, ['box-substation', 'prefabricated-cabins', 'mv-lv-switchgear']],
+  ];
+  for (const [re, list] of rules) {
+    if (re.test(slug)) return list;
+  }
+  return ['box-substation', 'mv-lv-switchgear', 'dry-type-transformers'];
+}
+
 function ResourceDetailPage({ locale, slug }: { locale: Locale; slug: string }) {
   const paper = whitepapersList.find((p) => p.slug === slug);
   if (!paper) {
@@ -9621,6 +9646,10 @@ function ResourceDetailPage({ locale, slug }: { locale: Locale; slug: string }) 
   const shortTitle = shortSeoTitle(title, slug);
   const seoSuffix = shortTitle.length > 38 ? ' | Feichi' : ' | Feichi Electrical';
   const seoDescription = shortSeoDescription(summary);
+  const related = relatedProductSlugs(slug)
+    .map((s) => products.find((p) => p.slug === s))
+    .filter((p): p is ProductItem => Boolean(p));
+  const rl = RELATED_LABELS[locale] || RELATED_LABELS.en;
   return (
     <>
       <Seo locale={locale} title={`${shortTitle}${seoSuffix}`} description={seoDescription} />
@@ -9629,6 +9658,24 @@ function ResourceDetailPage({ locale, slug }: { locale: Locale; slug: string }) 
           <div className="wrap">
             <p className="eyebrow">ENGINEERING WHITEPAPER / TECHNICAL GUIDE</p>
             <WhitepaperKnowledgeHub locale={locale} initialSlug={slug} />
+          </div>
+        </section>
+        <section className="section" style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }}>
+          <div className="wrap">
+            <p className="eyebrow">RELATED POWER EQUIPMENT</p>
+            <h2 style={{ font: '900 clamp(20px, 2.4vw, 28px)/1.2 var(--display)', margin: '0 0 20px', color: '#ffffff' }}>{rl.title}</h2>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '16px' }}>
+              {related.map((rp) => (
+                <a key={rp.slug} href={`/${locale}/products/${rp.slug}`} style={{ display: 'block', padding: '18px 20px', background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.1)', borderRadius: '6px', textDecoration: 'none', color: 'inherit' }}>
+                  <span style={{ display: 'block', fontSize: '11px', letterSpacing: '0.12em', textTransform: 'uppercase', color: '#f88400', marginBottom: '8px' }}>{rl.tag}</span>
+                  <strong style={{ display: 'block', fontSize: '16px', lineHeight: 1.35, color: '#ffffff' }}>{localizedProduct(rp, locale)}</strong>
+                </a>
+              ))}
+            </div>
+            <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap', marginTop: '24px' }}>
+              <a className="button button-orange" href={`/${locale}/contact/`}>{rl.cta}</a>
+              <a className="button button-outline" href={`/${locale}/products/`}>{rl.all}</a>
+            </div>
           </div>
         </section>
       </main>
