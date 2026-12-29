@@ -160,6 +160,24 @@ function buildHtml(template, { pathname, locale, content, head, alternates }) {
   }
   html = html.replace('</head>', `${links}  </head>`);
 
+  // Open Graph / Twitter share cards (per-page title, description, canonical URL)
+  const OG_IMAGE = ORIGIN + '/images/og-default.jpg';
+  const OG_LOCALES = { en: 'en_US', ru: 'ru_RU', zh: 'zh_CN', ja: 'ja_JP', es: 'es_ES' };
+  const isArticle = /^\/[a-z]{2}\/resources\/[^/]+/.test(pathname);
+  html = upsertProperty(html, 'og:title', head.title);
+  html = upsertProperty(html, 'og:description', head.description);
+  html = upsertProperty(html, 'og:url', canonical);
+  html = upsertProperty(html, 'og:type', isArticle ? 'article' : 'website');
+  html = upsertProperty(html, 'og:image', OG_IMAGE);
+  html = upsertProperty(html, 'og:image:width', '1200');
+  html = upsertProperty(html, 'og:image:height', '630');
+  html = upsertProperty(html, 'og:site_name', 'Feichi Electrical');
+  html = upsertProperty(html, 'og:locale', OG_LOCALES[locale] || 'en_US');
+  html = upsertMeta(html, 'twitter:card', 'summary_large_image');
+  html = upsertMeta(html, 'twitter:title', head.title);
+  html = upsertMeta(html, 'twitter:description', head.description);
+  html = upsertMeta(html, 'twitter:image', OG_IMAGE);
+
   if (head.jsonLd && head.jsonLd.length) {
     const scripts = head.jsonLd
       .map((obj) => `    <script type="application/ld+json">${JSON.stringify(obj).replace(/<\//g, '<\\/')}</script>`)
@@ -182,6 +200,13 @@ function buildHtml(template, { pathname, locale, content, head, alternates }) {
 function upsertMeta(html, name, content) {
   const tag = `<meta name="${name}" content="${escAttr(content)}" />`;
   const re = new RegExp(`<meta[^>]+name="${name}"[^>]*>`);
+  if (re.test(html)) return html.replace(re, tag);
+  return html.replace('</head>', `    ${tag}\n  </head>`);
+}
+
+function upsertProperty(html, property, content) {
+  const tag = `<meta property="${property}" content="${escAttr(content)}" />`;
+  const re = new RegExp(`<meta[^>]+property="${property}"[^>]*>`);
   if (re.test(html)) return html.replace(re, tag);
   return html.replace('</head>', `    ${tag}\n  </head>`);
 }
