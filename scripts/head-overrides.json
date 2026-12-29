@@ -2100,5 +2100,8 @@
   "/es/resources/": {
     "title": "Documentación técnica EPC y guías | Feichi Electrical",
     "description": "Descargue especificaciones técnicas completas y referencias de diagramas unifilares para consultores e ingenieros de proyectos EPC."
+  },
+  "/es/resources/iec-62271-202-vs-gb-17467-substation-type-test-certification-guide": {
+    "title": "IEC 62271-202 vs GB/T 17467: ensayos de tipo | Feichi"
   }
 }
