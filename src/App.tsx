@@ -51,6 +51,7 @@ const localeLabels: Record<Locale, string> = {
 };
 
 import { TechnicalDrawingPlaceholder } from './TechnicalDrawing';
+import { trackRouteChange, trackRfqResult } from './lib/analytics';
 
 const heroImage = '/images/syfcdq/feichi_overseas_substation_hero.webp';
 const factoryGateImage = '/images/syfcdq/feichi_factory_gate_hero.webp';
@@ -6588,9 +6589,18 @@ WhatsApp: +86 155 6620 6930 | Telegram: +86 155 6620 6930 (@feichipower) | Email
   );
 }
 
+function RouteAnalytics() {
+  const location = useLocation();
+  useEffect(() => {
+    trackRouteChange(location.pathname);
+  }, [location.pathname]);
+  return null;
+}
+
 function Layout({ locale, children }: { locale: Locale; children: ReactNode }) {
   return (
     <>
+      <RouteAnalytics />
       <Header locale={locale} />
       {children}
       <Footer locale={locale} />
@@ -9159,8 +9169,10 @@ Direct Engineer Contact: Henry (henry@feichipower.com | +86 155 6620 6930)`;
       const ok = res.ok && (data.success === true || data.success === 'true');
       if (!ok) throw new Error('delivery failed');
       setTicket(newTicket);
+      trackRfqResult('success', { equipment, locale });
     } catch {
       setSubmitError(RFQ_SUBMIT_ERROR[locale] || RFQ_SUBMIT_ERROR.en);
+      trackRfqResult('error', { equipment, locale });
     } finally {
       clearTimeout(timeoutId);
       setSending(false);
