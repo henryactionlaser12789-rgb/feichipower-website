@@ -7393,39 +7393,49 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
     .slice(0, 4)
     .map((p) => ({ ...p, localizedTitle: formatPaperTitle((p.title as Record<string, string>)[locale] || p.title.en) }));
 
-  // Generate Product-specific FAQ Schema for Rich Snippets
+  // Product structured data for every locale: Product + BreadcrumbList (+ FAQPage when localized FAQ exists)
   const SITE_ORIGIN_LD = 'https://www.feichipower.com';
   const crumbLabels = { en: ['Home', 'Products'], zh: ['首页', '产品中心'], ru: ['Главная', 'Продукция'], es: ['Inicio', 'Productos'], ja: ['ホーム', '製品'] }[locale] || ['Home', 'Products'];
-  const productFaqSchema = product.productFaqs?.[locale] ? {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'FAQPage',
-        '@id': `${SITE_ORIGIN_LD}/${locale}/products/${product.slug}#faq`,
-        mainEntity: product.productFaqs[locale].map((f) => ({
-          '@type': 'Question',
-          name: f.q,
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: f.a,
-          },
-        })),
-      },
-      {
-        '@type': 'BreadcrumbList',
-        '@id': `${SITE_ORIGIN_LD}/${locale}/products/${product.slug}#breadcrumb`,
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: crumbLabels[0], item: `${SITE_ORIGIN_LD}/${locale}/` },
-          { '@type': 'ListItem', position: 2, name: crumbLabels[1], item: `${SITE_ORIGIN_LD}/${locale}/products/` },
-          { '@type': 'ListItem', position: 3, name: localizedProduct(product, locale), item: `${SITE_ORIGIN_LD}/${locale}/products/${product.slug}` },
-        ],
-      },
-    ],
-  } : undefined;
+  const productUrlLD = `${SITE_ORIGIN_LD}/${locale}/products/${product.slug}`;
+  const specLabels = PRODUCT_SPEC_LABELS[locale] || PRODUCT_SPEC_LABELS.en;
+  const specValues = [product.specs.standards, product.specs.ratedVoltage, product.specs.ratedCapacity, product.specs.frequency, product.specs.ipRating, product.specs.ambientTemp, product.specs.enclosureMaterial, product.specs.shortCircuitWithstand];
+  const productGraph: Record<string, unknown>[] = [
+    {
+      '@type': 'Product',
+      '@id': `${productUrlLD}#product`,
+      name: localizedProduct(product, locale),
+      url: productUrlLD,
+      category: product.tag,
+      brand: { '@type': 'Brand', name: 'Feichi Electrical' },
+      manufacturer: { '@type': 'Organization', name: 'Shenyang Feichi Electrical Equipment Co., Ltd.' },
+      additionalProperty: specLabels.map((label, i) => ({ '@type': 'PropertyValue', name: label, value: specValues[i] })).filter((entry) => Boolean(entry.value)),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${productUrlLD}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: crumbLabels[0], item: `${SITE_ORIGIN_LD}/${locale}/` },
+        { '@type': 'ListItem', position: 2, name: crumbLabels[1], item: `${SITE_ORIGIN_LD}/${locale}/products/` },
+        { '@type': 'ListItem', position: 3, name: localizedProduct(product, locale), item: productUrlLD },
+      ],
+    },
+  ];
+  if (product.productFaqs?.[locale]) {
+    productGraph.push({
+      '@type': 'FAQPage',
+      '@id': `${productUrlLD}#faq`,
+      mainEntity: product.productFaqs[locale].map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    });
+  }
+  const productSchema = { '@context': 'https://schema.org', '@graph': productGraph };
 
   return (
     <>
-      <Seo locale={locale} title={pageTitle} description={pageDesc} schema={productFaqSchema} />
+      <Seo locale={locale} title={pageTitle} description={pageDesc} schema={productSchema} />
       <main>
         <PageHero eyebrow={`EQUIPMENT SYSTEM / ${product.tag}`} title={localizedProduct(product, locale)} copy={product.summary} image={product.image} />
 
@@ -9671,6 +9681,14 @@ const PRODUCT_GUIDE_LABELS: Record<string, { eyebrow: string; title: string; cop
   ru: { eyebrow: 'ТЕХНИЧЕСКИЕ БЕЛЫЕ КНИГИ', title: 'Технические руководства по этому оборудованию', copy: 'Методики расчёта, требования стандартов IEC/ГОСТ и анализ отказов от нашего конструкторского бюро.', read: 'Читать руководство', all: 'Все технические руководства' },
   es: { eyebrow: 'GUÍAS TÉCNICAS', title: 'Guías de ingeniería para este equipo', copy: 'Métodos de dimensionamiento, requisitos de ensayo IEC/GOST y análisis de fallas por nuestra oficina de diseño.', read: 'Leer la guía', all: 'Todas las guías técnicas' },
   ja: { eyebrow: '技術ホワイトペーパー', title: 'この設備に関連する技術ガイド', copy: '設計部門がまとめた選定計算、IEC/GOST 試験要件、故障モード解析。', read: 'ガイドを読む', all: '技術ガイド一覧' },
+};
+
+const PRODUCT_SPEC_LABELS: Record<string, string[]> = {
+  en: ['Compliance standards', 'Rated voltage (HV/LV)', 'Rated capacity range', 'Rated frequency', 'Ingress protection (IP)', 'Ambient temperature range', 'Enclosure / tank material', 'Short-circuit withstand'],
+  zh: ['执行标准', '额定电压（高压/低压）', '额定容量范围', '额定频率', '防护等级（IP）', '环境温度范围', '外壳 / 油箱材质', '短路耐受能力'],
+  ja: ['準拠規格', '定格電圧（高圧/低圧）', '定格容量範囲', '定格周波数', '保護等級（IP）', '周囲温度範囲', '外箱・タンク材質', '短絡耐力'],
+  es: ['Normas aplicables', 'Tensión nominal (MT/BT)', 'Rango de potencia nominal', 'Frecuencia nominal', 'Grado de protección (IP)', 'Rango de temperatura ambiente', 'Material de envolvente o tanque', 'Resistencia a cortocircuito'],
+  ru: ['Нормативы', 'Номинальное напряжение (ВН/НН)', 'Диапазон номинальной мощности', 'Номинальная частота', 'Степень защиты (IP)', 'Диапазон температуры окружающей среды', 'Материал корпуса или бака', 'Стойкость к току КЗ'],
 };
 
 const RELATED_LABELS: Record<string, { title: string; all: string; cta: string; tag: string }> = {

@@ -234,18 +234,26 @@ async function main() {
         const ssrHead = globalThis.__SSR_HEAD__ || {};
         const ov = overrides[pathname];
         const locale = pathname.split('/')[1] || 'en';
-        const rawLd = ov?.jsonLd ?? (ssrHead.schema ? [ssrHead.schema] : []);
-        let jsonLd = Array.isArray(rawLd) ? rawLd : rawLd ? [rawLd] : [];
-        // override 与页面 <Seo schema> 同时存在时，按 @type 去重合并（例如商品页保留 Product override 并补上 FAQPage）
-        if (ov?.jsonLd && ssrHead.schema) {
-          const typesOf = (node) => (node && Array.isArray(node['@graph']) ? node['@graph'].map((n) => n['@type']) : [node && node['@type']]);
-          const present = new Set(jsonLd.flatMap(typesOf).filter(Boolean));
-          const extra = Array.isArray(ssrHead.schema) ? ssrHead.schema : [ssrHead.schema];
-          for (const node of extra) {
-            const nodeTypes = typesOf(node).filter(Boolean);
-            if (nodeTypes.length && nodeTypes.every((tp) => present.has(tp))) continue;
-            jsonLd.push(node);
-            nodeTypes.forEach((tp) => present.add(tp));
+        const flattenLd = (x) => {
+          const arr = Array.isArray(x) ? x : x ? [x] : [];
+          const out = [];
+          for (const n of arr) {
+            if (n && Array.isArray(n['@graph'])) out.push(...n['@graph'].filter(Boolean));
+            else if (n) out.push(n);
+          }
+          return out;
+        };
+        const withContext = (n) => ({ '@context': 'https://schema.org', ...n });
+        // override 优先，按 @type 逐个补进页面 <Seo schema> 中 override 没有的类型（避免同类型重复）
+        let jsonLd = flattenLd(ov?.jsonLd).map(withContext);
+        if (!ov?.jsonLd) {
+          jsonLd = flattenLd(ssrHead.schema).map(withContext);
+        } else {
+          const present = new Set(jsonLd.map((n) => n['@type']).filter(Boolean));
+          for (const n of flattenLd(ssrHead.schema)) {
+            if (!n['@type'] || present.has(n['@type'])) continue;
+            jsonLd.push(withContext(n));
+            present.add(n['@type']);
           }
         }
         const head = {
