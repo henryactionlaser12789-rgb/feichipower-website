@@ -25,6 +25,22 @@ const ORIGIN = 'https://www.feichipower.com';
 const LOCALES = ['en', 'ru', 'zh', 'ja', 'es'];
 const LANG_MAP = { en: 'en', ru: 'ru-RU', zh: 'zh-CN', ja: 'ja-JP', es: 'es-ES' };
 
+/** GA4 测量 ID：优先构建环境变量 VITE_GA4_ID，其次仓库根目录 ga4.config.json（便于不碰 Vercel 后台也能上线）。 */
+function readGa4Id() {
+  const re = /^G-[A-Z0-9]{4,}$/i;
+  const envId = String(process.env.VITE_GA4_ID || '').trim();
+  if (re.test(envId)) return envId;
+  try {
+    const cfg = JSON.parse(fs.readFileSync(path.join(root, 'ga4.config.json'), 'utf8'));
+    const id = String(cfg.measurementId || '').trim();
+    if (re.test(id)) return id;
+  } catch {
+    /* 配置文件不存在或格式错误时保持未启用状态 */
+  }
+  return '';
+}
+const GA4_ID = readGa4Id();
+
 const escAttr = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const escText = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -149,6 +165,10 @@ function buildHtml(template, { pathname, locale, content, head, alternates }) {
       .map((obj) => `    <script type="application/ld+json">${JSON.stringify(obj).replace(/<\//g, '<\\/')}</script>`)
       .join('\n');
     html = html.replace('</head>', `${scripts}\n  </head>`);
+  }
+
+  if (GA4_ID && html.includes("var id = '%VITE_GA4_ID%';")) {
+    html = html.replace("var id = '%VITE_GA4_ID%';", `var id = '${GA4_ID}';`);
   }
 
   if (html.includes('<div id="root"></div>')) {
