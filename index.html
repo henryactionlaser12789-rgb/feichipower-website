@@ -62,6 +62,22 @@
       }
       @keyframes pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
     </style>
+    <!-- GA4: measurement ID is injected at build time from VITE_GA4_ID. Nothing loads until a real G- ID is present. -->
+    <script>
+      (function () {
+        var id = '%VITE_GA4_ID%';
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        if (!/^G-[A-Z0-9]{4,}$/i.test(id)) { window.__FEICHI_GA4_ID__ = ''; return; }
+        window.__FEICHI_GA4_ID__ = id;
+        window.gtag('js', new Date());
+        window.gtag('config', id, { anonymize_ip: true });
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+        document.head.appendChild(s);
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
