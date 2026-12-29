@@ -6691,7 +6691,7 @@ function ProductCard({ product, locale }: { product: ProductItem; locale: Locale
         <div>
           <span className="card-index">{product.voltage}</span>
           <h3>{localizedProduct(product, locale)}</h3>
-          <p>{product.summary}</p>
+          <p>{localizedProductText(product.slug, locale)?.summary ?? product.summary}</p>
         </div>
         <Link to={`/${locale}/products/${product.slug}`} className="round-arrow" aria-label={`View ${localizedProduct(product, locale)}`}>
           <ArrowUpRight size={18} />
@@ -7483,9 +7483,9 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
           <div className="wrap detail-grid">
             <div>
               <span className="eyebrow">{text.spec}</span>
-              <h2>Engineering Specifications & Operational Parameters</h2>
+              <h2>{productUiLabel("Engineering Specifications & Operational Parameters", locale)}</h2>
               <p>
-                Feichi Electrical supports full engineering customization based on your voltage rating, short-circuit withstand requirements, installation footprint, environmental severity class, and component vendor list.
+                {productUiLabel("Feichi Electrical supports full engineering customization based on your voltage rating, short-circuit withstand requirements, installation footprint, environmental severity class, and component vendor list.", locale)}
               </p>
 
               {/* Technical Parameters Table */}
@@ -7493,35 +7493,35 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
                 <table className="spec-table">
                   <tbody>
                     <tr>
-                      <th>Compliance Standards</th>
+                      <th>{specLabels[0]}</th>
                       <td>{product.specs.standards}</td>
                     </tr>
                     <tr>
-                      <th>Rated Voltage (HV/LV)</th>
+                      <th>{specLabels[1]}</th>
                       <td>{product.specs.ratedVoltage}</td>
                     </tr>
                     <tr>
-                      <th>Rated Capacity Range</th>
+                      <th>{specLabels[2]}</th>
                       <td>{product.specs.ratedCapacity}</td>
                     </tr>
                     <tr>
-                      <th>Rated Frequency</th>
+                      <th>{specLabels[3]}</th>
                       <td>{product.specs.frequency}</td>
                     </tr>
                     <tr>
-                      <th>Ingress Protection (IP)</th>
+                      <th>{specLabels[4]}</th>
                       <td>{product.specs.ipRating}</td>
                     </tr>
                     <tr>
-                      <th>Ambient Temperature Range</th>
+                      <th>{specLabels[5]}</th>
                       <td>{product.specs.ambientTemp}</td>
                     </tr>
                     <tr>
-                      <th>Enclosure / Tank Material</th>
+                      <th>{specLabels[6]}</th>
                       <td>{product.specs.enclosureMaterial}</td>
                     </tr>
                     <tr>
-                      <th>Short-Circuit Withstand</th>
+                      <th>{specLabels[7]}</th>
                       <td>{product.specs.shortCircuitWithstand}</td>
                     </tr>
                   </tbody>
@@ -7529,7 +7529,7 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
               </div>
 
               <div className="detail-features">
-                <h3>Key Design & Engineering Highlights</h3>
+                <h3>{productUiLabel("Key Design & Engineering Highlights", locale)}</h3>
                 <ul className="check-list">
                   {pHighlights.map((item, idx) => (
                     <li key={idx}>
@@ -7543,7 +7543,7 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
               {/* Long-Tail Technical Guide Section */}
               {product.longTailTechGuide && (
                 <div className="detail-tech-guide" style={{ marginTop: '36px', padding: '28px', background: 'var(--panel, rgba(30, 41, 59, 0.4))', border: '1px solid rgba(148, 163, 184, 0.15)', borderRadius: '12px' }}>
-                  <span className="eyebrow" style={{ color: 'var(--accent, #f59e0b)' }}>TECHNICAL DOSSIER & SYSTEM ARCHITECTURE</span>
+                  <span className="eyebrow" style={{ color: 'var(--accent, #f59e0b)' }}>{productUiLabel("TECHNICAL DOSSIER & SYSTEM ARCHITECTURE", locale)}</span>
                   <h3 style={{ fontSize: '20px', margin: '8px 0 6px', color: '#ffffff' }}>
                     {product.longTailTechGuide.title[locale]}
                   </h3>
@@ -7577,7 +7577,7 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
               {product.productFaqs?.[locale] && (
                 <div className="detail-product-faqs" style={{ marginTop: '32px' }}>
                   <h3 style={{ fontSize: '18px', color: '#ffffff', marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                    <HelpCircle size={20} color="var(--accent, #f59e0b)" /> Engineering FAQs & Technical Q&A
+                    <HelpCircle size={20} color="var(--accent, #f59e0b)" /> {productUiLabel("Engineering FAQs & Technical Q&A", locale)}
                   </h3>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                     {product.productFaqs[locale].map((faq, fIdx) => (
@@ -7599,7 +7599,7 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
                   {text.request} <ArrowUpRight size={16} />
                 </Link>
                 <Link className="button button-outline" to={`/${locale}/resources`}>
-                  <Download size={16} /> Download Technical Catalog
+                  <Download size={16} /> {productUiLabel("Download Technical Catalog", locale)}
                 </Link>
                 <a
                   href={`https://wa.me/8615566206930?text=${encodeURIComponent(`Hello Henry, I am reviewing the ${product.name} on Feichi Power website. Please send me the complete engineering specifications, type test reports, and CAD drawing dossier.`)}`}
@@ -7607,7 +7607,7 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
                   rel="noopener noreferrer"
                   className="button button-dark"
                 >
-                  <MessageCircle size={16} /> WhatsApp Engineering Line
+                  <MessageCircle size={16} /> {productUiLabel("WhatsApp Engineering Line", locale)}
                 </a>
               </div>
 
@@ -7619,7 +7619,7 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
 
             <div className="detail-aside">
               <div className="aside-box">
-                <span className="card-index">RECOMMENDED APPLICATIONS</span>
+                <span className="card-index">{productUiLabel("RECOMMENDED APPLICATIONS", locale)}</span>
                 <ul className="app-tag-list">
                   {pApplications.map((app, i) => (
                     <li key={i}>{app}</li>
@@ -7627,15 +7627,15 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
                 </ul>
               </div>
               <div className="aside-box">
-                <span className="card-index">TECHNICAL SPECIFICATIONS & CAD</span>
-                <p>Manufactured by Shenyang Feichi Electrical Equipment Co., Ltd.</p>
+                <span className="card-index">{productUiLabel("TECHNICAL SPECIFICATIONS & CAD", locale)}</span>
+                <p>{productUiLabel("Manufactured by Shenyang Feichi Electrical Equipment Co., Ltd.", locale)}</p>
                 <Link to={`/${locale}/resources`} className="aside-link">
-                  Browse Engineering Whitepapers & CAD <ArrowUpRight size={14} />
+                  {productUiLabel("Browse Engineering Whitepapers & CAD", locale)} <ArrowUpRight size={14} />
                 </Link>
               </div>
               <div className="aside-box">
-                <span className="card-index">FACTORY WITNESS & TESTING</span>
-                <p>Factory Acceptance Testing (FAT) with video live-stream verification or 3rd-party inspector witness (SGS / BV / TÜV).</p>
+                <span className="card-index">{productUiLabel("FACTORY WITNESS & TESTING", locale)}</span>
+                <p>{productUiLabel("Factory Acceptance Testing (FAT) with video live-stream verification or 3rd-party inspector witness (SGS / BV / T\u00dcV).", locale)}</p>
               </div>
             </div>
           </div>
@@ -8803,7 +8803,7 @@ function ResourcesPage({ locale }: { locale: Locale }) {
                       <FileText size={24} className="res-icon" />
                     </div>
                     <h3>{localizedProduct(product, locale)}</h3>
-                    <p>{product.summary}</p>
+                    <p>{localizedProductText(product.slug, locale)?.summary ?? product.summary}</p>
                     <div className="res-specs">
                       <span><strong>Standards:</strong> {product.specs.standards}</span>
                       <span><strong>Protection:</strong> {product.specs.ipRating}</span>
@@ -9730,6 +9730,27 @@ const PRODUCT_SPEC_LABELS: Record<string, string[]> = {
   es: ['Normas aplicables', 'Tensión nominal (MT/BT)', 'Rango de potencia nominal', 'Frecuencia nominal', 'Grado de protección (IP)', 'Rango de temperatura ambiente', 'Material de envolvente o tanque', 'Resistencia a cortocircuito'],
   ru: ['Нормативы', 'Номинальное напряжение (ВН/НН)', 'Диапазон номинальной мощности', 'Номинальная частота', 'Степень защиты (IP)', 'Диапазон температуры окружающей среды', 'Материал корпуса или бака', 'Стойкость к току КЗ'],
 };
+
+
+// 产品详情页里硬编码的英文段落与标题：目前提供中文，其他语言回退英文原文。
+const PRODUCT_UI_ZH: Record<string, string> = {
+  "Engineering Specifications & Operational Parameters": "工程技术规格与运行参数",
+  "Feichi Electrical supports full engineering customization based on your voltage rating, short-circuit withstand requirements, installation footprint, environmental severity class, and component vendor list.": "飞驰电气可根据您的电压等级、短路耐受要求、安装占地、环境严酷等级以及元器件品牌清单，提供完整的工程定制。",
+  "Key Design & Engineering Highlights": "关键设计与工程亮点",
+  "TECHNICAL DOSSIER & SYSTEM ARCHITECTURE": "技术档案与系统架构",
+  "Engineering FAQs & Technical Q&A": "工程常见问题与技术问答",
+  "Download Technical Catalog": "下载技术样本",
+  "WhatsApp Engineering Line": "WhatsApp 工程专线",
+  "RECOMMENDED APPLICATIONS": "推荐应用场景",
+  "TECHNICAL SPECIFICATIONS & CAD": "技术规格与 CAD 图纸",
+  "Manufactured by Shenyang Feichi Electrical Equipment Co., Ltd.": "由沈阳飞驰电气设备有限公司制造",
+  "Browse Engineering Whitepapers & CAD": "浏览工程白皮书与 CAD",
+  "FACTORY WITNESS & TESTING": "工厂见证与试验",
+  "Factory Acceptance Testing (FAT) with video live-stream verification or 3rd-party inspector witness (SGS / BV / TÜV).": "工厂验收试验（FAT），支持视频实时见证或第三方检验机构（SGS / BV / TÜV）现场见证。",
+};
+function productUiLabel(key: string, locale: string): string {
+  return locale === 'zh' ? (PRODUCT_UI_ZH[key] || key) : key;
+}
 
 const RELATED_LABELS: Record<string, { title: string; all: string; cta: string; tag: string }> = {
   en: { title: 'Related equipment for this application', all: 'View all products', cta: 'Send your SLD for a 24-hour engineering review', tag: 'Product' },
