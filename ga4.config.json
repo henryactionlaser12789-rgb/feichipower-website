@@ -1,0 +1,1 @@
+{"_readme": "GA4 测量 ID。留空则全站不加载任何统计脚本；填入 G-XXXXXXXXXX 后重新运行 npm run build，prerender 会把 ID 注入全部预渲染页面。", "measurementId": ""}
