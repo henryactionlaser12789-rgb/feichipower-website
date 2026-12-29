@@ -63,6 +63,15 @@ const stripHtml = (s) => String(s || '').replace(/<[^>]*>/g, ' ').replace(/&amp;
  * 兜底结构化数据：页面既没有人工 override，也没有 <Seo schema> 时，
  * 用 canonical + 渲染后的 H1 + 路径层级合成 WebPage/TechArticle + BreadcrumbList。
  */
+function clampMeta(text, max) {
+  const s = String(text || '').replace(/\s+/g, ' ').trim();
+  if (s.length <= max) return s;
+  let cut = s.slice(0, max);
+  const lastSpace = cut.lastIndexOf(' ');
+  if (lastSpace > max * 0.6) cut = cut.slice(0, lastSpace);
+  return cut.replace(/[\s&,;:.\-–—\/(|]+$/, '').trim();
+}
+
 function buildFallbackLd(pathname, head, content, locale, allPaths) {
   const labels = SECTION_LABELS[locale] || SECTION_LABELS.en;
   const canonical = head.canonical || ORIGIN + pathname;
@@ -195,8 +204,8 @@ async function main() {
           }
         }
         const head = {
-          title: ov?.title || ssrHead.title || '',
-          description: ov?.description || ssrHead.description || '',
+          title: clampMeta(ov?.title || ssrHead.title || '', 65),
+          description: clampMeta(ov?.description || ssrHead.description || '', 160),
           canonical: ov?.canonical || ORIGIN + pathname,
           jsonLd,
         };
