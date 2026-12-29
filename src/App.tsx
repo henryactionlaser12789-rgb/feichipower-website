@@ -1870,7 +1870,7 @@ function Header({ locale }: { locale: Locale }) {
         <div className="wrap top-line-inner">
           <span>FEICHI ELECTRICAL EQUIPMENT / EST. 2004 / SHENYANG, CHINA</span>
           <span className="top-badge">
-            <span className="status-dot"></span>IEC 62271 & 60076 COMPLIANT PACKAGED SUBSTATIONS
+            <span className="status-dot"></span>{locale === 'zh' ? '符合 IEC 62271 与 60076 的成套变电站' : 'IEC 62271 & 60076 COMPLIANT PACKAGED SUBSTATIONS'}
           </span>
         </div>
       </div>
@@ -1958,7 +1958,7 @@ function Footer({ locale }: { locale: Locale }) {
           <Link to={`/${locale}/industries/ports-airports`}>Ports & Logistics Hubs</Link>
         </div>
         <div>
-          <span className="footer-label">ENGINEERING & SALES CONTACT</span>
+          <span className="footer-label">{locale === 'zh' ? '工程与销售联系' : 'ENGINEERING & SALES CONTACT'}</span>
           <div style={{ display: 'flex', alignItems: 'center', gap: '6px', color: 'var(--orange)', fontWeight: 800, fontSize: '13.5px', marginBottom: '8px' }}>
             <User size={15} /> Henry
           </div>
@@ -1975,7 +1975,7 @@ function Footer({ locale }: { locale: Locale }) {
             <Mail size={14} /> henry@feichipower.com
           </a>
           <span className="footer-addr">
-            <MapPin size={14} /> Shenyang High-Tech Industrial Zone, Liaoning, China
+            <MapPin size={14} /> {locale === 'zh' ? '中国辽宁省沈阳高新技术产业开发区' : 'Shenyang High-Tech Industrial Zone, Liaoning, China'}
           </span>
           <Link to={`/${locale}/contact`} className="button button-orange footer-btn">
             {text.contact} <ArrowUpRight size={14} />
@@ -1983,10 +1983,10 @@ function Footer({ locale }: { locale: Locale }) {
         </div>
       </div>
       <div className="wrap footer-bottom">
-        <span>© 2026 Shenyang Feichi Electrical Equipment Co., Ltd. All rights reserved.</span>
+        <span>{locale === 'zh' ? '© 2026 沈阳飞驰电气设备有限公司 保留所有权利。' : '© 2026 Shenyang Feichi Electrical Equipment Co., Ltd. All rights reserved.'}</span>
         <div className="footer-bottom-links">
-          <span>Global Power Transmission & Distribution Export Portal</span>
-          <span>ISO 9001:2015 & IEC 62271 Compliant</span>
+          <span>{locale === 'zh' ? '全球输配电出口门户' : 'Global Power Transmission & Distribution Export Portal'}</span>
+          <span>{locale === 'zh' ? '通过 ISO 9001:2015 认证 · 符合 IEC 62271' : 'ISO 9001:2015 & IEC 62271 Compliant'}</span>
         </div>
       </div>
     </footer>
