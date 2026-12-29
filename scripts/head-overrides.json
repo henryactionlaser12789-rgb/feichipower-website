@@ -3,14 +3,6 @@
     "title": "Compact Substations & Switchgear Manufacturer | Feichi",
     "description": "Feichi Electrical designs and builds 6-35 kV compact box substations, switchgear and transformers in Shenyang. Send your SLD for a technical review.",
     "canonical": "https://www.feichipower.com/en/",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/",
-      "ru": "https://www.feichipower.com/ru/",
-      "zh": "https://www.feichipower.com/zh/",
-      "ja": "https://www.feichipower.com/ja/",
-      "es": "https://www.feichipower.com/es/",
-      "x-default": "https://www.feichipower.com/en/"
-    },
     "jsonLd": {
       "@context": "https://schema.org",
       "@type": "Organization",
@@ -41,11 +33,6 @@
     "title": "Substation, Switchgear & Transformer Products | Feichi",
     "description": "Browse the Feichi range: compact substations, E-House cabins, MV/LV switchgear, dry-type and oil-immersed transformers, distribution boards.",
     "canonical": "https://www.feichipower.com/en/products/",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/",
-      "ru": "https://www.feichipower.com/ru/products/",
-      "x-default": "https://www.feichipower.com/en/products/"
-    },
     "jsonLd": {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
@@ -106,11 +93,6 @@
     "title": "Compact Box-Type Substation 6-35 kV | Feichi Electrical",
     "description": "Prefabricated compact box-type substation with MV switchgear, transformer and LV boards in one enclosure. 6-35 kV, 50-2500 kVA, IP43/IP54.",
     "canonical": "https://www.feichipower.com/en/products/box-substation",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/box-substation",
-      "ru": "https://www.feichipower.com/ru/products/box-substation",
-      "x-default": "https://www.feichipower.com/en/products/box-substation"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -188,11 +170,6 @@
     "title": "Prefabricated Substation E-House 10-110 kV | Feichi",
     "description": "Modular prefabricated electrical cabin (E-House / BMZ) with MV/LV switchboards, DC UPS, HVAC and fire suppression for solar, BESS and mining.",
     "canonical": "https://www.feichipower.com/en/products/prefabricated-cabins",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/prefabricated-cabins",
-      "ru": "https://www.feichipower.com/ru/products/prefabricated-cabins",
-      "x-default": "https://www.feichipower.com/en/products/prefabricated-cabins"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -265,11 +242,6 @@
     "title": "MV/LV Metal-Clad Switchgear (KYN28A) | Feichi Electrical",
     "description": "Metal-clad withdrawable switchgear from 0.4 to 35 kV with four-compartment segregation and busbars up to 4000 A. KYN28A and KRU series.",
     "canonical": "https://www.feichipower.com/en/products/mv-lv-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/mv-lv-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/mv-lv-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/mv-lv-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -337,11 +309,6 @@
     "title": "Cast Resin Dry-Type Transformer 6-35 kV | Feichi Electrical",
     "description": "Epoxy-cast dry-type power transformers, 30-3150 kVA, 6-35 kV, for indoor substations, data centres, hospitals, metro and commercial buildings.",
     "canonical": "https://www.feichipower.com/en/products/dry-type-transformers",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/dry-type-transformers",
-      "ru": "https://www.feichipower.com/ru/products/dry-type-transformers",
-      "x-default": "https://www.feichipower.com/en/products/dry-type-transformers"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -409,11 +376,6 @@
     "title": "Oil-Immersed Transformer 6-110 kV, Corrugated Tank | Feichi",
     "description": "Hermetically sealed corrugated-tank oil-immersed transformers from 50 kVA to 63,000 kVA, 6-110 kV, for utility and industrial substations.",
     "canonical": "https://www.feichipower.com/en/products/oil-immersed-transformers",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/oil-immersed-transformers",
-      "ru": "https://www.feichipower.com/ru/products/oil-immersed-transformers",
-      "x-default": "https://www.feichipower.com/en/products/oil-immersed-transformers"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -481,10 +443,6 @@
     "title": "Solar, Wind & BESS Substations | Feichi Electrical",
     "description": "Step-up and collection substations for utility-scale solar, wind and battery storage, built around Feichi compact substations and E-House cabins.",
     "canonical": "https://www.feichipower.com/en/industries/renewable-energy",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/industries/renewable-energy",
-      "x-default": "https://www.feichipower.com/en/industries/renewable-energy"
-    },
     "jsonLd": {
       "@context": "https://schema.org",
       "@type": "WebPage",
@@ -502,14 +460,6 @@
     "title": "35-110 kV Modular Prefabricated Substation & GIS Guide",
     "description": "An engineering guide to modular prefabricated substations and gas-insulated switchgear for 35-110 kV networks, with configuration considerations.",
     "canonical": "https://www.feichipower.com/en/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
-      "ru": "https://www.feichipower.com/ru/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
-      "zh": "https://www.feichipower.com/zh/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
-      "ja": "https://www.feichipower.com/ja/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
-      "es": "https://www.feichipower.com/es/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
-      "x-default": "https://www.feichipower.com/en/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -556,11 +506,6 @@
     "title": "1500 V Solar & BESS MV Skid Substation Guide | Feichi",
     "description": "Engineering guide to 1500 V utility-scale solar PV and BESS medium-voltage skid substations: system architecture and containerised design.",
     "canonical": "https://www.feichipower.com/en/resources/utility-scale-solar-pv-and-bess-1500v-mv-skid-substation-guide",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/resources/utility-scale-solar-pv-and-bess-1500v-mv-skid-substation-guide",
-      "ru": "https://www.feichipower.com/ru/resources/utility-scale-solar-pv-and-bess-1500v-mv-skid-substation-guide",
-      "x-default": "https://www.feichipower.com/en/resources/utility-scale-solar-pv-and-bess-1500v-mv-skid-substation-guide"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -607,11 +552,6 @@
     "title": "SF6-Free Clean Air & Solid-Insulated Switchgear Guide",
     "description": "Engineering guide to SF6-free switchgear: clean-air and solid-insulated designs for medium-voltage distribution and grid applications.",
     "canonical": "https://www.feichipower.com/en/resources/sf6-free-clean-air-and-solid-insulated-switchgear-engineering-guide",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/resources/sf6-free-clean-air-and-solid-insulated-switchgear-engineering-guide",
-      "ru": "https://www.feichipower.com/ru/resources/sf6-free-clean-air-and-solid-insulated-switchgear-engineering-guide",
-      "x-default": "https://www.feichipower.com/en/resources/sf6-free-clean-air-and-solid-insulated-switchgear-engineering-guide"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -658,11 +598,6 @@
     "title": "Contact Feichi Electrical | Send Your SLD for Review",
     "description": "Send your single-line diagram, voltage, capacity and site conditions to our engineering team for a technical review by WhatsApp, email or form.",
     "canonical": "https://www.feichipower.com/en/contact/",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/contact/",
-      "ru": "https://www.feichipower.com/ru/contact/",
-      "x-default": "https://www.feichipower.com/en/contact/"
-    },
     "jsonLd": {
       "@context": "https://schema.org",
       "@type": "ContactPage",
@@ -687,14 +622,6 @@
     "title": "Компактные подстанции КТПН и КРУ 6–35 кВ | Feichi",
     "description": "Производство комплектных трансформаторных подстанций КТПН, КРУ 6–35 кВ и силовых трансформаторов для энергетики, промышленности и ВИЭ с 2004 года.",
     "canonical": "https://www.feichipower.com/ru/",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/",
-      "ru": "https://www.feichipower.com/ru/",
-      "zh": "https://www.feichipower.com/zh/",
-      "ja": "https://www.feichipower.com/ja/",
-      "es": "https://www.feichipower.com/es/",
-      "x-default": "https://www.feichipower.com/en/"
-    },
     "jsonLd": {
       "@context": "https://schema.org",
       "@type": "Organization",
@@ -724,11 +651,6 @@
     "title": "Подстанции, КРУ и трансформаторы | Feichi Electrical",
     "description": "Комплектные подстанции КТПН, КРУ 6–35 кВ, сухие и масляные трансформаторы, щиты 0,4 кВ и системы азотогенерации для энергетики и промышленности.",
     "canonical": "https://www.feichipower.com/ru/products/",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/",
-      "ru": "https://www.feichipower.com/ru/products/",
-      "x-default": "https://www.feichipower.com/en/products/"
-    },
     "jsonLd": {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
@@ -789,11 +711,6 @@
     "title": "Компактная подстанция КТПН 6–35 кВ | Feichi Electrical",
     "description": "Комплектная трансформаторная подстанция наружной установки: РУ 6–35 кВ, трансформатор 50–2500 кВА и РУ 0,4 кВ в одном корпусе. Запросите опросный лист.",
     "canonical": "https://www.feichipower.com/ru/products/box-substation",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/box-substation",
-      "ru": "https://www.feichipower.com/ru/products/box-substation",
-      "x-default": "https://www.feichipower.com/en/products/box-substation"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -861,14 +778,6 @@
     "title": "Модульные подстанции и КРУЭ 35–110 кВ | Feichi",
     "description": "Инженерное руководство по модульным быстровозводимым подстанциям и КРУЭ для электрических сетей 35–110 кВ: компоновка и выбор оборудования.",
     "canonical": "https://www.feichipower.com/ru/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
-      "ru": "https://www.feichipower.com/ru/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
-      "zh": "https://www.feichipower.com/zh/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
-      "ja": "https://www.feichipower.com/ja/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
-      "es": "https://www.feichipower.com/es/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide",
-      "x-default": "https://www.feichipower.com/en/resources/35kv-110kv-modular-prefabricated-substation-and-gis-engineering-guide"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -915,14 +824,6 @@
     "title": "Blokset Low-Voltage Withdrawable Switchgear | Feichi",
     "description": "Low-voltage withdrawable switchgear with Form 4b compartment segregation, busbars up to 6300 A and IP31-IP54 enclosures for heavy industry.",
     "canonical": "https://www.feichipower.com/en/products/blokset-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/blokset-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/blokset-switchgear",
-      "zh": "https://www.feichipower.com/zh/products/blokset-switchgear",
-      "ja": "https://www.feichipower.com/ja/products/blokset-switchgear",
-      "es": "https://www.feichipower.com/es/products/blokset-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/blokset-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -990,14 +891,6 @@
     "title": "НКУ Blokset 0,4 кВ, до 6300 А | Feichi Electrical",
     "description": "Низковольтное комплектное устройство Blokset: выдвижные блоки, разделение отсеков Form 4b, шины до 6300 А, степень защиты IP31–IP54.",
     "canonical": "https://www.feichipower.com/ru/products/blokset-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/blokset-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/blokset-switchgear",
-      "zh": "https://www.feichipower.com/zh/products/blokset-switchgear",
-      "ja": "https://www.feichipower.com/ja/products/blokset-switchgear",
-      "es": "https://www.feichipower.com/es/products/blokset-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/blokset-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -1065,14 +958,6 @@
     "title": "Blokset 低压抽出式开关柜 | Feichi Electrical",
     "description": "Blokset 低压抽出式开关柜：0.4 kV 配电，主母排至 6300 A，Form 4b 隔室分隔，防护等级 IP31–IP54，适用于重工业与大型厂区。",
     "canonical": "https://www.feichipower.com/zh/products/blokset-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/blokset-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/blokset-switchgear",
-      "zh": "https://www.feichipower.com/zh/products/blokset-switchgear",
-      "ja": "https://www.feichipower.com/ja/products/blokset-switchgear",
-      "es": "https://www.feichipower.com/es/products/blokset-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/blokset-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -1140,14 +1025,6 @@
     "title": "Blokset 低圧引出形スイッチギア | Feichi Electrical",
     "description": "Blokset 低圧引出形スイッチギア。0.4 kV 級、主母線 6300 A まで、Form 4b の区画分離と IP31～IP54 の保護構造に対応。",
     "canonical": "https://www.feichipower.com/ja/products/blokset-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/blokset-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/blokset-switchgear",
-      "zh": "https://www.feichipower.com/zh/products/blokset-switchgear",
-      "ja": "https://www.feichipower.com/ja/products/blokset-switchgear",
-      "es": "https://www.feichipower.com/es/products/blokset-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/blokset-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -1215,14 +1092,6 @@
     "title": "Celda Blokset extraíble de baja tensión | Feichi",
     "description": "Celda de baja tensión extraíble con segregación Form 4b, barras colectoras de hasta 6300 A y envolvente IP31-IP54 para industria pesada.",
     "canonical": "https://www.feichipower.com/es/products/blokset-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/blokset-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/blokset-switchgear",
-      "zh": "https://www.feichipower.com/zh/products/blokset-switchgear",
-      "ja": "https://www.feichipower.com/ja/products/blokset-switchgear",
-      "es": "https://www.feichipower.com/es/products/blokset-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/blokset-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -1290,14 +1159,6 @@
     "title": "UniSafe Air-Insulated MV Switchgear 12-24 kV | Feichi",
     "description": "Air-insulated metal-clad medium-voltage switchgear for 12, 17.5 and 24 kV, busbars from 630 to 4000 A, with withdrawable vacuum breaker trucks.",
     "canonical": "https://www.feichipower.com/en/products/unisafe-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/unisafe-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/unisafe-switchgear",
-      "zh": "https://www.feichipower.com/zh/products/unisafe-switchgear",
-      "ja": "https://www.feichipower.com/ja/products/unisafe-switchgear",
-      "es": "https://www.feichipower.com/es/products/unisafe-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/unisafe-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -1360,14 +1221,6 @@
     "title": "КРУ UniSafe 12–24 кВ, 630–4000 А | Feichi Electrical",
     "description": "КРУ с воздушной изоляцией UniSafe на 12, 17,5 и 24 кВ: выкатные тележки с вакуумными выключателями, сборные шины 630–4000 А, защита IP4X.",
     "canonical": "https://www.feichipower.com/ru/products/unisafe-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/unisafe-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/unisafe-switchgear",
-      "zh": "https://www.feichipower.com/zh/products/unisafe-switchgear",
-      "ja": "https://www.feichipower.com/ja/products/unisafe-switchgear",
-      "es": "https://www.feichipower.com/es/products/unisafe-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/unisafe-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -1430,14 +1283,6 @@
     "title": "UniSafe 空气绝缘中压开关柜 12–24 kV | Feichi",
     "description": "UniSafe 空气绝缘铠装中压开关柜，额定电压 12/17.5/24 kV，主母排 630–4000 A，配抽出式真空断路器手车，适用于配电站与工业配电。",
     "canonical": "https://www.feichipower.com/zh/products/unisafe-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/unisafe-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/unisafe-switchgear",
-      "zh": "https://www.feichipower.com/zh/products/unisafe-switchgear",
-      "ja": "https://www.feichipower.com/ja/products/unisafe-switchgear",
-      "es": "https://www.feichipower.com/es/products/unisafe-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/unisafe-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -1500,14 +1345,6 @@
     "title": "UniSafe 空気絶縁中圧スイッチギア 12–24 kV | Feichi",
     "description": "UniSafe 空気絶縁中圧メタルクラッド開閉装置。12/17.5/24 kV、主母線 630～4000 A、引出形真空遮断器ユニットを搭載。",
     "canonical": "https://www.feichipower.com/ja/products/unisafe-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/unisafe-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/unisafe-switchgear",
-      "zh": "https://www.feichipower.com/zh/products/unisafe-switchgear",
-      "ja": "https://www.feichipower.com/ja/products/unisafe-switchgear",
-      "es": "https://www.feichipower.com/es/products/unisafe-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/unisafe-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -1570,14 +1407,6 @@
     "title": "Celda UniSafe de MT aislada en aire 12-24 kV | Feichi",
     "description": "Celda de media tensión aislada en aire para 12, 17,5 y 24 kV, barras de 630 a 4000 A y carros extraíbles con interruptor de vacío.",
     "canonical": "https://www.feichipower.com/es/products/unisafe-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/unisafe-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/unisafe-switchgear",
-      "zh": "https://www.feichipower.com/zh/products/unisafe-switchgear",
-      "ja": "https://www.feichipower.com/ja/products/unisafe-switchgear",
-      "es": "https://www.feichipower.com/es/products/unisafe-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/unisafe-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -1640,14 +1469,6 @@
     "title": "MDmax Digital Low-Voltage Intelligent Switchgear | Feichi",
     "description": "Digital low-voltage switchgear with wireless busbar temperature monitoring, drawer position sensing and SCADA connectivity, up to 6300 A.",
     "canonical": "https://www.feichipower.com/en/products/mdmax-digital-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/mdmax-digital-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/mdmax-digital-switchgear",
-      "zh": "https://www.feichipower.com/zh/products/mdmax-digital-switchgear",
-      "ja": "https://www.feichipower.com/ja/products/mdmax-digital-switchgear",
-      "es": "https://www.feichipower.com/es/products/mdmax-digital-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/mdmax-digital-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -1710,14 +1531,6 @@
     "title": "Цифровые щиты MDmax 0,4 кВ | Feichi Electrical",
     "description": "Цифровые распределительные щиты MDmax: беспроводной контроль температуры шин, контроль положения выкатных блоков и связь со SCADA, до 6300 А.",
     "canonical": "https://www.feichipower.com/ru/products/mdmax-digital-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/mdmax-digital-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/mdmax-digital-switchgear",
-      "zh": "https://www.feichipower.com/zh/products/mdmax-digital-switchgear",
-      "ja": "https://www.feichipower.com/ja/products/mdmax-digital-switchgear",
-      "es": "https://www.feichipower.com/es/products/mdmax-digital-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/mdmax-digital-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -1780,14 +1593,6 @@
     "title": "MDmax 数字化智能低压开关柜 | Feichi Electrical",
     "description": "MDmax 数字化低压开关柜：无线母排测温、抽屉位置监测与 SCADA 通信，主母排至 6300 A，防护等级 IP30–IP54。",
     "canonical": "https://www.feichipower.com/zh/products/mdmax-digital-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/mdmax-digital-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/mdmax-digital-switchgear",
-      "zh": "https://www.feichipower.com/zh/products/mdmax-digital-switchgear",
-      "ja": "https://www.feichipower.com/ja/products/mdmax-digital-switchgear",
-      "es": "https://www.feichipower.com/es/products/mdmax-digital-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/mdmax-digital-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -1850,14 +1655,6 @@
     "title": "MDmax デジタル低圧スマートスイッチギア | Feichi",
     "description": "MDmax デジタル低圧開閉装置。無線式の母線温度監視、引出形ユニットの位置検知、SCADA 接続に対応し、主母線 6300 A まで。",
     "canonical": "https://www.feichipower.com/ja/products/mdmax-digital-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/mdmax-digital-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/mdmax-digital-switchgear",
-      "zh": "https://www.feichipower.com/zh/products/mdmax-digital-switchgear",
-      "ja": "https://www.feichipower.com/ja/products/mdmax-digital-switchgear",
-      "es": "https://www.feichipower.com/es/products/mdmax-digital-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/mdmax-digital-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -1920,14 +1717,6 @@
     "title": "Celda digital MDmax de baja tensión | Feichi Electrical",
     "description": "Celda digital de baja tensión con monitorización inalámbrica de temperatura de barras, detección de posición de cajones y conexión SCADA hasta 6300 A.",
     "canonical": "https://www.feichipower.com/es/products/mdmax-digital-switchgear",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/mdmax-digital-switchgear",
-      "ru": "https://www.feichipower.com/ru/products/mdmax-digital-switchgear",
-      "zh": "https://www.feichipower.com/zh/products/mdmax-digital-switchgear",
-      "ja": "https://www.feichipower.com/ja/products/mdmax-digital-switchgear",
-      "es": "https://www.feichipower.com/es/products/mdmax-digital-switchgear",
-      "x-default": "https://www.feichipower.com/en/products/mdmax-digital-switchgear"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -1990,14 +1779,6 @@
     "title": "FC-GXDZ Solid Thermal Storage Heating System | Feichi",
     "description": "Solid thermal storage electric heating from 50 kW to 20 MW, using off-peak and surplus renewable power for district heating and industrial steam.",
     "canonical": "https://www.feichipower.com/en/products/solid-thermal-storage",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/solid-thermal-storage",
-      "ru": "https://www.feichipower.com/ru/products/solid-thermal-storage",
-      "zh": "https://www.feichipower.com/zh/products/solid-thermal-storage",
-      "ja": "https://www.feichipower.com/ja/products/solid-thermal-storage",
-      "es": "https://www.feichipower.com/es/products/solid-thermal-storage",
-      "x-default": "https://www.feichipower.com/en/products/solid-thermal-storage"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -2060,14 +1841,6 @@
     "title": "Твердотельные теплоаккумуляторы FC-GXDZ | Feichi",
     "description": "Электрические теплоаккумуляторы FC-GXDZ мощностью 50 кВт–20 МВт: нагрев в ночные часы и от ВИЭ, горячая вода и технологический пар для промышленности.",
     "canonical": "https://www.feichipower.com/ru/products/solid-thermal-storage",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/solid-thermal-storage",
-      "ru": "https://www.feichipower.com/ru/products/solid-thermal-storage",
-      "zh": "https://www.feichipower.com/zh/products/solid-thermal-storage",
-      "ja": "https://www.feichipower.com/ja/products/solid-thermal-storage",
-      "es": "https://www.feichipower.com/es/products/solid-thermal-storage",
-      "x-default": "https://www.feichipower.com/en/products/solid-thermal-storage"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -2130,14 +1903,6 @@
     "title": "FC-GXDZ 固体蓄热电加热装置 | Feichi Electrical",
     "description": "FC-GXDZ 固体蓄热电加热装置，功率 50 kW–20 MW，利用谷电与富余可再生能源供热，适用于集中供暖与工业蒸汽。",
     "canonical": "https://www.feichipower.com/zh/products/solid-thermal-storage",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/solid-thermal-storage",
-      "ru": "https://www.feichipower.com/ru/products/solid-thermal-storage",
-      "zh": "https://www.feichipower.com/zh/products/solid-thermal-storage",
-      "ja": "https://www.feichipower.com/ja/products/solid-thermal-storage",
-      "es": "https://www.feichipower.com/es/products/solid-thermal-storage",
-      "x-default": "https://www.feichipower.com/en/products/solid-thermal-storage"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -2200,14 +1965,6 @@
     "title": "FC-GXDZ 固体蓄熱式電気加熱システム | Feichi",
     "description": "FC-GXDZ 固体蓄熱式電気加熱装置。50 kW～20 MW のラインナップで、夜間電力や余剰再エネを熱として蓄え、地域熱供給・産業用蒸気へ供給。",
     "canonical": "https://www.feichipower.com/ja/products/solid-thermal-storage",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/solid-thermal-storage",
-      "ru": "https://www.feichipower.com/ru/products/solid-thermal-storage",
-      "zh": "https://www.feichipower.com/zh/products/solid-thermal-storage",
-      "ja": "https://www.feichipower.com/ja/products/solid-thermal-storage",
-      "es": "https://www.feichipower.com/es/products/solid-thermal-storage",
-      "x-default": "https://www.feichipower.com/en/products/solid-thermal-storage"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -2270,14 +2027,6 @@
     "title": "Acumulador térmico sólido FC-GXDZ | Feichi Electrical",
     "description": "Sistema de calefacción eléctrica con acumulación térmica sólida FC-GXDZ, de 50 kW a 20 MW, para calefacción de distrito y vapor industrial.",
     "canonical": "https://www.feichipower.com/es/products/solid-thermal-storage",
-    "hreflang": {
-      "en": "https://www.feichipower.com/en/products/solid-thermal-storage",
-      "ru": "https://www.feichipower.com/ru/products/solid-thermal-storage",
-      "zh": "https://www.feichipower.com/zh/products/solid-thermal-storage",
-      "ja": "https://www.feichipower.com/ja/products/solid-thermal-storage",
-      "es": "https://www.feichipower.com/es/products/solid-thermal-storage",
-      "x-default": "https://www.feichipower.com/en/products/solid-thermal-storage"
-    },
     "jsonLd": [
       {
         "@context": "https://schema.org",
@@ -2335,5 +2084,21 @@
         ]
       }
     ]
+  },
+  "/ru/resources/mining-explosion-proof-mobile-substation-and-underground-distribution-guide": {
+    "title": "Рудничные взрывозащищённые подстанции 6–10 кВ | Feichi",
+    "description": "Рудничные взрывозащищённые передвижные подстанции 6–10 кВ (KTPV/KRUV): подавление дуги, исполнение до −50 °C, IECEx/ATEX и ГОСТ."
+  },
+  "/ru/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide": {
+    "title": "Выключатели ВГТ-110 и ВТ-35: расчёт ПВН 35–110 кВ | Feichi",
+    "description": "Руководство по элегазовым выключателям ВГТ-110 и ВТ-35: камера автокомпрессии, расчёт ПВН, стойкость при КЗ и смесь SF6/CF4 до −60 °C."
+  },
+  "/ru/resources/outdoor-hv-disconnector-earthing-switch-ice-breaking-guide": {
+    "title": "Разъединители РДЗ-110 и РГП-110: гололёд 20 мм | Feichi",
+    "description": "Руководство по разъединителям РДЗ-110, РГП-110 и GW4-126: кинематика, момент ломки гололёда 20 мм, посеребрённые контакты, стойкость 40 кА."
+  },
+  "/es/resources/": {
+    "title": "Documentación técnica EPC y guías | Feichi Electrical",
+    "description": "Descargue especificaciones técnicas completas y referencias de diagramas unifilares para consultores e ingenieros de proyectos EPC."
   }
 }
