@@ -7372,7 +7372,8 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
     return <Navigate to={`/${locale}/products`} replace />;
   }
 
-  const pageTitle = product.seoTitle?.[locale] || `${localizedProduct(product, locale)} | Feichi Electrical`;
+  const rawPageTitle = product.seoTitle?.[locale] || localizedProduct(product, locale);
+  const pageTitle = product.seoTitle?.[locale] || `${shortSeoTitle(rawPageTitle, product.slug, 50)} | Feichi Electrical`;
   const pageDesc = product.seoDesc?.[locale] || product.summary;
 
   // Generate Product-specific FAQ Schema for Rich Snippets
@@ -9534,6 +9535,65 @@ function RoutedCases() {
   );
 }
 
+// 白皮书的 title / summary 是数百字符的学术长句并含 LaTeX，直接写进 meta 会被搜索引擎截断。
+// 这里去掉公式、取标题首个名词短语并截断，生成可读的短标题与短描述。
+function stripMathText(raw: string): string {
+  return (raw || '')
+    .replace(/\$\$[\s\S]*?\$\$/g, ' ')
+    .replace(/\$[^$]*\$/g, ' ')
+    .replace(/\\[a-zA-Z]+/g, ' ')
+    .replace(/[{}\\]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function humanizeSlug(slug: string): string {
+  return slug
+    .replace(/-guide$/i, '')
+    .split('-')
+    .filter(Boolean)
+    .map((w) => (/^(kv|kv-?l|kva|mw|dwg|gis|apf|svg|ups|sld|hv|lv|mv|ac|dc)$/i.test(w) ? w.toUpperCase() : w))
+    .join(' ')
+    .replace(/^./, (c) => c.toUpperCase());
+}
+
+function tidyTitleText(input: string): string {
+  const stop = /(?:\s|^)(?:and|or|of|for|with|the|to|in|on|a|an|по|для|и|на|в|с|от|до|de|la|el|en|y|para|con)$/i;
+  let s = input;
+  for (let i = 0; i < 5; i += 1) {
+    const before = s;
+    s = s.replace(/[\s&,;:.\-–—\/(|]+$/, '').trim();
+    s = s.replace(stop, '').trim();
+    if (s === before) break;
+  }
+  return s;
+}
+
+function shortSeoTitle(raw: string, slug: string, max = 50): string {
+  const cleaned = stripMathText(raw);
+  let cut = cleaned.length;
+  for (const d of [':', '：', ' (', '（', ' — ', ' – ']) {
+    const i = cleaned.indexOf(d);
+    if (i >= 18 && i < cut) cut = i;
+  }
+  let s = tidyTitleText(cleaned.slice(0, cut));
+  if (s.length > max) {
+    s = tidyTitleText(s.slice(0, max).replace(/\s+\S*$/, ''));
+  }
+  if (s.length < 18) {
+    const fromSlug = humanizeSlug(slug).slice(0, max).replace(/\s+\S*$/, '').trim();
+    return fromSlug || s || cleaned.slice(0, max);
+  }
+  return s;
+}
+
+function shortSeoDescription(raw: string, max = 152): string {
+  const cleaned = stripMathText(raw);
+  if (cleaned.length <= max) return cleaned;
+  let s = cleaned.slice(0, max).replace(/\s+\S*$/, '').replace(/[,;:\-–—]+$/, '').trim();
+  return s.replace(/\.+$/, '') + '…';
+}
+
 function ResourceDetailPage({ locale, slug }: { locale: Locale; slug: string }) {
   const paper = whitepapersList.find((p) => p.slug === slug);
   if (!paper) {
@@ -9541,9 +9601,12 @@ function ResourceDetailPage({ locale, slug }: { locale: Locale; slug: string }) 
   }
   const title = (paper.title as Record<string, string>)[locale] || paper.title.en;
   const summary = (paper.summary as Record<string, string>)[locale] || paper.summary.en;
+  const shortTitle = shortSeoTitle(title, slug);
+  const seoSuffix = shortTitle.length > 38 ? ' | Feichi' : ' | Feichi Electrical';
+  const seoDescription = shortSeoDescription(summary);
   return (
     <>
-      <Seo locale={locale} title={`${title} | Feichi Electrical`} description={summary} />
+      <Seo locale={locale} title={`${shortTitle}${seoSuffix}`} description={seoDescription} />
       <main>
         <section className="section">
           <div className="wrap">
