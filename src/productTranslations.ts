@@ -173,3 +173,97 @@ export function localizedProductText(slug: string, locale: string): ProductText 
   if (locale === 'zh') return PRODUCT_TEXT_ZH[slug];
   return undefined;
 }
+
+export const PRODUCT_SPECS_ZH: Record<string, Record<string, string>> = {
+  "box-substation": {
+    "ratedVoltage": "6 kV / 10 kV / 24 kV / 35 kV（高压）→ 0.4 kV（低压）（50/60 Hz）",
+    "ratedCapacity": "50 kVA - 2500 kVA（可定制至 3150 kVA / 4000 kVA）",
+    "ipRating": "IP43 / IP54（户外外壳）/ IP2X（内部隔室）",
+    "ambientTemp": "-60°C 至 +45°C（ГОСТ УХЛ1 西伯利亚型 / 沙漠 +50°C）",
+    "enclosureMaterial": "镀铝锌钢板 / 304 不锈钢 / GRC 复合板 / 100mm 聚氨酯夹芯板",
+    "shortCircuitWithstand": "20 kA / 25 kA / 31.5 kA（1 s / 3 s 耐受）"
+  },
+  "mv-lv-switchgear": {
+    "ratedVoltage": "0.4 kV、6 kV、10 kV、24 kV、35 kV（50 Hz / 60 Hz）",
+    "ratedCapacity": "主母排额定电流最高 4000 A（馈线最高 3150 A）",
+    "ipRating": "IP40 / IP42 / IP54（户内/户外可定制）",
+    "ambientTemp": "-40°C 至 +45°C（ГОСТ УХЛ3 / УХЛ1，配智能 PTC 防凝露加热器）",
+    "enclosureMaterial": "2.0mm 镀铝锌钢板数控加工，电镀锌门板",
+    "shortCircuitWithstand": "热稳定：最高 50 kA / 4s | 动稳定峰值：最高 125 kA | 内部电弧：IAC AFLR 31.5 kA / 1s"
+  },
+  "prefabricated-cabins": {
+    "ratedVoltage": "按项目单线图定制（10kV、35kV、110kV GIS / AIS）",
+    "ratedCapacity": "支持最高 5000 kVA BESS 变流撬装或 110kV 变电站控制室",
+    "ipRating": "IP55 / IP65 全天候全焊接密封集装箱外壳",
+    "ambientTemp": "-60°C 至 +55°C（极寒西伯利亚 / 中东高温沙漠）",
+    "enclosureMaterial": "耐候钢（Cor-Ten）配 C5-M 海洋级多层防腐涂层",
+    "shortCircuitWithstand": "按项目单线图规格与抗震设防要求设计"
+  },
+  "dry-type-transformers": {
+    "ratedVoltage": "6 kV、10 kV、20 kV、35 kV（高压）/ 0.4 kV（低压）（50/60 Hz）",
+    "ratedCapacity": "30 kVA - 3150 kVA（可工程定制至 5000 kVA）",
+    "ipRating": "IP00（铁芯与绕组）/ IP20 / IP23 / IP31（带防护外壳）",
+    "ambientTemp": "-25°C 至 +40°C（西伯利亚特殊型可低至 -40°C）",
+    "enclosureMaterial": "冷轧钢板 / 304 不锈钢外壳，带通风百叶",
+    "shortCircuitWithstand": "经国家高压电器质量检验中心按 IEC 60076-11 认证"
+  },
+  "oil-immersed-transformers": {
+    "ratedVoltage": "6 kV / 10 kV / 24 kV / 35 kV / 66 kV / 110 kV（高压）→ 0.4 kV / 6.3 kV / 10.5 kV（低压）",
+    "ratedCapacity": "50 kVA - 63,000 kVA（可按电网变电站工程定制）",
+    "ipRating": "IP55 / IP65 户外防水全密封",
+    "ambientTemp": "-60°C 至 +50°C（ГОСТ 15150-69 УХЛ1 西伯利亚型）",
+    "enclosureMaterial": "厚钢板油箱，热浸镀锌并机器人焊接波纹散热片",
+    "shortCircuitWithstand": "通过国家级高压实验室动、热稳定短路型式试验"
+  },
+  "distribution-boxes": {
+    "ratedVoltage": "AC 220 V / 380 V / 415 V / 690 V",
+    "ratedCapacity": "进线断路器额定电流 63 A - 800 A",
+    "ipRating": "IP30（户内）/ IP54（户外防雨）",
+    "ambientTemp": "-25°C 至 +40°C",
+    "enclosureMaterial": "电镀锌冷轧钢板，静电喷塑",
+    "shortCircuitWithstand": "15 kA - 35 kA（1 s）"
+  },
+  "psa-nitrogen-generator": {
+    "ratedCapacity": "50 - 3000 Nm³/h（氮气纯度 95% - 99.999%）",
+    "ipRating": "IP55 / Ex d I Mb（矿用隔爆型）",
+    "ambientTemp": "-20°C 至 +45°C（可连续重载运行）",
+    "enclosureMaterial": "重型撬装钢架 / 矿车移动底盘",
+    "shortCircuitWithstand": "集成隔爆磁力启动器，带过载与漏电保护"
+  },
+  "blokset-switchgear": {
+    "standards": "IEC 61439-1/2 / GB/T 7251.12 / 施耐德技术标准",
+    "ratedCapacity": "主母排：最高 6300 A | 分断：最高 100 kA",
+    "ipRating": "IP31 / IP42 / IP54（可定制）",
+    "ambientTemp": "-25°C 至 +40°C（降容可至 +55°C）",
+    "enclosureMaterial": "镀铝锌重型钢架，静电粉末喷涂",
+    "shortCircuitWithstand": "100 kA / 1s（热稳定）| 220 kA（动稳定峰值）"
+  },
+  "unisafe-switchgear": {
+    "ratedCapacity": "主母排：630 A ~ 4000 A | 分断：25 kA ~ 50 kA/3s",
+    "ipRating": "IP4X（外壳）/ IP2X（隔室之间）",
+    "ambientTemp": "-40°C 至 +40°C（兼容 ГОСТ УХЛ1）",
+    "enclosureMaterial": "2.0mm 高等级镀铝锌钢板，多折弯模块化结构",
+    "shortCircuitWithstand": "50 kA / 3s（热稳定）| 125 kA（峰值耐受）"
+  },
+  "mdmax-digital-switchgear": {
+    "standards": "IEC 61439-1/2 / GB/T 7251.12 / ABB 数字化标准",
+    "ratedCapacity": "主母排最高 6300 A | 短路 80 kA / 100 kA",
+    "ipRating": "IP30 / IP40 / IP54",
+    "ambientTemp": "-25°C 至 +40°C",
+    "enclosureMaterial": "高精度镀锌框架，模块化数字仪表门板",
+    "shortCircuitWithstand": "80 kA / 1s | 100 kA / 1s"
+  },
+  "solid-thermal-storage": {
+    "standards": "GB/T 39288 / IEC 60335 / 国家清洁能源标准",
+    "ratedVoltage": "AC 0.4 kV / 6 kV / 10 kV（高压直热）",
+    "ratedCapacity": "热容量：50 kW ~ 20 MW（可定制）",
+    "ipRating": "IP43（户内厂房）/ IP54（集装箱户外）",
+    "ambientTemp": "-45°C 至 +40°C（极寒地区运行）",
+    "enclosureMaterial": "高效微孔气凝胶与耐火陶瓷保温",
+    "shortCircuitWithstand": "集成快速真空接触器与高压熔断器保护"
+  }
+};
+
+export function localizedProductSpecs(slug: string, locale: string): Record<string, string> | undefined {
+  return locale === 'zh' ? PRODUCT_SPECS_ZH[slug] : undefined;
+}

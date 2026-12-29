@@ -53,7 +53,7 @@ const localeLabels: Record<Locale, string> = {
 import { TechnicalDrawingPlaceholder } from './TechnicalDrawing';
 import { trackRouteChange, trackRfqResult } from './lib/analytics';
 import { resourceHasLocale } from './resourceLocales';
-import { localizedProductText } from './productTranslations';
+import { localizedProductText, localizedProductSpecs } from './productTranslations';
 
 const heroImage = '/images/syfcdq/feichi_overseas_substation_hero.webp';
 const factoryGateImage = '/images/syfcdq/feichi_factory_gate_hero.webp';
@@ -7421,6 +7421,8 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
   const pageTitle = product.seoTitle?.[locale] || `${shortSeoTitle(rawPageTitle, product.slug, 50)} | Feichi Electrical`;
   const pText = localizedProductText(product.slug, locale);
   const pSummary = pText?.summary ?? product.summary;
+  const pSpecsRaw = localizedProductSpecs(product.slug, locale);
+  const pSpecs: typeof product.specs = pSpecsRaw ? { ...product.specs, ...(pSpecsRaw as Partial<typeof product.specs>) } : product.specs;
   const pTag = pText?.tag ?? product.tag;
   const pHighlights = pText?.highlights ?? product.highlights;
   const pApplications = pText?.applications ?? product.applications;
@@ -7437,7 +7439,7 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
   const crumbLabels = { en: ['Home', 'Products'], zh: ['首页', '产品中心'], ru: ['Главная', 'Продукция'], es: ['Inicio', 'Productos'], ja: ['ホーム', '製品'] }[locale] || ['Home', 'Products'];
   const productUrlLD = `${SITE_ORIGIN_LD}/${locale}/products/${product.slug}`;
   const specLabels = PRODUCT_SPEC_LABELS[locale] || PRODUCT_SPEC_LABELS.en;
-  const specValues = [product.specs.standards, product.specs.ratedVoltage, product.specs.ratedCapacity, product.specs.frequency, product.specs.ipRating, product.specs.ambientTemp, product.specs.enclosureMaterial, product.specs.shortCircuitWithstand];
+  const specValues = [pSpecs.standards, pSpecs.ratedVoltage, pSpecs.ratedCapacity, pSpecs.frequency, pSpecs.ipRating, pSpecs.ambientTemp, pSpecs.enclosureMaterial, pSpecs.shortCircuitWithstand];
   const productGraph: Record<string, unknown>[] = [
     {
       '@type': 'Product',
@@ -7494,35 +7496,35 @@ function ProductDetail({ locale, slug }: { locale: Locale; slug: string }) {
                   <tbody>
                     <tr>
                       <th>{specLabels[0]}</th>
-                      <td>{product.specs.standards}</td>
+                      <td>{pSpecs.standards}</td>
                     </tr>
                     <tr>
                       <th>{specLabels[1]}</th>
-                      <td>{product.specs.ratedVoltage}</td>
+                      <td>{pSpecs.ratedVoltage}</td>
                     </tr>
                     <tr>
                       <th>{specLabels[2]}</th>
-                      <td>{product.specs.ratedCapacity}</td>
+                      <td>{pSpecs.ratedCapacity}</td>
                     </tr>
                     <tr>
                       <th>{specLabels[3]}</th>
-                      <td>{product.specs.frequency}</td>
+                      <td>{pSpecs.frequency}</td>
                     </tr>
                     <tr>
                       <th>{specLabels[4]}</th>
-                      <td>{product.specs.ipRating}</td>
+                      <td>{pSpecs.ipRating}</td>
                     </tr>
                     <tr>
                       <th>{specLabels[5]}</th>
-                      <td>{product.specs.ambientTemp}</td>
+                      <td>{pSpecs.ambientTemp}</td>
                     </tr>
                     <tr>
                       <th>{specLabels[6]}</th>
-                      <td>{product.specs.enclosureMaterial}</td>
+                      <td>{pSpecs.enclosureMaterial}</td>
                     </tr>
                     <tr>
                       <th>{specLabels[7]}</th>
-                      <td>{product.specs.shortCircuitWithstand}</td>
+                      <td>{pSpecs.shortCircuitWithstand}</td>
                     </tr>
                   </tbody>
                 </table>
