@@ -9071,6 +9071,14 @@ const gatewayI18n: Record<Locale, {
 // 后续若接入自有后端（Vercel Function / Resend），只需替换此常量。
 const RFQ_SUBMIT_ENDPOINT = 'https://formsubmit.co/ajax/henry@feichipower.com';
 
+const RFQ_SENDING_HINT: Record<string, string> = {
+  en: 'Sending through our mail gateway — this usually takes 30–50 seconds. Please keep this page open.',
+  zh: '正在通过邮件网关发送，通常需要 30–50 秒，请保持页面打开。',
+  ru: 'Отправка через почтовый шлюз занимает обычно 30–50 секунд. Не закрывайте страницу.',
+  es: 'Enviando a través de la pasarela de correo: suele tardar 30–50 segundos. Mantenga esta página abierta.',
+  ja: 'メールゲートウェイ経由で送信中です。通常 30〜50 秒かかります。ページを閉じずにお待ちください。',
+};
+
 const RFQ_SUBMIT_ERROR: Record<string, string> = {
   en: 'Automatic delivery failed. Please use the Email or WhatsApp button below — your requisition is already prepared in the preview box.',
   zh: '自动投递失败。请点击下方邮件或 WhatsApp 按钮发送——您的询价单已在预览框中准备好。',
@@ -9139,7 +9147,7 @@ Direct Engineer Contact: Henry (henry@feichipower.com | +86 155 6620 6930)`;
       Locale: locale,
     };
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), 20000);
+    const timeoutId = setTimeout(() => controller.abort(), 75000);
     try {
       const res = await fetch(RFQ_SUBMIT_ENDPOINT, {
         method: 'POST',
@@ -9311,6 +9319,11 @@ Direct Engineer Contact: Henry (henry@feichipower.com | +86 155 6620 6930)`;
               {t.btnWhatsapp}
             </a>
           </div>
+          {sending && (
+            <p style={{ margin: '14px 0 0', fontSize: '13px', color: '#9fb3c8', lineHeight: 1.6 }}>
+              {RFQ_SENDING_HINT[locale] || RFQ_SENDING_HINT.en}
+            </p>
+          )}
         </form>
       )}
     </div>
