@@ -623,6 +623,126 @@
    "source": "/zh/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide/",
    "destination": "/zh/resources/outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide",
    "statusCode": 301
+  },
+  {
+   "source": "/en/about/",
+   "destination": "/en/about",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/cases/",
+   "destination": "/en/cases",
+   "statusCode": 301
+  },
+  {
+   "source": "/en/industries/",
+   "destination": "/en/industries",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/about/",
+   "destination": "/zh/about",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/cases/",
+   "destination": "/zh/cases",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/industries/",
+   "destination": "/zh/industries",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/contact",
+   "destination": "/zh/contact/",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/resources",
+   "destination": "/zh/resources/",
+   "statusCode": 301
+  },
+  {
+   "source": "/zh/products",
+   "destination": "/zh/products/",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/about/",
+   "destination": "/ja/about",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/cases/",
+   "destination": "/ja/cases",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/industries/",
+   "destination": "/ja/industries",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/contact",
+   "destination": "/ja/contact/",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/resources",
+   "destination": "/ja/resources/",
+   "statusCode": 301
+  },
+  {
+   "source": "/ja/products",
+   "destination": "/ja/products/",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/about/",
+   "destination": "/es/about",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/cases/",
+   "destination": "/es/cases",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/industries/",
+   "destination": "/es/industries",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/contact",
+   "destination": "/es/contact/",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/resources",
+   "destination": "/es/resources/",
+   "statusCode": 301
+  },
+  {
+   "source": "/es/products",
+   "destination": "/es/products/",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/about/",
+   "destination": "/ru/about",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/cases/",
+   "destination": "/ru/cases",
+   "statusCode": 301
+  },
+  {
+   "source": "/ru/industries/",
+   "destination": "/ru/industries",
+   "statusCode": 301
   }
  ],
  "rewrites": [
