@@ -8048,7 +8048,7 @@ function WhitepaperKnowledgeHub({ locale, initialSlug, titleAs = 'h1' }: { local
   const [searchQuery, setSearchQuery] = useState<string>('');
 
   const categoryTabs: { id: string; label: Record<Locale, string> }[] = [
-    { id: 'all', label: { en: 'All 39 Engineering Whitepapers', zh: '全部 39 篇工程白皮书', ja: '全 39 編技術ホワイトペーパー', es: 'Todas las 39 Guías de Ingeniería', ru: 'Все 39 руководств ГОСТ/МЭК' } },
+    { id: 'all', label: { en: `All ${whitepapersList.length} Engineering Whitepapers`, zh: `全部 ${whitepapersList.length} 篇工程白皮书`, ja: `全 ${whitepapersList.length} 編技術ホワイトペーパー`, es: `Todas las ${whitepapersList.length} Guías de Ingeniería`, ru: `Все ${whitepapersList.length} руководств ГОСТ/МЭК` } },
     { id: 'substation', label: { en: 'Substations & Transformers', zh: '箱变与变压器', ja: '変電所・変圧器', es: 'Subestaciones y Trafo', ru: 'КТП и трансформаторы' } },
     { id: 'switchgear', label: { en: 'MV/LV Switchgear & Protection', zh: '高低压开关柜与保护', ja: 'スイッチギア・保護', es: 'Celdas MT/BT y Protección', ru: 'Ячейки КРУ и защита' } },
     { id: 'mining', label: { en: 'Mining Safety & Flameproof Power', zh: '矿山防爆电力与安全制氮', ja: '鉱山防爆電力・窒素防災', es: 'Seguridad y Potencia Minera', ru: 'Шахтная взрывозащита и КТПВ' } },
