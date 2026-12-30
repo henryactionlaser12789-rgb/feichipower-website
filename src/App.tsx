@@ -9765,9 +9765,25 @@ const PRODUCT_UI_RU: Record<string, string> = {
   "FACTORY WITNESS & TESTING": "ЗАВОДСКИЕ ИСПЫТАНИЯ И ПРИЁМКА",
   "Factory Acceptance Testing (FAT) with video live-stream verification or 3rd-party inspector witness (SGS / BV / TÜV).": "Приёмо-сдаточные испытания (FAT) с онлайн-трансляцией или участием инспектора SGS / BV / TÜV."
 };
+const PRODUCT_UI_ES: Record<string, string> = {
+  "Engineering Specifications & Operational Parameters": "Especificaciones de ingeniería y parámetros operativos",
+  "Feichi Electrical supports full engineering customization based on your voltage rating, short-circuit withstand requirements, installation footprint, environmental severity class, and component vendor list.": "Feichi Electrical ofrece personalización de ingeniería completa según su nivel de tensión, requisitos de aguante al cortocircuito, huella de instalación, clase de severidad ambiental y lista de proveedores de componentes.",
+  "Key Design & Engineering Highlights": "Aspectos destacados de diseño e ingeniería",
+  "TECHNICAL DOSSIER & SYSTEM ARCHITECTURE": "DOSSIER TÉCNICO Y ARQUITECTURA DEL SISTEMA",
+  "Engineering FAQs & Technical Q&A": "Preguntas frecuentes de ingeniería y Q&A técnica",
+  "Download Technical Catalog": "Descargar catálogo técnico",
+  "WhatsApp Engineering Line": "Línea de ingeniería por WhatsApp",
+  "RECOMMENDED APPLICATIONS": "APLICACIONES RECOMENDADAS",
+  "TECHNICAL SPECIFICATIONS & CAD": "ESPECIFICACIONES TÉCNICAS Y CAD",
+  "Manufactured by Shenyang Feichi Electrical Equipment Co., Ltd.": "Fabricado por Shenyang Feichi Electrical Equipment Co., Ltd.",
+  "Browse Engineering Whitepapers & CAD": "Ver whitepapers de ingeniería y CAD",
+  "FACTORY WITNESS & TESTING": "INSPECCIÓN Y PRUEBAS EN FÁBRICA",
+  "Factory Acceptance Testing (FAT) with video live-stream verification or 3rd-party inspector witness (SGS / BV / TÜV).": "Pruebas de aceptación en fábrica (FAT) con verificación por video en vivo o presencia de inspector externo (SGS / BV / TÜV)."
+};
 function productUiLabel(key: string, locale: string): string {
   if (locale === 'zh') return PRODUCT_UI_ZH[key] || key;
   if (locale === 'ru') return PRODUCT_UI_RU[key] || key;
+  if (locale === 'es') return PRODUCT_UI_ES[key] || key;
   return key;
 }
 

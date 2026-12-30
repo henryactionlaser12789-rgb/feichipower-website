@@ -172,6 +172,7 @@ export type ProductTextLocale = 'zh';
 export function localizedProductText(slug: string, locale: string): ProductText | undefined {
   if (locale === 'zh') return PRODUCT_TEXT_ZH[slug];
   if (locale === 'ru') return PRODUCT_TEXT_RU[slug];
+  if (locale === 'es') return PRODUCT_TEXT_ES[slug];
   return undefined;
 }
 export const PRODUCT_TEXT_RU: Record<string, ProductText> = {
@@ -454,6 +455,7 @@ export const PRODUCT_SPECS_ZH: Record<string, Record<string, string>> = {
 export function localizedProductSpecs(slug: string, locale: string): Record<string, string> | undefined {
   if (locale === 'zh') return PRODUCT_SPECS_ZH[slug];
   if (locale === 'ru') return PRODUCT_SPECS_RU[slug];
+  if (locale === 'es') return PRODUCT_SPECS_ES[slug];
   return undefined;
 }
 
@@ -547,3 +549,302 @@ export const PRODUCT_SPECS_RU: Record<string, Record<string, string>> = {
   }
 };
 
+
+export const PRODUCT_TEXT_ES: Record<string, ProductText> = {
+  "box-substation": {
+    "summary": "Subestación compacta prefabricada de intemperie que integra celdas de media tensión, transformador de alta eficiencia y distribución de baja tensión en un recinto modular estanco y compartimentado.",
+    "tag": "DISTRIBUCIÓN DE POTENCIA EN EXTERIOR",
+    "highlights": [
+      "Aislamiento físico modular en 3 cámaras (sala de media tensión, bahía del transformador, cuadro de baja tensión)",
+      "Ventilación térmica doble inteligente con refrigeración forzada por termostato y resistencias antihumedad PTC",
+      "Recinto anticorrosión de alta gama (aluminio-zinc, acero inoxidable, GRC o paneles sándwich de 100 mm para Siberia)",
+      "Preensamblada, cableada en fábrica y con pruebas de rutina, lista para energizar la red en sitio"
+    ],
+    "applications": [
+      "Subestaciones elevadoras para plantas solares fotovoltaicas",
+      "Recolección y distribución de energía en parques eólicos",
+      "Infraestructura de subestaciones de red municipal urbana",
+      "Parques industriales de manufactura pesada",
+      "Microredes remotas para minería, petróleo y gas"
+    ]
+  },
+  "mv-lv-switchgear": {
+    "summary": "Conjuntos de aparamenta blindada extraíble de alto rendimiento con 4 compartimentos segregados (LSC2B-PM), clasificación de arco interno IAC AFLR 31,5 kA y protección integrada por microprocesador con SCADA.",
+    "tag": "PROTECCIÓN Y CONTROL",
+    "highlights": [
+      "Celdas extraíbles de vacío aisladas en aire KYN28A-24 / KYN28A-12 con los cinco enclavamientos completos",
+      "Cumple IEC 62271-200 y las normas rusas GOST 14693 / GOST 15150 para redes industriales severas",
+      "Categoría LSC2B-PM de máxima continuidad de servicio con compuertas superiores de alivio de presión",
+      "Segregación Form 4b / Form 4a para centros de control de motores inteligentes (MNS / GCS / Blokset)",
+      "Relés digitales de protección (GE Multilin / Schneider / ABB / Feichi FPC) y telemetría IEC 61850"
+    ],
+    "applications": [
+      "Generación de energía y salas de control de subestaciones",
+      "Subestaciones de edificios comerciales en altura",
+      "Complejos siderúrgicos y petroquímicos",
+      "Distribución de media tensión en centros de datos hiperescala",
+      "Infraestructura minera y de tratamiento de agua"
+    ]
+  },
+  "prefabricated-cabins": {
+    "summary": "Solución de subestación contenedorizada de servicio pesado (E-House / BMZ) preintegrada con cuadros de MT/BT, UPS de CC, HVAC y extinción de incendios para plantas solares, BESS y microredes mineras.",
+    "tag": "ALMACENAMIENTO MODULAR Y RED",
+    "highlights": [
+      "Contenedor ISO estándar (20, 40 y 45 pies, o empalme de múltiples módulos a medida)",
+      "Preintegrado con bandejas de cables, baterías de CC, HVAC inteligente, extinción automática por aerosol y SCADA",
+      "Aislamiento térmico apto para desierto extremo (+55 °C) o heladas siberianas (−60 °C)",
+      "Reduce hasta un 75 % la obra civil y el tiempo de puesta en servicio en sitio"
+    ],
+    "applications": [
+      "Subestaciones elevadoras para PV solar y parques eólicos",
+      "Sistemas de conversión de potencia BESS",
+      "Subestaciones modulares para minería y campos petroleros remotos",
+      "Microredes insulares y fuera de red para defensa"
+    ]
+  },
+  "dry-type-transformers": {
+    "summary": "Transformadores de potencia secos con aislamiento de resina epoxi, retardantes de llama y autoextinguibles, diseñados para subestaciones interiores, torres, centros de datos y ferrocarriles subterráneos, con baja descarga parcial (< 5 pC).",
+    "tag": "POTENCIA SEGURA EN INTERIOR",
+    "highlights": [
+      "Bobina de lámina de cobre electrolítico con vaciado de resina epoxi rellena de cuarzo al vacío",
+      "Aislamiento clase F / H certificado (155 °C / 180 °C) con clase de inflamabilidad F1 autoextinguible",
+      "Descarga parcial mínima (< 5 pC) y pérdidas de carga reducidas conforme a IEC 60076-11 Ecodesign",
+      "Sensores térmicos PT100 en los devanados trifásicos con controlador digital de ventiladores",
+      "Alta capacidad electromecánica frente a las fuerzas dinámicas de cortocircuito",
+    ],
+    "applications": [
+      "Torres de oficinas y plazas comerciales en altura",
+      "Tracción eléctrica de metro y ferrocarril subterráneo",
+      "Salas limpias de subestaciones en hospitales y aeropuertos",
+      "Centros de datos hiperescala y núcleos de servidores",
+      "Fábricas de salas limpias de semiconductores"
+    ]
+  },
+  "oil-immersed-transformers": {
+    "summary": "Transformador de potencia en aceite con tanque corrugado y sellado hermético que ofrece alta capacidad de sobrecarga, protección robusta contra la intemperie y bajas pérdidas según IEC 60076, IEEE C57 y GOST 11677.",
+    "tag": "SUBESTACIONES DE RED",
+    "highlights": [
+      "Tanque de aletas corrugadas que permite la expansión térmica sin conservador y aísla totalmente el aceite del aire",
+      "Núcleo de acero al silicio de grano orientado con apilado escalonado que reduce las pérdidas en vacío un 25 %",
+      "Llenado de aceite al vacío que elimina burbujas y garantiza una tensión de ruptura dieléctrica > 55 kV",
+      "Aceite mineral de alta rigidez dieléctrica o éster sintético biodegradable para máxima seguridad ambiental",
+      "Operación sin mantenimiento durante más de 30 años con recubrimiento anticorrosivo C5-M"
+    ],
+    "applications": [
+      "Redes eléctricas de servicio público y subestaciones primarias",
+      "Elevación de energía solar PV y parques eólicos",
+      "Complejos petroquímicos y metalúrgicos pesados",
+      "Nodos de potencia mineros y redes de electrificación agrícola"
+    ]
+  },
+  "distribution-boxes": {
+    "summary": "Cuadros de distribución de baja tensión murales o de piso, estandarizados o a medida, para control de motores, alumbrado y circuitos derivados de potencia.",
+    "tag": "CONTROL TERMINAL DE POTENCIA",
+    "highlights": [
+      "Disposición modular clara con barraje aislado y conductos de entrada de cable",
+      "Opcional: medición inteligente, protección diferencial y pararrayos",
+      "Gabinete de acero laminado en frío de calibre grueso con pintura en polvo electrostática",
+      "Combinaciones de interruptores a medida (ABB, Schneider, Chint, etc.)"
+    ],
+    "applications": [
+      "Centros de control de motores en fábrica",
+      "Climatización comercial y estaciones de bombeo",
+      "Distribución residencial",
+      "Alumbrado y tomas de taller"
+    ]
+  },
+  "psa-nitrogen-generator": {
+    "summary": "Equipos de generación de nitrógeno por adsorción por oscilación de presión (PSA) y membrana de alta pureza, tecnología propia de Feichi, para inertización en minas subterráneas, supresión de explosiones de gas, purga de tuberías petroquímicas y tratamiento térmico metalúrgico.",
+    "tag": "SEPARACIÓN DE GASES PROPIA",
+    "highlights": [
+      "Tecnología propia Feichi FC-N2 de tamices moleculares de carbono (CMS) por PSA",
+      "Pureza de nitrógeno regulable de 95 % a 99,999 % con caudales de 50 a 3000 Nm³/h",
+      "Certificación minera MA/KA y protección antideflagrante Ex d I / Ex d II",
+      "Control inteligente con PLC Siemens y panel táctil, telemetría de oxígeno y purga automática de gas fuera de especificación",
+      "Bastidor pesado sobre patines o chasis de vagoneta minera para movilidad subterránea",
+    ],
+    "applications": [
+      "Inyección de nitrógeno y extinción de incendios en huecos mineros",
+      "Prevención de explosiones de gas e inertización de atmósferas",
+      "Purga y desplazamiento en tuberías de petróleo y gas",
+      "Gas protector en tratamiento térmico metalúrgico y corte láser"
+    ]
+  },
+  "blokset-switchgear": {
+    "summary": "Autorizado oficialmente por Schneider Electric, Blokset ofrece segregación interna Form 4b ensayada por tipo, máxima seguridad operativa y monitoreo inteligente de temperatura del barraje para redes de potencia y nodos industriales.",
+    "tag": "AUTORIZADO SCHNEIDER ELECTRIC",
+    "highlights": [
+      "Autorización oficial de fabricación Schneider Electric con trazabilidad de componentes originales",
+      "Segregación interna Form 4b para máxima seguridad del personal en mantenimiento",
+      "Corriente nominal del barraje principal hasta 6300 A con aguante al cortocircuito de 100 kA / 1 s",
+      "Medidor digital inteligente, diagnóstico térmico y protocolos Modbus / IEC 61850"
+    ],
+    "applications": [
+      "Grandes centrales eléctricas e industria pesada",
+      "Complejos comerciales en altura",
+      "Plantas de fabricación de automóviles",
+      "Distribución eléctrica en aeropuertos y puertos"
+    ]
+  },
+  "unisafe-switchgear": {
+    "summary": "Celdas de media tensión blindadas y aisladas en aire, totalmente autorizadas por ABB, con enclavamiento mecánico de cinco prevenciones, compatibilidad con interruptores VD4/HVX y clasificación de arco IAC AFLR.",
+    "tag": "AUTORIZACIÓN ESTRATÉGICA ABB",
+    "highlights": [
+      "Autorización técnica completa de ABB, fabricadas estrictamente según sus normas globales de calidad",
+      "Arquitectura aislada en aire y respetuosa con el ambiente, sin dependencia del gas SF6",
+      "Clasificación de arco interno IAC AFLR 31,5 kA / 1 s y 50 kA / 1 s certificada",
+      "Equipada con interruptor de vacío ABB VD4 o interruptor HVX sobre carro extraíble"
+    ],
+    "applications": [
+      "Redes de servicio público (SGCC / FGC)",
+      "Tracción eléctrica de metro subterráneo",
+      "Refinerías petroquímicas y carboquímicas",
+      "Proyectos EPC de generación en el extranjero"
+    ]
+  },
+  "mdmax-digital-switchgear": {
+    "summary": "Aparamenta digital de vanguardia fabricada bajo autorización de ABB, con monitoreo inalámbrico de temperatura del barraje en tiempo real, mantenimiento predictivo e integración fluida con SCADA en la nube.",
+    "tag": "DIGITAL INTELIGENTE ABB",
+    "highlights": [
+      "Plataforma de cuadros modulares inteligentes de nueva generación autorizada por ABB",
+      "Sensores térmicos infrarrojos sin contacto e inalámbricos en todas las juntas del barraje",
+      "Microinterruptores que registran la profundidad de inserción y los ciclos de operación de los cajones",
+      "Conectividad fluida con SCADA, DCS, sistemas de gestión energética y paneles en la nube"
+    ],
+    "applications": [
+      "Centros de datos hiperescala",
+      "Subestaciones digitales inteligentes",
+      "Salas limpias de semiconductores",
+      "Plantas químicas de proceso continuo"
+    ]
+  },
+  "solid-thermal-storage": {
+    "summary": "Unidades eléctricas de almacenamiento térmico sólido de alta tensión que aprovechan la electricidad de valle y el excedente renovable para suministrar vapor limpio, calefacción y energía térmica industrial.",
+    "tag": "CALEFACCIÓN LIMPIA Y GESTIÓN DE PUNTA",
+    "highlights": [
+      "Aprovecha la tarifa nocturna de valle y el excedente de energía eólica y solar",
+      "Cerámica sólida de almacenamiento que alcanza 750 °C con seguridad",
+      "Capacidad modular de 50 kW a 20 MW para calefacción de distrito y vapor industrial",
+      "Sistema automático con PLC inteligente que permite operación sin personal"
+    ],
+    "applications": [
+      "Calefacción de distrito centralizada",
+      "Generación de vapor industrial limpio",
+      "Absorción de excedentes renovables",
+      "Servicios auxiliares de red y gestión de puntas"
+    ]
+  }
+};
+
+export const PRODUCT_SPECS_ES: Record<string, Record<string, string>> = {
+  "box-substation": {
+    "standards": "IEC 62271-202 / GB/T 17467 / IEEE C37.121 / GOST 14695 / GOST 15150 УХЛ1",
+    "ratedVoltage": "6 kV / 10 kV / 24 kV / 35 kV (MT) -> 0,4 kV (BT), 50/60 Hz",
+    "ratedCapacity": "50 kVA – 2500 kVA (personalizable hasta 3150 kVA / 4000 kVA)",
+    "frequency": "50 Hz / 60 Hz",
+    "ipRating": "IP43 / IP54 (recinto exterior) / IP2X (compartimentos internos)",
+    "ambientTemp": "−60 °C a +45 °C (ejecución siberiana GOST УХЛ1 / desierto +50 °C)",
+    "enclosureMaterial": "Chapa de acero aluminio-zinc / acero inoxidable 304 / compuesto GRC / sándwich de poliuretano de 100 mm",
+    "shortCircuitWithstand": "20 kA / 25 kA / 31,5 kA (aguante 1 s / 3 s)"
+  },
+  "mv-lv-switchgear": {
+    "standards": "IEC 62271-200 / IEC 61439-2 / GB 3906 / GOST 14693 / GOST 15150 УХЛ3",
+    "ratedVoltage": "0,4 kV, 6 kV, 10 kV, 24 kV, 35 kV (50 Hz / 60 Hz)",
+    "ratedCapacity": "Barraje principal hasta 4000 A (alimentador hasta 3150 A)",
+    "frequency": "50 Hz / 60 Hz",
+    "ipRating": "IP40 / IP42 / IP54 (exterior o interior, personalizable)",
+    "ambientTemp": "−40 °C a +45 °C (GOST УХЛ3 / УХЛ1 con calefactores antihumedad PTC)",
+    "enclosureMaterial": "Chapa de acero aluminio-zinc de 2,0 mm con mecanizado CNC y puertas galvanizadas",
+    "shortCircuitWithstand": "Térmico: hasta 50 kA / 4 s | Pico dinámico: hasta 125 kA | Arco interno: IAC AFLR 31,5 kA / 1 s"
+  },
+  "prefabricated-cabins": {
+    "standards": "ISO 1496 / GB/T 17467 / IEC 62271-202 / GOST 22853 / GOST 15150 УХЛ1",
+    "ratedVoltage": "A medida según el diagrama unifilar del proyecto (10 kV, 35 kV, 110 kV GIS / AIS)",
+    "ratedCapacity": "Soporta hasta 5000 kVA en módulos de conversión BESS o salas de control de subestación de 110 kV",
+    "frequency": "50 Hz / 60 Hz",
+    "ipRating": "IP55 / IP65, envolvente soldada y sellada para intemperie",
+    "ambientTemp": "−60 °C a +55 °C (frío siberiano extremo / desierto cálido de Oriente Medio)",
+    "enclosureMaterial": "Acero intemperie Cor-Ten con recubrimiento anticorrosión marino C5-M multicapa",
+    "shortCircuitWithstand": "Diseñado según el diagrama unifilar y los criterios de zona sísmica del proyecto"
+  },
+  "dry-type-transformers": {
+    "standards": "IEC 60076-11 / GB 1094.11 / IEEE C57.12.01 / GOST 52719 / EN 50588-1",
+    "ratedVoltage": "6 kV, 10 kV, 20 kV, 35 kV (MT) / 0,4 kV (BT) (50/60 Hz)",
+    "ratedCapacity": "30 kVA – 3150 kVA (ingeniería a medida hasta 5000 kVA)",
+    "frequency": "50 Hz / 60 Hz",
+    "ipRating": "IP00 (núcleo y bobina) / IP20 / IP23 / IP31 (con envolvente protectora)",
+    "ambientTemp": "−25 °C a +40 °C (ejecución especial siberiana hasta −40 °C)",
+    "enclosureMaterial": "Alojamiento de acero laminado en frío / acero inoxidable 304 con lamas de ventilación",
+    "shortCircuitWithstand": "Certificado por el Centro Nacional de Inspección de Calidad de Alta Tensión según IEC 60076-11"
+  },
+  "oil-immersed-transformers": {
+    "standards": "IEC 60076 / GB 1094 / IEEE C57.12.00 / GOST 11677 / GOST 52719",
+    "ratedVoltage": "6 kV / 10 kV / 24 kV / 35 kV / 66 kV / 110 kV (MT) -> 0,4 kV / 6,3 kV / 10,5 kV (BT)",
+    "ratedCapacity": "50 kVA – 63 000 kVA (ingeniería a medida para subestaciones de red)",
+    "frequency": "50 Hz / 60 Hz",
+    "ipRating": "IP55 / IP65, intemperie impermeable y sellado hermético",
+    "ambientTemp": "−60 °C a +50 °C (ejecución siberiana GOST 15150-69 УХЛ1)",
+    "enclosureMaterial": "Tanque de chapa de acero pesada con aletas corrugadas galvanizadas en caliente y soldadas por robot",
+    "shortCircuitWithstand": "Conforme a los ensayos tipo de cortocircuito dinámico y térmico en laboratorio nacional de alta tensión"
+  },
+  "distribution-boxes": {
+    "standards": "IEC 61439-1 / GB/T 7251.12",
+    "ratedVoltage": "CA 220 V / 380 V / 415 V / 690 V",
+    "ratedCapacity": "Corriente del interruptor de entrada 63–800 A",
+    "frequency": "50 Hz / 60 Hz",
+    "ipRating": "IP30 (interior) / IP54 (intemperie)",
+    "ambientTemp": "−25 °C a +40 °C",
+    "enclosureMaterial": "Chapa de acero laminado en frío galvanizada electrolíticamente, pintura en polvo",
+    "shortCircuitWithstand": "15–35 kA (1 s)"
+  },
+  "psa-nitrogen-generator": {
+    "standards": "Certificación MA/KA / GB 3836 / IEC 60079 / ISO 9001 / GOST 31441 / GOST 31610",
+    "ratedVoltage": "CA 380 V / 660 V / 1140 V (50 Hz / 60 Hz)",
+    "ratedCapacity": "50 – 3000 Nm³/h (pureza de nitrógeno 95 % – 99,999 %)",
+    "frequency": "50 Hz / 60 Hz",
+    "ipRating": "IP55 / Ex d I Mb (antideflagrante para minería subterránea)",
+    "ambientTemp": "−20 °C a +45 °C (servicio continuo pesado)",
+    "enclosureMaterial": "Bastidor de acero pesado sobre patines / chasis móvil de vagoneta minera",
+    "shortCircuitWithstand": "Arrancador magnético antideflagrante con protección de sobrecarga y fuga a tierra"
+  },
+  "blokset-switchgear": {
+    "standards": "IEC 61439-1/2 / GB/T 7251.12 / norma técnica Schneider",
+    "ratedVoltage": "CA 380 V / 400 V / 690 V",
+    "ratedCapacity": "Barraje principal: hasta 6300 A | Corte: hasta 100 kA",
+    "frequency": "50 Hz / 60 Hz",
+    "ipRating": "IP31 / IP42 / IP54 (personalizable)",
+    "ambientTemp": "−25 °C a +40 °C (derrateo hasta +55 °C)",
+    "enclosureMaterial": "Bastidor pesado de acero recubierto de aluminio-zinc con pintura en polvo electrostática",
+    "shortCircuitWithstand": "100 kA / 1 s (térmico) | 220 kA (pico dinámico)"
+  },
+  "unisafe-switchgear": {
+    "standards": "IEC 62271-200 / GB 3906 / DL/T 404 / GOST 14693",
+    "ratedVoltage": "12 kV / 17,5 kV / 24 kV",
+    "ratedCapacity": "Barraje principal: 630 A ~ 4000 A | Corte: 25 kA ~ 50 kA / 3 s",
+    "frequency": "50 Hz / 60 Hz",
+    "ipRating": "IP4X (envolvente) / IP2X (entre compartimentos)",
+    "ambientTemp": "−40 °C a +40 °C (compatible GOST УХЛ1)",
+    "enclosureMaterial": "Chapa de aluminio-zinc de 2,0 mm de alta calidad, construcción modular multidoz",
+    "shortCircuitWithstand": "50 kA / 3 s (térmico) | 125 kA (pico)"
+  },
+  "mdmax-digital-switchgear": {
+    "standards": "IEC 61439-1/2 / GB/T 7251.12 / norma digital ABB",
+    "ratedVoltage": "CA 380 V / 415 V / 690 V",
+    "ratedCapacity": "Barraje principal hasta 6300 A | Cortocircuito 80 kA / 100 kA",
+    "frequency": "50 Hz / 60 Hz",
+    "ipRating": "IP30 / IP40 / IP54",
+    "ambientTemp": "−25 °C a +40 °C",
+    "enclosureMaterial": "Bastidor galvanizado de alta precisión con puerta de instrumentación digital modular",
+    "shortCircuitWithstand": "80 kA / 1 s | 100 kA / 1 s"
+  },
+  "solid-thermal-storage": {
+    "standards": "GB/T 39288 / IEC 60335 / norma nacional de energía limpia",
+    "ratedVoltage": "CA 0,4 kV / 6 kV / 10 kV (calentamiento directo en alta tensión)",
+    "ratedCapacity": "Potencia térmica: 50 kW ~ 20 MW (dimensionamiento a medida)",
+    "frequency": "50 Hz / 60 Hz",
+    "ipRating": "IP43 (sala interior) / IP54 (contenedor exterior)",
+    "ambientTemp": "−45 °C a +40 °C (operación en regiones de frío extremo)",
+    "enclosureMaterial": "Aislamiento de aerogel microporoso de alta eficiencia y cerámica refractaria",
+    "shortCircuitWithstand": "Contactor de vacío rápido integrado y protección por fusibles de alta tensión"
+  }
+};
