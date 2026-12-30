@@ -2226,5 +2226,13 @@
   "/ru/products/distribution-boxes": {
     "title": "Низковольтные шкафы XL-21 / JP | Feichi Electrical",
     "description": "Низковольтные распределительные щиты настенного и напольного исполнения для управления двигателями, освещения и ответвлений: стандарт XL-21 / JP или под заказ."
+  },
+  "/ru/resources/outdoor-solid-dielectric-smart-recloser-and-pole-mounted-sectionalizer-flisr-guide": {
+    "title": "Вакуумные реклоузеры РВА/TEL 10–35 кВ и FLISR | Feichi",
+    "description": "Реклоузеры и пункты секционирования 10–35 кВ: бистабильный привод, изоляция в твёрдом диэлектрике, самовосстановление сети FLISR, работа до −50 °C."
+  },
+  "/ru/resources/smart-vacuum-recloser-and-overhead-distribution-automation-guide": {
+    "title": "Вакуумные реклоузеры 10–35 кВ и автоматизация сетей | Feichi",
+    "description": "Автоматизация воздушных распределительных сетей 10–35 кВ: вакуумные реклоузеры, микропроцессорная защита, быстрый поиск повреждений."
   }
 }
