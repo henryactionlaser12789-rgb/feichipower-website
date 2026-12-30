@@ -1259,12 +1259,13 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
     week: 7,
     slug: 'iec-62271-202-vs-gb-17467-substation-type-test-certification-guide',
     category: 'standards',
-    categoryLabel: { en: 'Standards, E-House & Grid Compliance', zh: '预制舱、标准与电网并网', ja: '規格・プレハブ局舎', es: 'Normas, Cabinas y Red' },
+    categoryLabel: { en: 'Standards, E-House & Grid Compliance', zh: '预制舱、标准与电网并网', ja: '規格・プレハブ局舎', es: 'Normas, Cabinas y Red', ru: 'Стандарты, блочные здания и сети' },
     title: {
       en: 'IEC 62271-202 vs GB/T 17467: Demystifying Type-Test Certificates for Overseas Grid Interconnection (Temperature Rise, Short-Circuit & Arc Flash)',
       zh: 'IEC 62271-202 与 GB/T 17467 标准深度解析：海外电网并网型式试验报告（温升、短路耐受与内部燃弧试验）审核指南',
       ja: 'IEC 62271-202 vs GB/T 17467 規格解説：海外送電網連系に向けた型式試験成績書（温度上昇・短絡・アーク試験）検証ガイド',
       es: 'IEC 62271-202 vs GB/T 17467: Guía de Ensayos de Tipo para Interconexión a Red Global',
+      ru: 'IEC 62271-202 и GB/T 17467: чтение протоколов типовых испытаний для подключения к сетям (нагрев, КЗ, дуга)',
     },
     eyebrow: {
       en: 'FE-TEST-07 / HIGH-VOLTAGE TYPE TEST & FAT GUIDE',
@@ -1278,20 +1279,23 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
       zh: '飞驰电气检测与质量认证中心（技术主理：Henry）',
       ja: '飛馳電気 品質試験センター（担当：Henry）',
       es: 'Centro de Calidad y Ensayos Feichi (Lead: Henry)',
+      ru: 'Центр качества и испытаний Feichi (руководитель: Henry)',
     },
     standards: 'IEC 62271-202 / GB/T 17467 / IEEE C57.12.28',
-    readTime: { en: '13 Min Read', zh: '13 分钟深度阅读', ja: '所要时间：13分', es: '13 Min de Lectura' },
+    readTime: { en: '13 Min Read', zh: '13 分钟深度阅读', ja: '所要时间：13分', es: '13 Min de Lectura', ru: '13 мин чтения' },
     summary: {
       en: 'A comprehensive engineer’s walkthrough of mandatory type-test certification items for high-voltage packaged substations, detailing enclosure class temperature rise factors (Class 10/15/20), 20kA/3s short-circuit electrodynamic withstand, and third-party laboratory verification.',
       zh: '为海外总包商（EPC）和咨询顾问详解预装式变电站出厂前必须通过的型式试验关键项目：外壳温升外延等级（Class 10/15/20/30）、20kA/3秒短路动热稳定试验及国际第三方认证审核要点。',
       ja: '高圧プレハブ変電所の必須型式試験項目（温度上昇クラス10〜30、20kA/3s短時間耐電流、内部アーク試験）の検証ポイントを解説。',
       es: 'Guía técnica sobre ensayos de tipo obligatorios para subestaciones compactas: elevación de temperatura, cortocircuito 20kA/3s y arco interno.',
+      ru: 'Подробный разбор обязательных типовых испытаний высоковольтных комплектных подстанций: класс оболочки по дополнительному нагреву (Class 10/15/20), электродинамическая стойкость при 20 кА/3 с и проверка в независимой лаборатории.',
     },
     sec1Title: {
       en: '1. Enclosure Class & Temperature Rise Verification in Prefabricated Substations',
       zh: '1. 预装式变电站外壳温升等级（Enclosure Class）与温升试验核心要素',
       ja: '1. 外郭クラス（温度上昇クラス10〜30）と放熱設計',
       es: '1. Clase de Envolvente y Elevación de Temperatura en Subestaciones',
+      ru: '1. Класс оболочки и проверка превышения температуры в комплектных подстанциях',
     },
     sec1Text: {
       en: `According to IEC 62271-202 Cl. 6.2, when a distribution transformer is placed inside a closed substation housing, its natural cooling is restricted compared to free outdoor air. The standard defines the 'Enclosure Class' as the additional temperature rise caused by the housing:
@@ -1310,12 +1314,20 @@ To pass Class 10/15 without derating rated transformer power, Feichi designs aer
 飞驰电气采用计算流体力学（CFD）优化箱体百叶窗迷宫式防雨导流板结构，确保在 40℃ 极端环境温度下无需对变压器实施降容（Derating），稳定达到 Class 10 优级散热标准。`,
       ja: `変圧器を局舎内に収容した際の温度上昇増加分（Class 10〜30）をCFD解析により最適化し、降容運転なしでClass 10基準を達成。`,
       es: `Definición de clases de envolvente según IEC 62271-202 (Class 10/15/20/30) para evitar desclasificación de potencia del transformador.`,
+      ru: `Согласно IEC 62271-202 п. 6.2, когда распределительный трансформатор размещён внутри замкнутой оболочки подстанции, его естественное охлаждение ограничено по сравнению со свободным наружным воздухом. Стандарт вводит понятие «класс оболочки» — дополнительное превышение температуры, вызванное оболочкой:
+• Class 10: дополнительное превышение температуры $\\le 10\\text{ K}$.
+• Class 15: дополнительное превышение температуры $\\le 15\\text{ K}$.
+• Class 20: дополнительное превышение температуры $\\le 20\\text{ K}$.
+• Class 30: дополнительное превышение температуры $\\le 30\\text{ K}$.
+
+Чтобы выполнить Class 10/15 без снижения номинальной мощности трансформатора, Feichi проектирует аэродинамические жалюзи естественной конвекции с лабиринтными брызгозащитными козырьками и опциональными терморегулируемыми принудительными вытяжными вентиляторами.`,
     },
     sec2Title: {
       en: '2. Short-Time Withstand & Peak Current Electrodynamic Stress Testing',
       zh: '2. 短时耐受电流（热稳定）与峰值耐受电流（动稳定）试验机理',
       ja: '2. 短時間耐電流（熱的強度）およびピーク耐電流（機械的強度）試験',
       es: '2. Ensayo de Corriente de Corta Duración y Esfuerzos Electrodinámicos',
+      ru: '2. Испытания на термическую и электродинамическую стойкость при коротком замыкании',
     },
     sec2Text: {
       en: `During a terminal short circuit, high-voltage busbars and earthing switches experience massive electrodynamic forces proportional to the square of the peak current ($F \propto I_{pk}^2$).
@@ -1328,18 +1340,24 @@ Under IEC 62271-202, the complete internal electrical connection from the HV con
 • 额定峰值耐受电流（动稳定 $I_p$）：通常为 50 kA ~ 63 kA 瞬时冲击，母线支架与绝缘子不得变形或碎裂。`,
       ja: `短絡時の巨大な電磁力（Ik 20kA/3s, Ip 50kA）に対する母線サポートおよび接地開閉器の機械的・熱的耐力を検証。`,
       es: `Ensayos de cortocircuito (Ik 20kA 3s) y pico (Ip 50kA-63kA) que garantizan que el embarrado soporte los esfuerzos electrodinámicos.`,
+      ru: `При коротком замыкании на выводах шины среднего напряжения и заземляющие разъединители испытывают значительные электродинамические усилия, пропорциональные квадрату пикового тока ($F \\propto I_{pk}^2$).
+По IEC 62271-202 весь внутренний электрический тракт от точки подключения ВН через трансформатор до шин НН должен выдерживать:
+• Номинальный ток термической стойкости ($I_k$): как правило, 20 кА в течение 3 с (испытание на термическую стойкость).
+• Номинальный пиковый ток стойкости ($I_p$): до 50–63 кА (испытание на электродинамический изгиб).`,
     },
     sec3Title: {
       en: '3. Mandatory Type-Test Items Checklist for EPC Contract Review',
       zh: '3. 国际工程总包（EPC）必须核验的型式试验项目清单',
       ja: '3. EPCプロジェクトにおける必須型式試験チェックリスト',
       es: '3. Lista de Ensayos de Tipo Obligatorios para Contratistas EPC',
+      ru: '3. Перечень обязательных типовых испытаний для проверки контракта EPC',
     },
     tableHeaders: {
       en: ['Test Item per IEC 62271-202', 'Test Requirement & Parameters', 'Feichi Test Pass Evidence'],
       zh: ['IEC 62271-202 标准型式试验项目', '测试标准与严苛技术参数要求', '飞驰电气出厂型式试验验证回执'],
       ja: ['型式試験項目 (IEC 62271-202)', '要求事項・パラメータ', '飛馳電機の試験結果'],
       es: ['Ensayo de Tipo (IEC 62271-202)', 'Requisitos del Ensayo', 'Evidencia de Feichi'],
+      ru: ['Вид испытания по IEC 62271-202', 'Требования и параметры испытания', 'Подтверждение Feichi'],
     },
     tableRows: {
       en: [
@@ -1370,12 +1388,21 @@ Under IEC 62271-202, the complete internal electrical connection from the HV con
         ['Cortocircuito y Valor de Pico', '20 kA / 3s, Pico 50 kA', 'Aprobado en laboratorio oficial'],
         ['Arco Interno (IAC)', '20 kA / 1s', 'Aprobado (IAC AFLR)'],
       ],
+      ru: [
+        ['Испытания диэлектрической изоляции', 'Промышленная частота 42 кВ / импульс грозы 75 кВ', 'Пройдено (без перекрытия и пробоя)'],
+        ['Нагрев элементов', 'Длительная полная нагрузка при 40 °C (Class 10)', 'Пройдено (достигнут Class 10)'],
+        ['Ток термической и пиковой стойкости', '20 кА / 3 с, пик 50 кА на цепях ВН и НН', 'Пройдено (сертификат национальной высоковольтной лаборатории)'],
+        ['Испытание на внутреннюю дугу (IAC)', 'IAC-AB 20 кА / 1 с в отсеке РУ ВН', 'Пройдено (класс безопасности AFLR)'],
+        ['Проверка степени защиты (IP)', 'IP54 для оболочки, IP2X для внутренних перегородок', 'Пройдено (пылевлагозащита подтверждена)'],
+        ['Механический удар и испытание на функционирование', 'Удар IK10 по крыше и дверям (20 Дж)', 'Пройдено (целостность рамы из Q355B)'],
+      ],
     },
     sec4Title: {
       en: '4. Third-Party Laboratory Inspection & Certification Verification',
       zh: '4. 国际第三方权威实验室检测报告与海外业主（Owner）验收核验',
       ja: '4. 第三者認証機関による試験成績書の検証',
       es: '4. Verificación de Certificados de Laboratorios Internacionales',
+      ru: '4. Проверка протоколов и сертификатов независимых лабораторий',
     },
     scenarios: {
       en: [
@@ -1426,18 +1453,32 @@ Under IEC 62271-202, the complete internal electrical connection from the HV con
           reason: 'Verificación dieléctrica, descargas parciales (<10pC) y enclavamientos.',
         },
       ],
+      ru: [
+        {
+          title: 'Участие в тендерах зарубежных сетевых компаний (подключение к сети)',
+          recommend: 'Представить: полный протокол типовых испытаний (аккредитация ASTA / DEKRA / CNAS)',
+          reason: 'Подтверждает идентичность конструкции и соответствие IEC 62271-202 без дорогостоящих повторных испытаний в стране заказчика.',
+        },
+        {
+          title: 'Протокол приёмки на заводе (FAT) с участием инспектора',
+          recommend: 'Выполнять: матрицу 100 % приёмо-сдаточных испытаний',
+          reason: 'Включает измерение сопротивления обмоток, коэффициента трансформации, частичных разрядов (< 10 пК), а также 100 % проверку механических блокировок.',
+        },
+      ],
     },
     ctaTitle: {
       en: 'Request Official Type-Test Reports & FAT Protocol Dossiers',
       zh: '获取飞驰电气国家质检中心型式试验报告与出厂 FAT 检验规范',
       ja: '型式試験成績書・FAT検査基準書の提供依頼',
       es: 'Solicitar Informes de Ensayos de Tipo y Protocolo FAT',
+      ru: 'Запросить официальные протоколы типовых испытаний и досье FAT',
     },
     ctaDesc: {
       en: 'Contact Lead Henry to receive complete type-test documentation and bilingual test certificates for project submission.',
       zh: '联系外贸技术负责人 Henry，获取完整的全套型式试验中英文检验报告与出厂质检大纲。',
       ja: '担当のHenryまでご連絡ください。英文試験成績書一式を提供します。',
       es: 'Contacte al Ing. Henry para recibir la documentación completa de ensayos de tipo en inglés y español.',
+      ru: 'Свяжитесь с руководителем Henry, чтобы получить полный комплект документации типовых испытаний и двуязычные сертификаты для подачи в проект.',
     },
   },
   {
