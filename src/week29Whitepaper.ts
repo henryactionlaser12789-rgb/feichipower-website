@@ -42,8 +42,8 @@ export const week29Whitepaper: WhitepaperItem = {
     ru: '23 мин технического изучения (включая дифференциальные уравнения термодинамики автокомпрессионной дугогасительной камеры, расчет скорости нарастания ПВН при КЗ на линии, фазовые диаграммы смесей SF6/CF4 до -60°C и полный Опросный лист на выключатель ВГТ-110)',
   },
   summary: {
-    en: 'An authoritative technical whitepaper on 35kV, 72.5kV, and 110kV Outdoor High-Voltage Live-Tank and Dead-Tank Circuit Breakers (Russian GOST VGT-110, VT-35 series; Chinese LW25-126 series) for utility grid substations, thermal/hydro power generation step-up plants, and harsh mining installations (rated continuous current 1250A to 3150A, short-circuit breaking current 25kA to 40kA). Benchmarking international market leaders ABB/Hitachi Energy (LTB series), Siemens (3AV1/3AP1), and Russian UETM (VGT-110), this guide explores thermal auto-puffer interrupter mechanics (utilizing arc energy for high-pressure gas expansion and reducing spring operating mechanism energy by >50%), transient recovery voltage (TRV) withstand under extreme short-line fault (SLF) conditions ($RRTRV \ge 2.0\text{ kV}/\mu\text{s}$), low-temperature binary mixed-gas technology (SF6/CF4 50%/50% or SF6/N2 preventing gas liquefaction at -60°C Siberian УХЛ1 climates), pure spring operating mechanisms (10,000 maintenance-free operations), double-break high-voltage porcelain columns with silicon rubber composite insulators (creepage >= 31mm/kV for heavy industrial/saline pollution), and standard Russian PJSC Rosseti Опросный лист questionnaire formats.',
-    zh: '全面剖析 35kV、72.5kV 与 110kV（126kV 最高电压）户外高压瓷柱式/落地式断路器（俄标 ВГТ-110, ВТ-35 系列；国标 LW25-126 / LW36-40.5 系列）的核心灭弧力学与电网开断工程选型（额定电流 1250A 至 3150A，额定短路开断电流 25kA 至 40kA）。深度对标瑞士 ABB / 日立能源（LTB 系列）、德国西门子（3AV1 系列）与俄罗斯乌拉尔重型电气成套厂（УЭТМ ВГТ-110），系统阐述热自能式（Thermal Auto-Puffer）灭弧室气动力学拓扑（利用短路电弧自身热能增压并在电流过零时形成超音速熄弧气流，操动机构储能功耗降低 50% 以上）、近区故障（SLF - Short Line Fault）极高陡度暂态恢复电压（TRV 初始上升率 $\ge 2.0\text{ kV}/\mu\text{s}$）耐受机理、西伯利亚极寒工况二元混合气体技术（$\text{SF}_6 / \text{CF}_4$ 50/50 配比彻底防止 $-60^\circ\text{C}$ 低温液化凝结）、纯弹簧操动机构 10,000 次免维护机械寿命、大爬距硅橡胶复合绝缘套管（爬电比距 $\ge 31\text{ mm/kV}$，耐受重度工业覆冰与盐雾侵蚀），以及符合全俄电网 ПАО «Россети» 与海关联盟 ТР ТС 004/2011 标准的《Опросный лист на элегазовый выключатель ВГТ-110 / ВТ-35》工程选型规范。',
+    en: 'An authoritative technical whitepaper on 35kV, 72.5kV, and 110kV Outdoor High-Voltage Live-Tank and Dead-Tank Circuit Breakers (Russian GOST VGT-110, VT-35 series; Chinese LW25-126 series) for utility grid substations, thermal/hydro power generation step-up plants, and harsh mining installations (rated continuous current 1250A to 3150A, short-circuit breaking current 25kA to 40kA). Benchmarking international market leaders ABB/Hitachi Energy (LTB series), Siemens (3AV1/3AP1), and Russian UETM (VGT-110), this guide explores thermal auto-puffer interrupter mechanics (utilizing arc energy for high-pressure gas expansion and reducing spring operating mechanism energy by >50%), transient recovery voltage (TRV) withstand under extreme short-line fault (SLF) conditions ($RRTRV \\ge 2.0\\text{ kV}/\\mu\\text{s}$), low-temperature binary mixed-gas technology (SF6/CF4 50%/50% or SF6/N2 preventing gas liquefaction at -60°C Siberian УХЛ1 climates), pure spring operating mechanisms (10,000 maintenance-free operations), double-break high-voltage porcelain columns with silicon rubber composite insulators (creepage >= 31mm/kV for heavy industrial/saline pollution), and standard Russian PJSC Rosseti Опросный лист questionnaire formats.',
+    zh: '全面剖析 35kV、72.5kV 与 110kV（126kV 最高电压）户外高压瓷柱式/落地式断路器（俄标 ВГТ-110, ВТ-35 系列；国标 LW25-126 / LW36-40.5 系列）的核心灭弧力学与电网开断工程选型（额定电流 1250A 至 3150A，额定短路开断电流 25kA 至 40kA）。深度对标瑞士 ABB / 日立能源（LTB 系列）、德国西门子（3AV1 系列）与俄罗斯乌拉尔重型电气成套厂（УЭТМ ВГТ-110），系统阐述热自能式（Thermal Auto-Puffer）灭弧室气动力学拓扑（利用短路电弧自身热能增压并在电流过零时形成超音速熄弧气流，操动机构储能功耗降低 50% 以上）、近区故障（SLF - Short Line Fault）极高陡度暂态恢复电压（TRV 初始上升率 $\\ge 2.0\\text{ kV}/\\mu\\text{s}$）耐受机理、西伯利亚极寒工况二元混合气体技术（$\\text{SF}_6 / \\text{CF}_4$ 50/50 配比彻底防止 $-60^\\circ\\text{C}$ 低温液化凝结）、纯弹簧操动机构 10,000 次免维护机械寿命、大爬距硅橡胶复合绝缘套管（爬电比距 $\\ge 31\\text{ mm/kV}$，耐受重度工业覆冰与盐雾侵蚀），以及符合全俄电网 ПАО «Россети» 与海关联盟 ТР ТС 004/2011 标准的《Опросный лист на элегазовый выключатель ВГТ-110 / ВТ-35》工程选型规范。',
     ja: '35kV/72.5kV/110kV 屋外高圧磁器柱形・タンク形遮断器（ロシアGOST ВГТ-110・ВТ-35シリーズ、LW25-126）の完全設計解説書（定格電流1250A〜3150A、短絡遮断電流25kA〜40kA）。ABB LTB、Siemens 3AV1、ロシアUETM VGT-110をベンチマークし、アーク自身の熱エネルギーを活用した熱自能式（Auto-Puffer）消弧トポロジー、近距離故障（SLF）における急峻な過渡回復電圧TRV（上昇率≥2.0kV/μs）耐力設計、-60℃極寒下でのガス液化を防ぐSF6/CF4（50/50）二元混合ガス技術、10,000回メンテナンスフリー純スプリング操作機構、シリコーンゴム複合がい管（沿面距離≥31mm/kV）、およびロシアRosseti標準Опросный лист選定ノウハウを完全網羅。',
     es: 'Expediente técnico de Interruptores de Alta Tensión en Intemperie 35kV-110kV (ВГТ-110 / ВТ-35 / LW25) para subestaciones de transmisión y generación (1250A a 3150A, corte hasta 40kA). Analiza cámaras de corte térmicas auto-puffer que reducen la energía mecánica en >50%, tolerancia a tasas de crecimiento de tensión transitoria de restablecimiento (TRV) en fallas de línea corta (SLF), mezclas binarias SF6/CF4 para climas siberianos de -60°C (GOST UHL1), mecanismos de resorte puro para 10,000 maniobras y cuestionarios oficiales de licitación.',
     ru: 'Полное техническое руководство по высоковольтным элегазовым выключателям колонкового типа серии ВГТ-110 и ВТ-35 на напряжение 35 и 110 кВ с номинальными токами 1250-3150 А и токами отключения КЗ 25-40 кА по ГОСТ Р 52565-2006 и СТО Россети. Рассмотрены: автокомпрессионная дугогасительная камера (снижение энергоемкости пружинного привода более чем на 50%), расчет восстанавливающегося напряжения (ПВН) при отключении близких коротких замыканий (БКЗ со скоростью нарастания >2 кВ/мкс), технология применения незамерзающей смеси элегаза с тетрафторметаном (SF6/CF4) для температур до -60°C (УХЛ1), пружинный привод на 10 000 циклов ВО и полный Опросный лист ПАО Россети.',
@@ -61,62 +61,62 @@ export const week29Whitepaper: WhitepaperItem = {
 Feichi FLW-110 / Russian VGT-110 series utilizes advanced Thermal Auto-Puffer technology. The interrupter chamber is divided into two distinct volumes: an expansion heating volume ($V_{th}$) and a mechanical compression volume ($V_{comp}$).
 
 **Thermodynamic Differential Governing Equations**:
-During the high-current arcing phase ($i(t) > 5\text{ kA}$), arc thermal energy rapidly heats and pressurizes the gas in $V_{th}$:
-$$\frac{\mathrm{d}p_{th}}{\mathrm{d}t} = \frac{\gamma - 1}{V_{th}} \left[ \eta_{arc} \cdot u_{arc}(t) \cdot i(t) - \frac{\gamma}{\gamma - 1} p_{th} \cdot Q_{blow}(t) \right]$$
-Where $\eta_{arc} \approx 0.65$ is the arc energy thermal transfer coefficient, $\gamma = 1.09$ is the specific heat ratio of SF6 gas, and $Q_{blow}$ is the sonic mass flow rate discharged through the PTFE nozzle.
+During the high-current arcing phase ($i(t) > 5\\text{ kA}$), arc thermal energy rapidly heats and pressurizes the gas in $V_{th}$:
+$$\\frac{\\mathrm{d}p_{th}}{\\mathrm{d}t} = \\frac{\\gamma - 1}{V_{th}} \\left[ \\eta_{arc} \\cdot u_{arc}(t) \\cdot i(t) - \\frac{\\gamma}{\\gamma - 1} p_{th} \\cdot Q_{blow}(t) \right]$$
+Where $\\eta_{arc} \\approx 0.65$ is the arc energy thermal transfer coefficient, $\\gamma = 1.09$ is the specific heat ratio of SF6 gas, and $Q_{blow}$ is the sonic mass flow rate discharged through the PTFE nozzle.
 
 **Engineering Superiority**:
-1. **Operating Energy Reduction by 55%**: Because high-pressure arc blasting gas is generated directly by arc thermal expansion rather than mechanical springs, the required spring drive energy is reduced from $4500\text{ J}$ down to $1950\text{ J}$.
-2. **Double Nozzle Symmetrical Blasting**: Symmetrical supersonic PTFE nozzles wash both upstream and downstream contact tips, rapidly de-ionizing arc plasma within $10\text{ }\mu\text{s}$ of current zero.
-3. **No-Restrike Capacitor Bank Switching**: Tested for Class C2 back-to-back shunt capacitor switching up to $1000\text{ A}$ with zero dielectric breakdown restrikes.`,
+1. **Operating Energy Reduction by 55%**: Because high-pressure arc blasting gas is generated directly by arc thermal expansion rather than mechanical springs, the required spring drive energy is reduced from $4500\\text{ J}$ down to $1950\\text{ J}$.
+2. **Double Nozzle Symmetrical Blasting**: Symmetrical supersonic PTFE nozzles wash both upstream and downstream contact tips, rapidly de-ionizing arc plasma within $10\\text{ }\\mu\\text{s}$ of current zero.
+3. **No-Restrike Capacitor Bank Switching**: Tested for Class C2 back-to-back shunt capacitor switching up to $1000\\text{ A}$ with zero dielectric breakdown restrikes.`,
     zh: `在传统的压气式高压断路器中，操动机构必须在分闸行程中输出巨大的机械功，强行通过活塞机械压缩冷态六氟化硫（SF6）气体，导致机构弹簧储能功耗极大、零部件受力冲击恶劣且低温故障率偏高。
 
 飞驰电气 FLW-110（俄标 ВГТ-110 / ВТ-35）采用国际顶尖的热自能式（Thermal Auto-Puffer）灭弧室结构。灭弧室内部划分为热膨胀吸热舱（$V_{th}$）与辅助机械压气舱（$V_{comp}$）。
 
 **热膨胀动态升压微分方程**：
-在开断大短路电流（$i(t) > 5\text{ kA}$）主燃弧阶段，电弧热量使热膨胀舱内 SF6 气体急剧膨胀升压：
-$$\frac{\mathrm{d}p_{th}}{\mathrm{d}t} = \frac{\gamma - 1}{V_{th}} \left[ \eta_{arc} \cdot u_{arc}(t) \cdot i(t) - \frac{\gamma}{\gamma - 1} p_{th} \cdot Q_{blow}(t) \right]$$
-其中 $\eta_{arc} \approx 0.65$ 为电弧能量转换加热效率系数，$\gamma = 1.09$ 为高温 SF6 气体比热容比，$Q_{blow}(t)$ 为通过特种改性聚四氟乙烯（PTFE）喷口喷出的音速气体质量流量。
+在开断大短路电流（$i(t) > 5\\text{ kA}$）主燃弧阶段，电弧热量使热膨胀舱内 SF6 气体急剧膨胀升压：
+$$\\frac{\\mathrm{d}p_{th}}{\\mathrm{d}t} = \\frac{\\gamma - 1}{V_{th}} \\left[ \\eta_{arc} \\cdot u_{arc}(t) \\cdot i(t) - \\frac{\\gamma}{\\gamma - 1} p_{th} \\cdot Q_{blow}(t) \right]$$
+其中 $\\eta_{arc} \\approx 0.65$ 为电弧能量转换加热效率系数，$\\gamma = 1.09$ 为高温 SF6 气体比热容比，$Q_{blow}(t)$ 为通过特种改性聚四氟乙烯（PTFE）喷口喷出的音速气体质量流量。
 
 **核心技术优势**：
-1. **机构操作功降低 55%**：由于灭弧所需的高压吹弧压力主要来源于电弧自身热能建立，机械驱动弹簧所需做功从传统的 $4500\text{ J}$ 大幅降低至 $1950\text{ J}$，机械受力极大缓和，可靠性成倍提升；
-2. **双喷口对称超音速吹弧**：高压气体通过对称 PTFE 复合喷口在动静触头断口形成超音速气吹，在电流过零点 $10\mu\text{s}$ 内迅速吹散游离态等离子体，介质绝缘强度以 $> 30\text{ kV}/\mu\text{s}$ 的极高速度迅速恢复；
+1. **机构操作功降低 55%**：由于灭弧所需的高压吹弧压力主要来源于电弧自身热能建立，机械驱动弹簧所需做功从传统的 $4500\\text{ J}$ 大幅降低至 $1950\\text{ J}$，机械受力极大缓和，可靠性成倍提升；
+2. **双喷口对称超音速吹弧**：高压气体通过对称 PTFE 复合喷口在动静触头断口形成超音速气吹，在电流过零点 $10\\mu\\text{s}$ 内迅速吹散游离态等离子体，介质绝缘强度以 $> 30\\text{ kV}/\\mu\\text{s}$ 的极高速度迅速恢复；
 3. **开断电容器组零重燃（C2 级）**：严格通过背靠背开合 1000A 并联电容器组全套型式试验，全程无重燃、无击穿。`,
     ja: '従来のピストン圧気式遮断器では、スプリング機構が多大な機械エネルギーを消費していました。飛馳電気 FLW-110（ロシアВГТ-110）は、アーク自身の熱エネルギーでガスを自力加圧する熱自能式消弧室を採用。機構操作エネルギーを55%削減（4500J→1950J）し、-60℃でも信頼性の高い純スプリング駆動を実現。PTFE超音速ノズルによる対称吹弧により、電流零点後10μs以内にプラズマを消炎し、C2級コンデンサ開閉重燃ゼロを達成します。',
     es: 'En interruptores de soplado convencionales, el mecanismo requiere alta energía para comprimir gas frío. Los interruptores Feichi FLW-110 / ВГТ-110 emplean tecnología térmica auto-puffer donde el propio calor del arco presuriza la cámara de expansión térmica, reduciendo la energía del resorte en un 55% (de 4500J a 1950J). Las toberas dobles de PTFE supersónicas enfrían el plasma en <10μs tras el cruce por cero, garantizando corte de bancos capacitivos Clase C2 sin reencendidos.',
     ru: 'В традиционных автокомпрессионных выключателях пружинный привод совершает большую работу по механическому сжатию холодного элегаза. В выключателях Feichi серии ВГТ-110 (FLW-110) применена дугогасительная камера с тепловым расширением (Thermal Puffer). Давление для гашения дуги создается за счет тепловой энергии самого дугового столба. Это позволило снизить энергоемкость привода на 55% (с 4500 Дж до 1950 Дж). Двустороннее сверхзвуковое дутье через фторопластовые сопла обеспечивает восстановление прочности промежутка за 10 мкс и отключение емкостных токов без повторных пробоев (класс С2).',
   },
   sec2Title: {
-    en: '2. Short-Line Fault (SLF) High-Rate Transient Recovery Voltage ($RRTRV \ge 2.0\text{ kV}/\mu\text{s}$) & Siberian Arctic Gas Liquefaction Mitigation (-60°C)',
+    en: '2. Short-Line Fault (SLF) High-Rate Transient Recovery Voltage ($RRTRV \\ge 2.0\\text{ kV}/\\mu\\text{s}$) & Siberian Arctic Gas Liquefaction Mitigation (-60°C)',
     zh: '2. 近区故障（SLF）超高陡度暂态恢复电压（TRV）耐受机理与 -60°C 西伯利亚极寒防液化混合气体技术',
     ja: '2. 近距離故障（SLF）急峻過渡回復電圧TRV耐力＆-60℃シベリア極寒SF6/CF4混合ガス不液化技術',
     es: '2. Resistencia a TRV de Alta Pendiente en Fallas de Línea Corta (SLF) y Mezcla de Gas Ártica Anti-Licuefacción a -60°C',
     ru: '2. Стойкость к высокой скорости нарастания ПВН при близких КЗ (БКЗ) и незамерзающая смесь элегаза с хладоном-14 (SF6/CF4 до -60°C)',
   },
   sec2Text: {
-    en: `Short-Line Faults (SLF) occurring within $0.5\text{ km} \sim 5\text{ km}$ of the substation overhead feeder produce extremely severe triangular Transient Recovery Voltage (TRV) waveforms with rate-of-rise values exceeding $RRTRV \ge 2.0\text{ kV}/\mu\text{s}$ in the initial microsecond timeframe ($t_{init} < 5\text{ }\mu\text{s}$).
+    en: `Short-Line Faults (SLF) occurring within $0.5\\text{ km} \\sim 5\\text{ km}$ of the substation overhead feeder produce extremely severe triangular Transient Recovery Voltage (TRV) waveforms with rate-of-rise values exceeding $RRTRV \\ge 2.0\\text{ kV}/\\mu\\text{s}$ in the initial microsecond timeframe ($t_{init} < 5\\text{ }\\mu\\text{s}$).
 
 **TRV Mathematical Envelope Calculation (IEC 62271-100)**:
 The transient recovery voltage $u_{TRV}(t)$ on the circuit breaker terminal is expressed as the superposition of busbar-side lumped oscillation and line-side traveling wave reflection:
-$$u_{TRV}(t) = U_{peak} \left[ 1 - e^{-\frac{t}{\tau}} \cos(\omega_0 t) \right] + Z_{line} \cdot \left| \frac{\mathrm{d}i}{\mathrm{d}t} \right|_{t=0} \cdot v_{wave} \cdot t$$
-Where $Z_{line} \approx 450\text{ }\Omega$ is the overhead surge impedance, $\left|\frac{\mathrm{d}i}{\mathrm{d}t}\right|_{t=0} = \sqrt{2} \omega I_{sc}$ is the current zero slope, and $v_{wave} \approx 300\text{ m}/\mu\text{s}$ is the electromagnetic traveling wave velocity.
+$$u_{TRV}(t) = U_{peak} \\left[ 1 - e^{-\\frac{t}{\\tau}} \\cos(\\omega_0 t) \right] + Z_{line} \\cdot \\left| \\frac{\\mathrm{d}i}{\\mathrm{d}t} \right|_{t=0} \\cdot v_{wave} \\cdot t$$
+Where $Z_{line} \\approx 450\\text{ }\\Omega$ is the overhead surge impedance, $\\left|\\frac{\\mathrm{d}i}{\\mathrm{d}t}\right|_{t=0} = \\sqrt{2} \\omega I_{sc}$ is the current zero slope, and $v_{wave} \\approx 300\\text{ m}/\\mu\\text{s}$ is the electromagnetic traveling wave velocity.
 
 **Arctic Siberian -60°C Non-Liquefaction Mixed-Gas Chemistry (ГОСТ 15150 УХЛ1)**:
-Pure SF6 gas at standard operating gauge pressure ($0.50\text{ MPa}$) liquefies into droplets at $-30^\circ\text{C}$, causing severe dielectric failure and pressure drop alarms.
+Pure SF6 gas at standard operating gauge pressure ($0.50\\text{ MPa}$) liquefies into droplets at $-30^\\circ\\text{C}$, causing severe dielectric failure and pressure drop alarms.
 Feichi FLW-110 arctic execution utilizes an optimized binary gas mixture of **50% SF6 + 50% CF4 (Carbon Tetrafluoride / Хладон-14)** or **70% SF6 + 30% N2**:
-1. **Liquefaction Temperature Dropped to $-62^\circ\text{C}$**: Maintains 100% gaseous phase at $-60^\circ\text{C}$ with nominal filling pressure of $0.55\text{ MPa}$;
+1. **Liquefaction Temperature Dropped to $-62^\\circ\\text{C}$**: Maintains 100% gaseous phase at $-60^\\circ\\text{C}$ with nominal filling pressure of $0.55\\text{ MPa}$;
 2. **Dielectric Strength Retention**: Delivers $> 92\%$ of pure SF6 dielectric strength with superior chemical stability under heavy arc discharge.`,
-    zh: `在距离变电站架空出线端 $0.5\text{ km} \sim 5\text{ km}$ 处发生的近区短路故障（SLF - Short Line Fault），由于行波在线路断口间的来回高频反射，会在电流过零点后数微秒内（$t_{init} < 5\mu\text{s}$）在断路器断口产生极其严酷的锯齿状暂态恢复电压（TRV），初始电压上升率高达 $RRTRV \ge 2.0\text{ kV}/\mu\text{s}$。
+    zh: `在距离变电站架空出线端 $0.5\\text{ km} \\sim 5\\text{ km}$ 处发生的近区短路故障（SLF - Short Line Fault），由于行波在线路断口间的来回高频反射，会在电流过零点后数微秒内（$t_{init} < 5\\mu\\text{s}$）在断路器断口产生极其严酷的锯齿状暂态恢复电压（TRV），初始电压上升率高达 $RRTRV \\ge 2.0\\text{ kV}/\\mu\\text{s}$。
 
 **近区故障 TRV 瞬态包络线微分方程（IEC 62271-100 / GB/T 1984）**：
 断路器两端承受的瞬态恢复电压 $u_{TRV}(t)$ 为母线侧集总振荡与线路侧行波反射的叠加：
-$$u_{TRV}(t) = U_{peak} \left[ 1 - e^{-\frac{t}{\tau}} \cos(\omega_0 t) \right] + Z_{line} \cdot \left| \frac{\mathrm{d}i}{\mathrm{d}t} \right|_{t=0} \cdot v_{wave} \cdot t$$
-其中 $Z_{line} \approx 450\text{ }\Omega$ 为架空线路波阻抗，$\left|\frac{\mathrm{d}i}{\mathrm{d}t}\right|_{t=0} = \sqrt{2} \omega I_{sc}$ 为短路电流过零瞬态变化率，$v_{wave} \approx 300\text{ m}/\mu\text{s}$ 为电磁行波光速传播速率。飞驰电气通过优化金属屏蔽罩断口电场与改性 PTFE 喷口喉部尺寸，确保介质恢复速度始终压制 TRV 上升速度，从根本上杜绝热击穿复燃。
+$$u_{TRV}(t) = U_{peak} \\left[ 1 - e^{-\\frac{t}{\\tau}} \\cos(\\omega_0 t) \right] + Z_{line} \\cdot \\left| \\frac{\\mathrm{d}i}{\\mathrm{d}t} \right|_{t=0} \\cdot v_{wave} \\cdot t$$
+其中 $Z_{line} \\approx 450\\text{ }\\Omega$ 为架空线路波阻抗，$\\left|\\frac{\\mathrm{d}i}{\\mathrm{d}t}\right|_{t=0} = \\sqrt{2} \\omega I_{sc}$ 为短路电流过零瞬态变化率，$v_{wave} \\approx 300\\text{ m}/\\mu\\text{s}$ 为电磁行波光速传播速率。飞驰电气通过优化金属屏蔽罩断口电场与改性 PTFE 喷口喉部尺寸，确保介质恢复速度始终压制 TRV 上升速度，从根本上杜绝热击穿复燃。
 
-**西伯利亚 $-60^\circ\text{C}$ 极寒防液化混合气体方案（ГОСТ 15150 УХЛ1 认证）**：
-纯 SF6 气体在额定工作表压（$0.50\text{ MPa}$）下，当环境温度低于 $-30^\circ\text{C}$ 时即开始凝结液化为液滴，导致灭弧室内气体密度锐减、绝缘击穿和低气压闭锁报警。
+**西伯利亚 $-60^\\circ\\text{C}$ 极寒防液化混合气体方案（ГОСТ 15150 УХЛ1 认证）**：
+纯 SF6 气体在额定工作表压（$0.50\\text{ MPa}$）下，当环境温度低于 $-30^\\circ\\text{C}$ 时即开始凝结液化为液滴，导致灭弧室内气体密度锐减、绝缘击穿和低气压闭锁报警。
 飞驰电气针对俄罗斯西伯利亚、远东及极北地区，采用 **50% SF6 + 50% CF4（四氟化碳 / Хладон-14）** 或 **70% SF6 + 30% N2** 优选二元混合气体技术：
-1. **液化临界温度降至 $-62^\circ\text{C}$**：在 $-60^\circ\text{C}$ 极寒下 100% 保持纯气态，充气压力稳定在 $0.55\text{ MPa}$；
+1. **液化临界温度降至 $-62^\\circ\\text{C}$**：在 $-60^\\circ\\text{C}$ 极寒下 100% 保持纯气态，充气压力稳定在 $0.55\\text{ MPa}$；
 2. **绝缘与灭弧性能保持率 $> 92\%$**：且具备优异的电弧分解产物化学稳定性，彻底杜绝电加热带故障导致的开关瘫痪。`,
     ja: '変電所引出線近傍（0.5〜5km）の近距離故障（SLF）では、反射波により電流零点直後に2.0kV/μs以上の超急峻な過渡回復電圧TRVが発生します。飛馳電気 FLW-110は電極電界最適化により熱破壊を完全防止。さらに純SF6ガスが-30℃で液化する問題を解決するため、SF6/CF4（50/50）混合ガスを採用し、液化点を-62℃まで降下。ロシアGOST UHL1（-60℃）環境下でもヒーター不要で確実な絶縁・遮断性能を維持します。',
     es: 'Las fallas de línea corta (SLF) a 0.5-5km de la subestación generan tasas de incremento de TRV superiores a 2.0 kV/μs en microsegundos. Los interruptores Feichi optimizan el campo dieléctrico en toberas de PTFE para superar este fenómeno. Adicionalmente, para evitar la licuefacción del SF6 puro a -30°C, incorporan mezclas binarias de 50% SF6 + 50% CF4 (Tetrafluoruro de Carbono), reduciendo el punto de licuefacción a -62°C para operación siberiana (GOST UHL1).',
@@ -227,7 +227,7 @@ $$u_{TRV}(t) = U_{peak} \left[ 1 - e^{-\frac{t}{\tau}} \cos(\omega_0 t) \right] 
       {
         title: '大中型火电/水电站 110kV/35kV 发电机主变升压出线断路器',
         recommend: 'FLW-110/3150-40（俄标 ВГТ-110-40/3150）瓷柱式断路器 + 纯弹簧机构 + 硅橡胶复合套管 + 双套光电电流互感器接口',
-        reason: '满足 3150A 满负荷大电流长期安全载流与 40kA 极高短路开断能力，全开断时间 $\le 50\text{ms}$（3 个周波），极速切除主变近区短路冲击。',
+        reason: '满足 3150A 满负荷大电流长期安全载流与 40kA 极高短路开断能力，全开断时间 $\\le 50\\text{ms}$（3 个周波），极速切除主变近区短路冲击。',
       },
       {
         title: '西伯利亚与独联体极寒永久冻土变电站（-60°C 严寒 / ГОСТ 15150 УХЛ1）',

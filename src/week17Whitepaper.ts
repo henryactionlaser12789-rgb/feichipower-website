@@ -73,8 +73,8 @@ Key Mechanical & Core Structural Innovations:
   },
   sec2Text: {
     en: `Benchmarking premier mining equipment suppliers (Becker Mining Systems, Joy Global / Komatsu Mining, and Schneider Electric Mining Solutions):
-• Microprocessor-Controlled Selective Leakage & Ground-Fault Protection: Incorporates symmetrical zero-sequence current detection and active directional pulse injection. Ground faults and insulation degradation ($R_{ins} \le 1.0\,\text{k}\Omega/\text{V}$) are isolated within $\le 15\,\text{ms}$, preventing dangerous sparking in methane-rich coal headings.
-• High-Speed Vacuum Interrupters with Direct Magnetic Actuators: Rated for 10,000 mechanical operations underground. Low contact bounce ($< 2\,\text{ms}$) minimizes transient switching overvoltages on trailing cables and shearer motors.
+• Microprocessor-Controlled Selective Leakage & Ground-Fault Protection: Incorporates symmetrical zero-sequence current detection and active directional pulse injection. Ground faults and insulation degradation ($R_{ins} \\le 1.0\,\\text{k}\\Omega/\\text{V}$) are isolated within $\\le 15\,\\text{ms}$, preventing dangerous sparking in methane-rich coal headings.
+• High-Speed Vacuum Interrupters with Direct Magnetic Actuators: Rated for 10,000 mechanical operations underground. Low contact bounce ($< 2\,\\text{ms}$) minimizes transient switching overvoltages on trailing cables and shearer motors.
 • Universal Telemetry & Intrinsically Safe (Ex ia I) Control Bus: Equipped with RS-485 / Modbus RTU, CANopen, and fiber-optic Ethernet supporting dual IEC 61850 and Russian standard ГОСТ Р МЭК 60870-5-104 SCADA networks for remote surface dispatch monitoring.
 
 Feichi KBSGV / КТПВ Explosion-Proof Mobile Substation Technical Parameters:
@@ -83,12 +83,12 @@ Feichi KBSGV / КТПВ Explosion-Proof Mobile Substation Technical Parameters:
 3. Rated Capacity: 200 kVA, 315 kVA, 500 kVA, 630 kVA, 800 kVA, 1000 kVA, 1250 kVA, 1600 kVA, 2000 kVA
 4. Flameproof Protection Class: Ex d I Mb (Underground Methane & Coal Dust), Ex d [ia] I Mb
 5. Short-Circuit Breaking Capacity (HV Switch): 12.5 kA / 16 kA / 20 kA / 25 kA
-6. Selective Leakage Protection Trip Time: $t_{trip} \le 15\,\text{ms}$ (Intrinsically safe auxiliary circuit)
-7. Core Temperature Rise: Class C Insulation ($\le 125\,\text{K}$ rise at full load under 40°C mine ambient)
+6. Selective Leakage Protection Trip Time: $t_{trip} \\le 15\,\\text{ms}$ (Intrinsically safe auxiliary circuit)
+7. Core Temperature Rise: Class C Insulation ($\\le 125\,\\text{K}$ rise at full load under 40°C mine ambient)
 8. Ingress Protection Rating: IP54 (External Enclosure) / IP67 (High-Voltage Terminal Compartment)`,
     zh: `全面对标全球采矿电气巨头（德国 Becker Mining Systems、小松 Komatsu / Joy Global 以及施耐德电气防爆成套）：
-• 微机选择性漏电与绝缘先导监视：采用零序电流矢量算法与直流附加主动检测，当电网发生单相接地或绝缘阻值低于临界安全阈值（$R_{ins} \le 1.0\,\text{k}\Omega/\text{V}$）时，系统在 $\le 15\,\text{ms}$ 内完成超高速分闸与选线闭锁，杜绝井下电火花引爆瓦斯隐患。
-• 永磁机构特种真空灭弧室：高压断路器机械寿命达 10,000 次，触头开距与超程经精密动态调校，分闸弹跳时间 $< 2\,\text{ms}$，彻底抑制采煤机、刮板输送机大电机频繁启停产生的高频操作过电压。
+• 微机选择性漏电与绝缘先导监视：采用零序电流矢量算法与直流附加主动检测，当电网发生单相接地或绝缘阻值低于临界安全阈值（$R_{ins} \\le 1.0\,\\text{k}\\Omega/\\text{V}$）时，系统在 $\\le 15\,\\text{ms}$ 内完成超高速分闸与选线闭锁，杜绝井下电火花引爆瓦斯隐患。
+• 永磁机构特种真空灭弧室：高压断路器机械寿命达 10,000 次，触头开距与超程经精密动态调校，分闸弹跳时间 $< 2\,\\text{ms}$，彻底抑制采煤机、刮板输送机大电机频繁启停产生的高频操作过电压。
 • 本安型（Ex ia I）控制总线与矿用光纤工业以太网：集成 RS-485 / Modbus、CAN 工业总线与本安以太网光口，支持 IEC 61850 及俄罗斯国家矿山安全监控网 ГОСТ Р МЭК 60870-5-104 协议，实现地面中央调度室对井下变电所的“遥测、遥信、遥控、遥调”。
 
 飞驰电气 KBSGV / КТПВ 矿用隔爆移动变电站核心技术参数：
@@ -97,8 +97,8 @@ Feichi KBSGV / КТПВ Explosion-Proof Mobile Substation Technical Parameters:
 3. 额定容量规格：200kVA、315kVA、500kVA、630kVA、800kVA、1000kVA、1250kVA、1600kVA、2000kVA
 4. 防爆标志：Ex d I Mb（甲烷与可燃性粉尘环境）、Ex d [ia] I Mb（含本安型控制回路）
 5. 高压真空断路器开断容量：12.5kA / 16kA / 20kA / 25kA
-6. 选择性漏电保护动作时间：$t_{trip} \le 15\,\text{ms}$（总切除时间 $< 40\,\text{ms}$）
-7. 绝缘耐温与温升限值：Nomex C 级绝缘（40°C 矿井环温下满载温升 $\le 125\,\text{K}$）
+6. 选择性漏电保护动作时间：$t_{trip} \\le 15\,\\text{ms}$（总切除时间 $< 40\,\\text{ms}$）
+7. 绝缘耐温与温升限值：Nomex C 级绝缘（40°C 矿井环温下满载温升 $\\le 125\,\\text{K}$）
 8. 外壳防护等级：IP54（整机外壳防尘防水） / IP67（高压接线腔）`,
     ja: `Becker MiningやKomatsu Miningをベンチマークし、15ms超高速選択性漏電保護装置、1万回動作保証の永磁操作真空遮断器、IEC 61850 / GOST 104デュアル通信ポートを標準装備。坑内長距離ケーブルの静電容量漏電を正確に検出し、瞬時にトリップ・インターロックします。`,
     es: 'Comparada con Becker Mining y Schneider, nuestra subestación KBSGV cuenta con relés de fuga a tierra ultrarrápidos (<15ms), interruptores en vacío con actuador magnético permanente (10.000 maniobras) y comunicación de fibra óptica compatible con SCADA minero internacional.',
@@ -120,14 +120,14 @@ Feichi KBSGV / КТПВ Explosion-Proof Mobile Substation Technical Parameters:
     en: [
       ['Explosion Protection Class', 'Ex d I Mb / ТР ТС 012/2011 (Flameproof)', 'Ex eb mb I (Non-explosion proof / Non-gassy only)', 'Non-Ex (Strictly prohibited underground)'],
       ['Insulation System & Safety', 'DuPont Nomex C-Class Dry Type (220°C, zero fire hazard)', 'Mineral oil (Severe fire/smoke hazard in tunnels)', 'Air/Epoxy (Standard surface distribution)'],
-      ['Leakage Protection Speed', 'Selective Microprocessor Trip $\le 15\,\text{ms}$', 'External legacy relay 100–300 ms', 'Standard inverse-time relay 200–500 ms'],
+      ['Leakage Protection Speed', 'Selective Microprocessor Trip $\\le 15\,\\text{ms}$', 'External legacy relay 100–300 ms', 'Standard inverse-time relay 200–500 ms'],
       ['Mobility & Skid Strength', '09Г2С Arctic alloy heavy-duty sleds, 25° incline pulling', 'Rigid flat base, cannot be dragged along rock floors', 'Stationary foundation mounting only'],
       ['Mining Certifications', 'IECEx, ATEX M2, EAC EX ТР ТС 012/2011, MA Certified', 'National standard only', 'Surface industrial certification only'],
     ],
     zh: [
       ['防爆安全等级', 'Ex d I Mb / 煤安 MA / 俄罗斯 ТР ТС 012/2011 隔爆认证', '非防爆或仅限无瓦斯涌出矿井（Ex eb mb）', '非防爆等级（严禁下井使用）'],
       ['绝缘介质与防火性能', '美国杜邦 Nomex C 级干式绝缘（220°C，阻燃自熄零火灾风险）', '矿物绝缘油（井下一旦燃弧极易引发火灾及有毒浓烟窒息）', '空气绝缘 / 环氧树脂（常规地面环境）'],
-      ['漏电保护动作速度', '微机矢量选择性漏电切除 $\le 15\,\text{ms}$（本安控制回路）', '外挂式普通继电器 100~300 ms（易产生危险电弧）', '常规反时限保护 200~500 ms'],
+      ['漏电保护动作速度', '微机矢量选择性漏电切除 $\\le 15\,\\text{ms}$（本安控制回路）', '外挂式普通继电器 100~300 ms（易产生危险电弧）', '常规反时限保护 200~500 ms'],
       ['底座抗冲击拖拽能力', '09Г2С 极地特种低合金重载滑靴，承受 25° 陡坡及崎岖巷道拖拽', '平底角钢底座，无法承受长距离直接井下拖拽', '固定地脚螺栓安装，无移动拖拽能力'],
       ['矿山国际资质体系', 'IECEx、ATEX M2、海关联盟 EAC EX（ТР ТС 012/2011）、中国 MA', '仅国内矿用一般型标准', '地面一般工业电力标准'],
     ],
@@ -141,14 +141,14 @@ Feichi KBSGV / КТПВ Explosion-Proof Mobile Substation Technical Parameters:
     es: [
       ['Clase de Protección Antiexplosiva', 'Ex d I Mb / ATEX M2 / TR CU 012/2011 (Antideflagrante)', 'No antideflagrante / Solo minas sin gas grisú', 'Sin protección Ex (Prohibido bajo tierra)'],
       ['Sistema de Aislamiento y Fuego', 'Seco con DuPont Nomex Clase C (220°C, cero riesgo de fuego)', 'Aceite mineral (Grave peligro de incendio y humo tóxico)', 'Aire/Epoxi (Estándar de superficie)'],
-      ['Tiempo de Disparo por Fuga', 'Protección Selectiva Microprocesada $\le 15\,\text{ms}$', 'Relé electromecánico externo 100-300 ms', 'Relé temporizado convencional 200-500 ms'],
+      ['Tiempo de Disparo por Fuga', 'Protección Selectiva Microprocesada $\\le 15\,\\text{ms}$', 'Relé electromecánico externo 100-300 ms', 'Relé temporizado convencional 200-500 ms'],
       ['Resistencia de Patines', 'Patines en acero ártico 09Г2С para arrastre en pendientes de 25°', 'Base plana simple (No apta para arrastre continuo)', 'Montaje fijo sobre base de hormigón'],
       ['Certificaciones Mineras', 'IECEx, ATEX M2, EAC EX (TR CU 012/2011), Certificado MA', 'Normativa nacional básica', 'Certificación industrial de superficie'],
     ],
     ru: [
       ['Уровень взрывозащиты', 'РВ Ex d I Mb / ТР ТС 012/2011 (Взрывобезопасное рудничное)', 'РП (Рудничное повышенной надежности, без газа)', 'Общепромышленное (Запрещено в шахтах)'],
       ['Тип изоляции и пожаробезопасность', 'Сухая изоляция DuPont Nomex класс C (220°C, негорючая)', 'Масляная изоляция (Высокий риск взрыва и задымления)', 'Воздушно-барьерная (Наземная установка)'],
-      ['Быстродействие защиты от утечек', 'Микропроцессорная селективная защита $\le 15\,\text{мс}$ (БКИ/АЗУР)', 'Внешнее реле утечки 100-300 мс', 'Стандартная МТЗ 200-500 мс'],
+      ['Быстродействие защиты от утечек', 'Микропроцессорная селективная защита $\\le 15\,\\text{мс}$ (БКИ/АЗУР)', 'Внешнее реле утечки 100-300 мс', 'Стандартная МТЗ 200-500 мс'],
       ['Конструкция салазок (сани)', 'Усиленные сани-лыжи из стали 09Г2С для уклонов до 25°', 'Плоское основание (Без возможности буксировки)', 'Стационарный фундамент'],
       ['Сертификационный пакет', 'ТР ТС 012/2011 (EAC EX), ГОСТ 31610, IECEx, ATEX M2', 'Стандартные шахтные ТУ', 'Общепромышленные ГОСТ'],
     ],

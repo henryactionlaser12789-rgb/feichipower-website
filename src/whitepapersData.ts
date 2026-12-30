@@ -557,7 +557,7 @@ Injecting high-purity nitrogen (N2 purity ≥ 97%–99.5%) into the oxidization 
     sec2Text: {
       en: `According to Chinese Coal Mine Safety Standard MT/T 750 and Coal Mine Safety Regulations, the design nitrogen injection flow rate $Q_N$ (m³/h) is calculated using the oxygen volumetric balance equation:
 
-$$Q_N = \frac{Q_0 \cdot (C_0 - C_1)}{C_1 - C_N} \cdot K$$
+$$Q_N = \\frac{Q_0 \\cdot (C_0 - C_1)}{C_1 - C_N} \\cdot K$$
 
 Where:
 • $Q_0$: Leakage air volume flowing into the goaf oxidation zone (m³/h, typically measured by tracer gas or ventilation differentials, range: 100–800 m³/h).
@@ -567,14 +567,14 @@ Where:
 • $K$: Reserve leakage coefficient to account for pipeline resistance and fissure dissipation ($K = 1.20 - 1.40$).`,
       zh: `依据国家标准《煤矿注氮防灭火技术规范》（MT/T 750）与《煤矿安全规程》，采空区设计注氮流量 $Q_N$（m³/h）采用氧气体积平衡方程精确计算：
 
-$$Q_N = \frac{Q_0 \cdot (C_0 - C_1)}{C_1 - C_N} \cdot K$$
+$$Q_N = \\frac{Q_0 \\cdot (C_0 - C_1)}{C_1 - C_N} \\cdot K$$
 
 式中各参数定义如下：
 • $Q_0$：采空区氧化带漏风量（m³/h，通常通过示踪气体测定或压差反演，一般为 100~800 m³/h）。
 • $C_0$：漏入新鲜风流的原始氧气浓度（标态空气为 20.9%，即 0.209）。
 • $C_1$：采空区防火目标极限安全氧浓度（无烟煤/贫煤取 7%，烟煤/褐煤取 10%，即 0.07~0.10）。
 • $C_N$：PSA 制氮机输出氮气纯度（97.0%~99.5%，即残氧含量 $1 - C_N$）。
-• $K$：管路输送泄漏与围岩裂隙损失备用系数（取 $1.20 \sim 1.40$）。`,
+• $K$：管路输送泄漏与围岩裂隙损失备用系数（取 $1.20 \\sim 1.40$）。`,
       ja: `MT/T 750規格に基づく酸素収支方程式により、漏風量・目標酸素濃度・製品窒素純度・安全係数を総合考慮して必要窒素流量（m³/h）を算出。`,
       es: `Cálculo de caudal volumétrico de nitrógeno según norma MT/T 750 mediante balance de oxígeno considerando fugas, pureza y coeficientes de reserva.`,
     },
@@ -924,7 +924,7 @@ Feichi's prefabricated cabins adopt a structural frame constructed from high-ten
 3. Epoxy Micaceous Iron Intermediate Coat: DFT ≥ 100 µm for barrier impermeability.
 4. Aliphatic Polyurethane Topcoat: DFT ≥ 60 µm providing UV resistance and gloss retention (Total System DFT ≥ 240 µm).
 
-Inside the walls, 75mm–100mm high-density hydrophobic rockwool (density ≥ 120 kg/m³, Class A1 non-combustible) ensures thermal conductivity $\lambda \le 0.038\ \text{W/(m}\cdot\text{K)}$.`,
+Inside the walls, 75mm–100mm high-density hydrophobic rockwool (density ≥ 120 kg/m³, Class A1 non-combustible) ensures thermal conductivity $\\lambda \\le 0.038\ \\text{W/(m}\\cdot\\text{K)}$.`,
       zh: `部署在沿海潮湿盐雾环境（如海上风电陆上集控中心）或高温强紫外荒漠（如中东/西北大型光伏基地）的智能预制舱，面临着严苛的腐蚀与巨大昼夜温差（-40℃ 至 +55℃）。
 
 飞驰电气预制舱主体框架采用 Q355B 高强度耐候型钢，墙体为双层防腐热镀锌压型钢板。全舱外表面严格执行 ISO 12944 C5-M（高盐雾高湿度重工业腐蚀环境）四道防护涂装工艺：
@@ -933,7 +933,7 @@ Inside the walls, 75mm–100mm high-density hydrophobic rockwool (density ≥ 12
 3. 环氧云铁中间漆：干膜厚度 ≥ 100 µm，形成严密的物理屏蔽层。
 4. 脂肪族聚氨酯面漆：干膜厚度 ≥ 60 µm，具备极强的抗紫外线光泽保持度（总涂层干膜厚度 ≥ 240 µm）。
 
-墙体夹层填充 75mm~100mm 高密度憎水岩棉（容重 ≥ 120 kg/m³，A1级不燃材料），导热系数 $\lambda \le 0.038\ \text{W/(m}\cdot\text{K)}$，实现优异的隔热保温性能。`,
+墙体夹层填充 75mm~100mm 高密度憎水岩棉（容重 ≥ 120 kg/m³，A1级不燃材料），导热系数 $\\lambda \\le 0.038\ \\text{W/(m}\\cdot\\text{K)}$，实现优异的隔热保温性能。`,
       ja: `Q355B高張力鋼とISO 12944 C5-M対応4層塗装（総膜厚240µm以上）により、沿海塩害および砂漠の過酷な環境で25年以上の耐久性を確保。100mm不燃ロックウールにより高い断熱性を実現。`,
       es: `Estructura de acero Q355B con recubrimiento de 4 capas según ISO 12944 C5-M (DFT ≥ 240µm) y aislamiento en lana de roca hidrófuga de 100mm (A1 incombustible).`,
     },
@@ -1299,17 +1299,17 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
     },
     sec1Text: {
       en: `According to IEC 62271-202 Cl. 6.2, when a distribution transformer is placed inside a closed substation housing, its natural cooling is restricted compared to free outdoor air. The standard defines the 'Enclosure Class' as the additional temperature rise caused by the housing:
-• Class 10: Additional temperature rise $\le 10\text{ K}$.
-• Class 15: Additional temperature rise $\le 15\text{ K}$.
-• Class 20: Additional temperature rise $\le 20\text{ K}$.
-• Class 30: Additional temperature rise $\le 30\text{ K}$.
+• Class 10: Additional temperature rise $\\le 10\\text{ K}$.
+• Class 15: Additional temperature rise $\\le 15\\text{ K}$.
+• Class 20: Additional temperature rise $\\le 20\\text{ K}$.
+• Class 30: Additional temperature rise $\\le 30\\text{ K}$.
 
 To pass Class 10/15 without derating rated transformer power, Feichi designs aerodynamic natural convection louvers with maze-type rain barriers and optional thermo-controlled forced exhaust fans.`,
       zh: `依据国际电工标准 IEC 62271-202 第 6.2 条，当配电变压器被安装于封闭的箱体外壳内时，其自然通风冷却条件劣于露天自由空气。标准将由于外壳阻碍散热而导致的变压器油顶层或绕组额外温升增量定义为外壳等级（Enclosure Class）：
-• Class 10 级：外壳引起的额外温升 $\le 10\text{ K}$（最高散热性能）。
-• Class 15 级：额外温升 $\le 15\text{ K}$。
-• Class 20 级：额外温升 $\le 20\text{ K}$。
-• Class 30 级：额外温升 $\le 30\text{ K}$。
+• Class 10 级：外壳引起的额外温升 $\\le 10\\text{ K}$（最高散热性能）。
+• Class 15 级：额外温升 $\\le 15\\text{ K}$。
+• Class 20 级：额外温升 $\\le 20\\text{ K}$。
+• Class 30 级：额外温升 $\\le 30\\text{ K}$。
 
 飞驰电气采用计算流体力学（CFD）优化箱体百叶窗迷宫式防雨导流板结构，确保在 40℃ 极端环境温度下无需对变压器实施降容（Derating），稳定达到 Class 10 优级散热标准。`,
       ja: `変圧器を局舎内に収容した際の温度上昇増加分（Class 10〜30）をCFD解析により最適化し、降容運転なしでClass 10基準を達成。`,
@@ -1330,11 +1330,11 @@ To pass Class 10/15 without derating rated transformer power, Feichi designs aer
       ru: '2. Испытания на термическую и электродинамическую стойкость при коротком замыкании',
     },
     sec2Text: {
-      en: `During a terminal short circuit, high-voltage busbars and earthing switches experience massive electrodynamic forces proportional to the square of the peak current ($F \propto I_{pk}^2$).
+      en: `During a terminal short circuit, high-voltage busbars and earthing switches experience massive electrodynamic forces proportional to the square of the peak current ($F \\propto I_{pk}^2$).
 Under IEC 62271-202, the complete internal electrical connection from the HV connection point through the transformer down to the LV busbars must withstand:
 • Rated Short-Time Withstand Current ($I_k$): Typically 20 kA for 3 seconds (thermal capacity test).
 • Rated Peak Withstand Current ($I_p$): Up to 50 kA to 63 kA peak (electrodynamic bending test).`,
-      zh: `当发生外部短路故障时，变电站内部母线系统和接地回路将承受与短路峰值电流平方成正比的巨大电动力冲击（$F \propto I_{pk}^2$）。
+      zh: `当发生外部短路故障时，变电站内部母线系统和接地回路将承受与短路峰值电流平方成正比的巨大电动力冲击（$F \\propto I_{pk}^2$）。
 按照 IEC 62271-202 规定，从高压进线端子、变压器连接铜排至低压出线断路器的完整回路必须成功通过两项严苛测试：
 • 额定短时耐受电流（热稳定 $I_k$）：通常为 20 kA 持续 3 秒，导体绝缘不得炭化烧损。
 • 额定峰值耐受电流（动稳定 $I_p$）：通常为 50 kA ~ 63 kA 瞬时冲击，母线支架与绝缘子不得变形或碎裂。`,
@@ -1523,12 +1523,12 @@ Under IEC 62271-202, the complete internal electrical connection from the HV con
     sec1Text: {
       en: `In multi-megawatt solar inverter stations (such as 3.125 MW or 6.25 MW blocks), multiple inverter outputs are connected to a single step-up transformer.
 To prevent circulating currents and electrical resonance between parallel inverter units, Feichi specifies a Dual-Split Low Voltage Transformer (e.g., 35 kV / 0.8 kV - 0.8 kV):
-• Split Ratio & Impedance ($U_k$): High split impedance ($U_{k, split} \ge 10.0\% - 12.0\%$) electrically decouples the two low-voltage inverter branches.
+• Split Ratio & Impedance ($U_k$): High split impedance ($U_{k, split} \\ge 10.0\% - 12.0\%$) electrically decouples the two low-voltage inverter branches.
 • Zero Circulating Current: When branch A experiences a fault, branch B operates normally without backfeeding fault current.
 • Copper Shielding: An electrostatic grounded copper shield between HV and LV windings suppresses high-frequency carrier PWM switching noise from reaching the utility grid.`,
       zh: `在大型集中式或组串式光伏子阵（如 3.125 MW 或 6.25 MW 发电单元）中，多台逆变器输出汇集至单台升压箱变并网。
 为防止并联逆变器之间产生高频环流与电气谐振，飞驰电气采用双分裂低压绕组升压变压器（如 35 kV / 0.8 kV - 0.8 kV）：
-• 分裂阻抗比与参数（$U_k$）：分裂阻抗设计达到 $U_{k, 分裂} \ge 10.0\% \sim 12.0\%$，使两个独立的 0.8kV 低压支路实现电气解耦。
+• 分裂阻抗比与参数（$U_k$）：分裂阻抗设计达到 $U_{k, 分裂} \\ge 10.0\% \\sim 12.0\%$，使两个独立的 0.8kV 低压支路实现电气解耦。
 • 故障隔离：当支路 A 发生接地或短路故障时，支路 B 逆变器可维持正常发电，互不干扰。
 • 铜箔静电屏蔽：高低压绕组之间增设独立接地的铜箔屏蔽层，有效阻断逆变器 IGBT 高频 PWM 开关载波谐波向 35kV 电网传播。`,
       ja: `大容量太陽光発電において、35kV/0.8kV-0.8kVダブルスプリット変圧器を採用。高インピーダンス設計により並列インバータ間の横流と共振を遮断。`,
@@ -1541,11 +1541,11 @@ To prevent circulating currents and electrical resonance between parallel invert
       es: '2. Dinámica de Corrientes de Inrush y Coordinación de Protecciones',
     },
     sec2Text: {
-      en: `When 35kV solar substations are switched on at sunrise or after grid trips, the transformer core can experience deep magnetic saturation, producing an inrush current peak up to 6–8 times rated current ($I_{inrush} = 6 - 8 \times I_n$) with high 2nd harmonic content.
+      en: `When 35kV solar substations are switched on at sunrise or after grid trips, the transformer core can experience deep magnetic saturation, producing an inrush current peak up to 6–8 times rated current ($I_{inrush} = 6 - 8 \\times I_n$) with high 2nd harmonic content.
 Protection engineering solutions implemented by Feichi include:
 1. Microprocessor Relay 2nd Harmonic Restraint: Differentiates inrush current from genuine short-circuit faults to prevent nuisance tripping of 35kV vacuum circuit breakers.
 2. Point-on-Wave (POW) Controlled Switching: Synchronizes breaker pole closing at peak voltage to minimize remanent flux saturation.`,
-      zh: `光伏升压箱变在日出并网送电或电网故障重合闸瞬间，铁芯进入深度饱和状态，产生高达 6~8 倍额定电流（$I_{涌流} = 6 \sim 8 \times I_n$）的励磁涌流，其中富含大量的二次谐波分量。
+      zh: `光伏升压箱变在日出并网送电或电网故障重合闸瞬间，铁芯进入深度饱和状态，产生高达 6~8 倍额定电流（$I_{涌流} = 6 \\sim 8 \\times I_n$）的励磁涌流，其中富含大量的二次谐波分量。
 飞驰电气的工程保护对策包括：
 1. 35kV 微机保护装置二次谐波制动：通过精准识别二次谐波含量（设定门槛值 15%~20%），可靠闭锁差动保护，杜绝开机瞬间断路器误跳闸。
 2. 选相合闸智能控制器（POW）：在高压断路器合闸时精确锁定在电压峰值相位，从物理源头最大限度削减剩磁与涌流峰值。`,
@@ -1705,10 +1705,10 @@ Protection engineering solutions implemented by Feichi include:
     sec1Text: {
       en: `Underground coal mines contain explosive mixtures of methane ($CH_4$) and coal dust. Unlike surface substations that rely on sheet metal enclosures, the KBSGZY underground mobile substation utilizes a heavy cylindrical corrugated steel shell engineered per IEC 60079-1 (Ex d I Mb):
 1. Containment of Internal Explosion: If an internal electric arc ignites methane inside the transformer shell, the casing withstands dynamic blast pressures exceeding 1.0 MPa without structural rupture or permanent plastic deformation.
-2. Flameproof Joint Flanges: Mating joint gaps are strictly machined ($W \le 0.4\text{ mm}$, length $L \ge 25\text{ mm}$). When hot gases escape through the gap, they are rapidly cooled below the ignition temperature of surrounding mine atmosphere ($T < 450^\circ\text{C}$).`,
+2. Flameproof Joint Flanges: Mating joint gaps are strictly machined ($W \\le 0.4\\text{ mm}$, length $L \\ge 25\\text{ mm}$). When hot gases escape through the gap, they are rapidly cooled below the ignition temperature of surrounding mine atmosphere ($T < 450^\\circ\\text{C}$).`,
       zh: `煤矿井下采掘工作面充满易燃易爆的瓦斯气体（甲烷 $CH_4$）和悬浮煤尘。与地面箱变采用薄钢板不同，KBSGZY 矿用隔爆型移动变电站采用特厚圆筒形波纹钢制隔爆外壳，严格符合 IEC 60079-1 与 GB 3836（Ex d I Mb 矿用最高防爆等级）：
 1. 内部爆炸压力遏制：当变压器内部发生局部放电或电弧点燃渗入的瓦斯时，隔爆外壳可承受高达 1.0 MPa 以上的瞬时动态爆炸冲击波而不发生破裂或永久性形变。
-2. 隔爆接合面精加工：法兰接合面间隙严格控制在极限公差内（间隙 $W \le 0.4\text{ mm}$，有效宽度 $L \ge 25\text{ mm}$）。高温燃烧气体逸出法兰缝隙时被迅速冷却至外部瓦斯自燃点（$T < 450^\circ\text{C}$）以下，杜绝引爆矿井外部环境。`,
+2. 隔爆接合面精加工：法兰接合面间隙严格控制在极限公差内（间隙 $W \\le 0.4\\text{ mm}$，有效宽度 $L \\ge 25\\text{ mm}$）。高温燃烧气体逸出法兰缝隙时被迅速冷却至外部瓦斯自燃点（$T < 450^\\circ\\text{C}$）以下，杜绝引爆矿井外部环境。`,
       ja: `メタンガス爆発の衝撃波（1.0MPa以上）に耐える円筒波形スチールシェルと、火炎逸走を防止する高精度防爆接合面（隙間0.4mm以下）を完備。`,
       es: `Carcasa cilíndrica de acero capaz de contener presiones de explosión interna > 1.0 MPa con juntas apagallamas mecanizadas con holgura ≤ 0.4mm.`,
     },
@@ -1887,15 +1887,15 @@ The low-voltage protection unit of the KBSGZY substation features:
     sec1Text: {
       en: `Under electrical stresses (corona, partial discharge, power arcing) and thermal stresses (overheating of core or conductors), transformer mineral oil ($C_n H_{2n+2}$) and cellulose insulation paper break down into diagnostic hydrocarbon gases:
 • Hydrogen ($H_2$): Generated predominantly by partial discharge (corona) and moisture electrolysis.
-• Methane ($CH_4$) & Ethane ($C_2H_6$): Formed during low-to-medium thermal overheating ($T < 300^\circ\text{C}$).
-• Ethylene ($C_2H_4$): Produced during high-temperature thermal overheating of oil and metal parts ($T > 700^\circ\text{C}$).
-• Acetylene ($C_2H_2$): The definitive fingerprint gas of high-energy electrical arcing (arcing temperatures exceed $1000^\circ\text{C}$ to $3000^\circ\text{C}$).
+• Methane ($CH_4$) & Ethane ($C_2H_6$): Formed during low-to-medium thermal overheating ($T < 300^\\circ\\text{C}$).
+• Ethylene ($C_2H_4$): Produced during high-temperature thermal overheating of oil and metal parts ($T > 700^\\circ\\text{C}$).
+• Acetylene ($C_2H_2$): The definitive fingerprint gas of high-energy electrical arcing (arcing temperatures exceed $1000^\\circ\\text{C}$ to $3000^\\circ\\text{C}$).
 • Carbon Monoxide ($CO$) & Carbon Dioxide ($CO_2$): Generated by thermal degradation of paper winding insulation ($CO_2/CO < 3$ indicates severe paper aging).`,
       zh: `在电气应力（电晕、局部放电、火花放电、电弧）和热应力（铁芯过热、多点接地、接头接触不良）作用下，变压器矿物绝缘油（烃类化合物）与油浸绝缘纸板发生热化学裂解，释放出特征气体：
 • 氢气 ($H_2$)：主要由局部放电（PD）、电晕放电以及微量水分电解裂解产生。
-• 甲烷 ($CH_4$) 与 乙烷 ($C_2H_6$)：在低温至中温过热（$T < 300^\circ\text{C}$）时大量生成。
-• 乙烯 ($C_2H_4$)：在高温过热（$T > 700^\circ\text{C}$，如铁芯短路环流、引线接头严重发热）时占主导。
-• 乙炔 ($C_2H_2$)：高能电气电弧放电的特征指纹气体（电弧核心温度达 $1000^\circ\text{C} \sim 3000^\circ\text{C}$）。
+• 甲烷 ($CH_4$) 与 乙烷 ($C_2H_6$)：在低温至中温过热（$T < 300^\\circ\\text{C}$）时大量生成。
+• 乙烯 ($C_2H_4$)：在高温过热（$T > 700^\\circ\\text{C}$，如铁芯短路环流、引线接头严重发热）时占主导。
+• 乙炔 ($C_2H_2$)：高能电气电弧放电的特征指纹气体（电弧核心温度达 $1000^\\circ\\text{C} \\sim 3000^\\circ\\text{C}$）。
 • 一氧化碳 ($CO$) 与 二氧化碳 ($CO_2$)：绝缘纸（纤维素）裂解产物（当 $CO_2/CO$ 比值小于 3 时表明固体绝缘深度劣化）。`,
       ja: `水素（部分放電）、メタン・エタン（低温過熱）、エチレン（高温過熱）、アセチレン（アーク放電）、CO/CO2（絶縁紙劣化）の発生メカニズムを解説。`,
       es: `Identificación de gases: H2 (descargas parciales), CH4/C2H6 (sobrecalentamiento bajo), C2H4 (sobrecalentamiento alto), C2H2 (arco eléctrico) y CO/CO2 (celulosa).`,
@@ -1917,11 +1917,11 @@ The low-voltage protection unit of the KBSGZY substation features:
 • DT (Thermal & Electrical Mixed Fault): Intermediate overlap.`,
       zh: `杜瓦尔三角 1（Duval Triangle 1）通过将三种核心烃类气体的摩尔浓度归一化为百分比（$\%CH_4 + \%C_2H_4 + \%C_2H_2 = 100\%$），将变压器内部潜伏性故障划分为 7 大经典区域：
 • PD（局部放电区）：$\%CH_4 > 98\%$，主要为微气隙绝缘缺陷。
-• T1（低温过热区 $< 300^\circ\text{C}$）：以甲烷为主。
-• T2（中温过热区 $300^\circ\text{C} \sim 700^\circ\text{C}$）：乙烯比例显著上升。
-• T3（高温过热区 $> 700^\circ\text{C}$）：$\%C_2H_4 > 50\%$，金属接头熔焊或铁芯过热。
+• T1（低温过热区 $< 300^\\circ\\text{C}$）：以甲烷为主。
+• T2（中温过热区 $300^\\circ\\text{C} \\sim 700^\\circ\\text{C}$）：乙烯比例显著上升。
+• T3（高温过热区 $> 700^\\circ\\text{C}$）：$\%C_2H_4 > 50\%$，金属接头熔焊或铁芯过热。
 • D1（低能放电/火花区）：伴随少量乙炔产生。
-• D2（高能放电/电弧区）：$\%C_2H_2 > 13\% \sim 29\%$，绕组匝间绝缘击穿或分接开关闪络。
+• D2（高能放电/电弧区）：$\%C_2H_2 > 13\% \\sim 29\%$，绕组匝间绝缘击穿或分接开关闪络。
 • DT（电热混合故障区）：同时存在过热与放电隐患。`,
       ja: `メタン・エチレン・アセチレンの相対比率を三角座標上にプロットし、部分放電（PD）、過熱（T1-T3）、放電（D1-D2）を直感的に特定。`,
       es: `Coordenadas triangulares normalizadas (%CH4, %C2H4, %C2H2) que dividen el estado en 7 zonas de diagnóstico (PD, T1-T3, D1-D2, DT).`,
@@ -2083,12 +2083,12 @@ The low-voltage protection unit of the KBSGZY substation features:
     sec1Text: {
       en: `The foundation of any high-voltage primary diagram is the infeed switchgear cubicle. A robust SLD must define:
 1. Current Transformer (CT) Cores:
-• Metering Core (Class 0.2S / 0.5S with low saturation factor $FS \le 5$): Protects sensitive revenue meters during short-circuit faults.
+• Metering Core (Class 0.2S / 0.5S with low saturation factor $FS \\le 5$): Protects sensitive revenue meters during short-circuit faults.
 • Protection Core (Class 5P20 or 10P20 with Accuracy Limit Factor $ALF = 20$): Ensures non-saturated linear reproduction of fault currents up to 20 times rated current for microprocessor overcurrent and differential relays.
 2. Voltage Transformer (PT) Configurations: Open-delta for ground fault zero-sequence voltage ($3U_0$) detection and star-grounded configuration for line-to-line revenue metering.`,
       zh: `高压一次系统图的基石是进线柜与计量保护回路。一份规范的 SLD 必须明确标注：
 1. 电流互感器（CT）多绕组划分：
-• 计量绕组（0.2S 级或 0.5S 级，仪表保安系数 $FS \le 5$）：在发生短路时铁芯迅速饱和，保护高精度的电网电度表不被大电流烧毁。
+• 计量绕组（0.2S 级或 0.5S 级，仪表保安系数 $FS \\le 5$）：在发生短路时铁芯迅速饱和，保护高精度的电网电度表不被大电流烧毁。
 • 继电保护绕组（5P20 或 10P20 级，准确限值系数 $ALF = 20$）：确保在高达 20 倍额定短路电流下铁芯不饱和，线性传变短路波形，供微机保护准确动作。
 2. 电压互感器（PT）接线方式：开口三角接线用于检测系统接地故障零序电压（$3U_0$），星形接地中性点接线用于线电压与相电压精确计量。`,
       ja: `CT巻線の使い分け：計量用（0.2S級・FS≤5で計器保護）と保護継電器用（5P20級・短絡電流20倍まで非飽和）の明確な仕様区分。`,
@@ -2101,16 +2101,16 @@ The low-voltage protection unit of the KBSGZY substation features:
       es: '2. Cálculo de Ampacidad de Embarrados y Efecto Pelicular',
     },
     sec2Text: {
-      en: `Copper busbars inside enclosed switchgear must be derated according to ambient temperature ($40^\circ\text{C}$ standard), number of parallel laminations, and AC skin effect ($k_s$):
+      en: `Copper busbars inside enclosed switchgear must be derated according to ambient temperature ($40^\\circ\\text{C}$ standard), number of parallel laminations, and AC skin effect ($k_s$):
 
-$$I_{rated} = I_0 \cdot k_t \cdot k_p \cdot k_s$$
+$$I_{rated} = I_0 \\cdot k_t \\cdot k_p \\cdot k_s$$
 
-Where $I_0$ is open-air DC current capacity, $k_t$ is ambient temperature derating factor ($k_t = 0.82$ for $50^\circ\text{C}$ tropical ambient), $k_p$ is enclosure ventilation coefficient, and $k_s$ accounts for AC eddy current concentration on conductor edges (critical for currents $> 2000\text{ A}$).`,
+Where $I_0$ is open-air DC current capacity, $k_t$ is ambient temperature derating factor ($k_t = 0.82$ for $50^\\circ\\text{C}$ tropical ambient), $k_p$ is enclosure ventilation coefficient, and $k_s$ accounts for AC eddy current concentration on conductor edges (critical for currents $> 2000\\text{ A}$).`,
       zh: `封闭开关柜内部的铜母线载流量必须综合考虑环境温度（基准 40℃）、多条并联布置方式以及交流集肤效应系数（$k_s$）：
 
-$$I_{rated} = I_0 \cdot k_t \cdot k_p \cdot k_s$$
+$$I_{rated} = I_0 \\cdot k_t \\cdot k_p \\cdot k_s$$
 
-式中 $I_0$ 为敞开空气中直流基准载流量，$k_t$ 为温度降容系数（热带 50℃ 环境取 0.82），$k_p$ 为封闭柜体通风阻力系数，$k_s$ 为集肤效应衰减因子（在 $I > 2000\text{ A}$ 的大电流母线中尤为关键，飞驰采用双拼或三拼矩形铜排加开对流风道）。`,
+式中 $I_0$ 为敞开空气中直流基准载流量，$k_t$ 为温度降容系数（热带 50℃ 环境取 0.82），$k_p$ 为封闭柜体通风阻力系数，$k_s$ 为集肤效应衰减因子（在 $I > 2000\\text{ A}$ 的大电流母线中尤为关键，飞驰采用双拼或三拼矩形铜排加开对流风道）。`,
       ja: `周囲温度補正、密閉筐体通風係数、交流表皮効果（大電流2000A以上）を考慮した母線選定計算式。`,
       es: `Cálculo de corriente admisible considerando temperatura ambiente, ventilación del armario y efecto pelicular en corrientes > 2000A.`,
     },
@@ -2292,17 +2292,17 @@ In Tier III / Tier IV Data Centers and Hospital ICU wards, Class PC ATS is manda
     },
     sec2Text: {
       en: `When utility Feeder A trips unexpectedly, rotating induction motors connected to the busbar generate decaying residual back-EMF voltage.
-If backup Feeder B is closed out-of-phase ($180^\circ$ opposition), massive electromagnetic torque shocks will destroy motor shafts and trip breakers.
+If backup Feeder B is closed out-of-phase ($180^\\circ$ opposition), massive electromagnetic torque shocks will destroy motor shafts and trip breakers.
 Feichi BZT microcomputer relays utilize three prioritized transfer modes:
-1. Fast In-Phase Transfer ($t < 100\text{ ms}$): Closes backup breaker while the phase angle difference between bus residual voltage and backup utility is within $\Delta \delta \le 20^\circ$.
+1. Fast In-Phase Transfer ($t < 100\\text{ ms}$): Closes backup breaker while the phase angle difference between bus residual voltage and backup utility is within $\\Delta \\delta \\le 20^\\circ$.
 2. In-Phase Capture Transfer: Catches the first synchronous phase coincidence cycle.
 3. Residual Voltage Transfer: Waits until bus residual voltage drops below $20\% - 40\% U_n$ before safe closing.`,
       zh: `当主供电源进线 A 发生意外失压跳闸时，母线上挂接的大容量电动机在惯性旋转中会产生衰减的残余反电动势。
-若盲目合上备用电源进线 B，当两者相位相反（$180^\circ$ 反相）时，将产生巨大的电磁冲击转矩，瞬间扭断电机主轴并引发系统崩溃。
+若盲目合上备用电源进线 B，当两者相位相反（$180^\\circ$ 反相）时，将产生巨大的电磁冲击转矩，瞬间扭断电机主轴并引发系统崩溃。
 飞驰微机备自投（BZT）装置集成先进的三级快速切换判据：
-1. 同相快速切换（$t < 100\text{ ms}$）：实时高频采样母线残压与备用电源相位差，当相位差处于安全窗口（$\Delta \delta \le 20^\circ$）内时极速合上备用断路器，负荷无任何感知。
+1. 同相快速切换（$t < 100\\text{ ms}$）：实时高频采样母线残压与备用电源相位差，当相位差处于安全窗口（$\\Delta \\delta \\le 20^\\circ$）内时极速合上备用断路器，负荷无任何感知。
 2. 同相捕捉切换：若错过快速区，智能算法捕捉残压与备用电的第一个同相同步点触发合闸。
-3. 残压切换：当电机反电势完全衰减至安全阈值（$20\% \sim 40\% U_n$）以下时再执行合闸。`,
+3. 残压切换：当电机反电势完全衰减至安全阈值（$20\% \\sim 40\% U_n$）以下时再执行合闸。`,
       ja: `モータの残留逆起電力をリアルタイム監視し、位相差20度以内の安全領域で100ms以内にバックアップ電源へ切替（同位相高速切替）。`,
       es: `Conmutación ultrarrápida en fase (<100ms con Δδ ≤ 20°) que evita golpes de par electromagnético destructivos en grandes motores eléctricos.`,
     },
@@ -2476,22 +2476,22 @@ Feichi BZT microcomputer relays utilize three prioritized transfer modes:
       en: `Substations deployed across Siberia, the Russian Far East, and Kazakhstan encounter ambient temperatures dipping to -60°C alongside severe snowdrifts and permafrost ground shifting. Standard IEC tropicalized enclosures fail rapidly due to seal embrittlement, oil condensation, and mechanism freezing.
 
 Feichi KTP / 2KTPN substations employ a specialized ГОСТ 15150-69 УХЛ1 architectural design:
-• Double-Wall Thermal Enclosure: Fabricated from 2.0mm hot-dip galvanized or Cor-Ten weather-resistant steel with an internal 100mm fire-retardant polyurethane / mineral wool sandwich core ($K \le 0.38\,\text{W}/(\text{m}^2\cdot\text{K})$).
-• Anti-Permafrost Heavy Skid Base: Rigid structural channel beam sled base (I-Beam 200–300mm) with corrosion-resistant zinc thermal spray ($\ge 120\,\mu\text{m}$) capable of direct placement on compacted gravel or screw-pile foundations without deep civil excavations.
+• Double-Wall Thermal Enclosure: Fabricated from 2.0mm hot-dip galvanized or Cor-Ten weather-resistant steel with an internal 100mm fire-retardant polyurethane / mineral wool sandwich core ($K \\le 0.38\,\\text{W}/(\\text{m}^2\\cdot\\text{K})$).
+• Anti-Permafrost Heavy Skid Base: Rigid structural channel beam sled base (I-Beam 200–300mm) with corrosion-resistant zinc thermal spray ($\\ge 120\,\\mu\\text{m}$) capable of direct placement on compacted gravel or screw-pile foundations without deep civil excavations.
 • Hermetic Labyrinth Sealing: Triple-barrier fluorosilicone gaskets retain elasticity down to -65°C, ensuring IP54 ingress protection against blowing Arctic snow dust.`,
       zh: `部署于俄罗斯西伯利亚、远东高寒带及哈萨克斯坦北部等严寒地区的变电站，面临冬季最低 -60°C 的极低温、强暴风雪及永久冻土沉降挑战。普通标准外壳在此类环境下极易出现密封圈脆化龟裂、绝缘油粘度剧增、机构润滑脂固化卡涩以及柜内大面积凝露闪络。
 
 飞驰电气 КТП / 2КТПН 极寒型箱变严格遵照 ГОСТ 15150-69（УХЛ1 / ХЛ1 类环境）设计：
-• 双层重工保温舱体：外壳采用 2.0mm 热浸镀锌耐候钢板，内嵌 100mm 阻燃高密度聚氨酯/岩棉夹芯隔热层，传热系数 $K \le 0.38\,\text{W}/(\text{m}^2\cdot\text{K})$，隔绝极寒热桥。
-• 冻土专用抗沉降重载雪橇底座：采用 200~300mm 重型工字钢焊接整体橇座，全表面热喷锌防腐层厚度 $\ge 120\,\mu\text{m}$，可直接置于碎石垫层或螺旋钢管桩基上，无需高昂的深坑土建。
+• 双层重工保温舱体：外壳采用 2.0mm 热浸镀锌耐候钢板，内嵌 100mm 阻燃高密度聚氨酯/岩棉夹芯隔热层，传热系数 $K \\le 0.38\,\\text{W}/(\\text{m}^2\\cdot\\text{K})$，隔绝极寒热桥。
+• 冻土专用抗沉降重载雪橇底座：采用 200~300mm 重型工字钢焊接整体橇座，全表面热喷锌防腐层厚度 $\\ge 120\,\\mu\\text{m}$，可直接置于碎石垫层或螺旋钢管桩基上，无需高昂的深坑土建。
 • 氟硅三道迷宫式密封：耐 -65°C 超低温特种氟硅橡胶发泡密封条，具备永久弹性回弹，确保全天候 IP54 防吹雪暴防护等级。`,
       ja: `シベリア・極寒地仕様のKTP/2KTPN変電所は、GOST 15150-69 UHL1に準拠。100mm厚ウレタン断熱パネル、耐凍土Iビームベースフレーム、-65℃対応特殊フッ素シリコンパッキンを採用し、-60℃の極寒環境下でも内部結露や機構凍結を完全防止します。`,
       es: `Las subestaciones KTP/2KTPN para Siberia cumplen la norma GOST 15150-69 UHL1 con envolvente aislada de 100mm de poliuretano ignífugo, base trineo reforzada para permafrost y juntas de fluorosilicona para -65°C.`,
       ru: `Подстанции, эксплуатируемые в Сибири, на Дальнем Востоке России и в Казахстане, работают при температурах окружающего воздуха до −60 °C, при сильных снежных заносах и подвижках вечномёрзлых грунтов. Стандартные корпуса, рассчитанные на тропическое исполнение по IEC, быстро выходят из строя: уплотнения теряют эластичность, в отсеках конденсируется влага, а механизмы замерзают.
 
 Комплектные подстанции Feichi КТП / 2КТПН выполняются по специальной конструкции ГОСТ 15150-69 УХЛ1:
-• Двухстенный теплоизолированный корпус: изготавливается из горячеоцинкованной или атмосферостойкой стали Cor-Ten толщиной 2,0 мм с внутренним теплоизоляционным слоем 100 мм из огнестойкого пенополиуретана или минеральной ваты ($K \le 0.38\,\text{W}/(\text{m}^2\cdot\text{K})$).
-• Усиленное салазочное основание для вечномёрзлых грунтов: жёсткая сварная рама-сани из швеллера и двутавра 200–300 мм с антикоррозионным цинковым напылением ($\ge 120\,\mu\text{m}$), допускающая установку непосредственно на утрамбованный гравий или винтовые сваи без глубоких земляных работ.
+• Двухстенный теплоизолированный корпус: изготавливается из горячеоцинкованной или атмосферостойкой стали Cor-Ten толщиной 2,0 мм с внутренним теплоизоляционным слоем 100 мм из огнестойкого пенополиуретана или минеральной ваты ($K \\le 0.38\,\\text{W}/(\\text{m}^2\\cdot\\text{K})$).
+• Усиленное салазочное основание для вечномёрзлых грунтов: жёсткая сварная рама-сани из швеллера и двутавра 200–300 мм с антикоррозионным цинковым напылением ($\\ge 120\,\\mu\\text{m}$), допускающая установку непосредственно на утрамбованный гравий или винтовые сваи без глубоких земляных работ.
 • Герметичное лабиринтное уплотнение: трёхконтурные прокладки из фторсиликоновой резины сохраняют эластичность до −65 °C и обеспечивают степень защиты IP54 от наметающего снега и пыли.`,
     },
     sec2Title: {
@@ -2540,18 +2540,18 @@ Feichi применяет активный двухконтурный компл
     tableRows: {
       en: [
         ['Operating Ambient Range', '-25°C to +40°C', '-60°C to +40°C (Extended Arctic Range)', 'ГОСТ 15150-69 (Category УХЛ1 / ХЛ1)'],
-        ['Enclosure Thermal Insulation', 'Single wall or 40mm EPS foam', '100mm High-Density Rigid PU Sandwich ($K \le 0.38$)', 'ГОСТ 14695-80 Cl. 3.2.1'],
+        ['Enclosure Thermal Insulation', 'Single wall or 40mm EPS foam', '100mm High-Density Rigid PU Sandwich ($K \\le 0.38$)', 'ГОСТ 14695-80 Cl. 3.2.1'],
         ['Switchgear Breaker Rating', 'Standard VCB (Rated min -25°C)', 'Low-temp vacuum interrupter with heated mechanism (-60°C)', 'ГОСТ 14693-90 / ГОСТ Р 55190'],
-        ['Transformer Fluid / Insulation', 'Standard Mineral Oil (Pour point -15°C)', 'Low-viscosity Arctic Mineral Oil ТКП/ГК (Pour point $\le -45°C$) or Dry-Type ТСЗЛ', 'ГОСТ 52719-2007 / ГОСТ 982-80'],
-        ['Permafrost Foundation Skid', 'Standard angle steel frame', 'Heavy-duty 200–300mm I-Beam sledge chassis ($\ge 120\mu m$ Zn spray)', 'Heavy snowdrift load $S_0 \ge 3.2\,\text{kPa}$'],
+        ['Transformer Fluid / Insulation', 'Standard Mineral Oil (Pour point -15°C)', 'Low-viscosity Arctic Mineral Oil ТКП/ГК (Pour point $\\le -45°C$) or Dry-Type ТСЗЛ', 'ГОСТ 52719-2007 / ГОСТ 982-80'],
+        ['Permafrost Foundation Skid', 'Standard angle steel frame', 'Heavy-duty 200–300mm I-Beam sledge chassis ($\\ge 120\\mu m$ Zn spray)', 'Heavy snowdrift load $S_0 \\ge 3.2\,\\text{kPa}$'],
         ['Russian Engineering Questionnaire', 'Non-standard custom RFQ', 'Full compliance with Russian standard «Опросный лист»', 'Standard Rosseti / Minenergo Schema'],
       ],
       zh: [
         ['适用环境温度范围', '-25°C ～ +40°C', '-60°C ～ +40°C（极地超低温极值）', 'ГОСТ 15150-69 (УХЛ1 / ХЛ1 等级)'],
-        ['外壳保温绝热厚度', '单层钢板或 30-40mm 普通聚苯板', '100mm 阻燃聚氨酯硬质夹芯 ($K \le 0.38\,\text{W}/\text{m}^2\cdot\text{K}$)', 'ГОСТ 14695-80 第 3.2.1 条要求'],
+        ['外壳保温绝热厚度', '单层钢板或 30-40mm 普通聚苯板', '100mm 阻燃聚氨酯硬质夹芯 ($K \\le 0.38\,\\text{W}/\\text{m}^2\\cdot\\text{K}$)', 'ГОСТ 14695-80 第 3.2.1 条要求'],
         ['中高压断路器耐寒性能', '普通真空断路器 (最低动作 -25°C)', '特种耐低温真空灭弧室 + 恒温预热操作机构 (-60°C 稳定分合闸)', 'ГОСТ 14693-90 / ГОСТ Р 55190'],
-        ['变压器绝缘介质选型', '普通 25# 矿物绝缘油 (凝固点约 -15°C)', '极寒专用 ГК/ТКП 低粘度耐低温绝缘油 (凝固点 $\le -45°C$) 或 ТСЗЛ 干变', 'ГОСТ 52719-2007 / ГОСТ 982-80'],
-        ['抗冻土与积雪底座设计', '常规角钢拼焊底盘', '200~300mm 重型工字钢雪橇整体橇座 (热喷锌防腐 $\ge 120\mu m$)', '抗雪荷载等级 $S_0 \ge 3.2\,\text{kPa}$'],
+        ['变压器绝缘介质选型', '普通 25# 矿物绝缘油 (凝固点约 -15°C)', '极寒专用 ГК/ТКП 低粘度耐低温绝缘油 (凝固点 $\\le -45°C$) 或 ТСЗЛ 干变', 'ГОСТ 52719-2007 / ГОСТ 982-80'],
+        ['抗冻土与积雪底座设计', '常规角钢拼焊底盘', '200~300mm 重型工字钢雪橇整体橇座 (热喷锌防腐 $\\ge 120\\mu m$)', '抗雪荷载等级 $S_0 \\ge 3.2\,\\text{kPa}$'],
         ['技术选型协议规范', '非标英文 RFQ 沟通', '完全对齐俄罗斯主流设计院标准《Опросный лист》（选型问卷）', '符合全俄电网 Rosseti 标准格式'],
       ],
       ja: [
@@ -2566,16 +2566,16 @@ Feichi применяет активный двухконтурный компл
         ['Rango de Temperatura', '-25°C a +40°C', '-60°C a +40°C (Grado Ártico Extremo)', 'GOST 15150-69 (UHL1 / HL1)'],
         ['Aislamiento de Cabina', 'Pared simple o 40mm EPS', '100mm Poliuretano Rígido de Alta Densidad', 'GOST 14695-80'],
         ['Interruptores MT (VCB)', 'Estándar para -25°C', 'Cámaras de vacío criogénicas para -60°C con calefacción', 'GOST 14693-90'],
-        ['Aceite / Aislamiento Trafo', 'Aceite Mineral Estándar', 'Aceite Ártico GK/TKP (Punto Fluidez $\le -45°C$) o Seco TSZL', 'GOST 52719-2007'],
-        ['Base para Permafrost', 'Perfil de acero estándar', 'Chasis tipo trineo en viga I de 200-300mm con galvanizado', 'Carga de nieve $\ge 3.2\,\text{kPa}$'],
+        ['Aceite / Aislamiento Trafo', 'Aceite Mineral Estándar', 'Aceite Ártico GK/TKP (Punto Fluidez $\\le -45°C$) o Seco TSZL', 'GOST 52719-2007'],
+        ['Base para Permafrost', 'Perfil de acero estándar', 'Chasis tipo trineo en viga I de 200-300mm con galvanizado', 'Carga de nieve $\\ge 3.2\,\\text{kPa}$'],
         ['Cuestionario de Diseño', 'Especificaciones generales', 'Conformidad total con «Опросный лист» ruso', 'Estándar Rosseti'],
       ],
       ru: [
         ['Диапазон рабочих температур', 'от −25 °C до +40 °C', 'от −60 °C до +40 °C (расширенный арктический диапазон)', 'ГОСТ 15150-69 (категория УХЛ1 / ХЛ1)'],
-        ['Теплоизоляция корпуса', 'Однослойная стенка или пенополистирол 40 мм', 'Жёсткая сэндвич-панель с ППУ высокой плотности 100 мм ($K \le 0.38$)', 'ГОСТ 14695-80, п. 3.2.1'],
+        ['Теплоизоляция корпуса', 'Однослойная стенка или пенополистирол 40 мм', 'Жёсткая сэндвич-панель с ППУ высокой плотности 100 мм ($K \\le 0.38$)', 'ГОСТ 14695-80, п. 3.2.1'],
         ['Коммутационный аппарат', 'Стандартный вакуумный выключатель (минимум −25 °C)', 'Низкотемпературная вакуумная дугогасительная камера с подогревом механизма (−60 °C)', 'ГОСТ 14693-90 / ГОСТ Р 55190'],
-        ['Изоляционная среда трансформатора', 'Стандартное минеральное масло (температура застывания −15 °C)', 'Маловязкое арктическое масло ТКП/ГК (температура застывания $\le -45°C$) или сухой трансформатор ТСЗЛ', 'ГОСТ 52719-2007 / ГОСТ 982-80'],
-        ['Основание для вечномёрзлых грунтов', 'Стандартная рама из угловой стали', 'Тяжёлое салазочное шасси из двутавра 200–300 мм (цинковое напыление $\ge 120\mu m$)', 'Снеговая нагрузка $S_0 \ge 3.2\,\text{kPa}$'],
+        ['Изоляционная среда трансформатора', 'Стандартное минеральное масло (температура застывания −15 °C)', 'Маловязкое арктическое масло ТКП/ГК (температура застывания $\\le -45°C$) или сухой трансформатор ТСЗЛ', 'ГОСТ 52719-2007 / ГОСТ 982-80'],
+        ['Основание для вечномёрзлых грунтов', 'Стандартная рама из угловой стали', 'Тяжёлое салазочное шасси из двутавра 200–300 мм (цинковое напыление $\\ge 120\\mu m$)', 'Снеговая нагрузка $S_0 \\ge 3.2\,\\text{kPa}$'],
         ['Форма технического задания', 'Нестандартный запрос RFQ', 'Полное соответствие российскому стандарту «Опросный лист»', 'Типовая схема Россети / Минэнерго'],
       ],
     },
@@ -2717,14 +2717,14 @@ Feichi применяет активный двухконтурный компл
       en: `Traditional on-site concrete substations require months of complex civil engineering, extensive masonry, and lengthy equipment cabling under harsh weather conditions. The Prefabricated Electrical House (E-House / БМЗ - Блочно-модульное здание) revolutionizes power infrastructure by delivering factory-assembled, fully tested, and pre-commissioned plug-and-play substation modules directly to site.
 
 Key engineering highlights of Feichi E-House systems:
-• Heavy-Duty Structural Skid Base: Welded from high-yield structural steel beams (Q355B / 09G2S for Siberian cold climates) capable of single-point crane lifting or multi-point hydraulic jacking. The base includes integrated bottom cable raceways, copper grounding grids ($\ge 50\times 5\,\text{mm}$), and vibration-damped transformer mounting pads.
-• Multi-Layer Insulated Enclosure: External 2.0mm–3.0mm Cor-Ten or hot-dip galvanized steel sheet with an internal core of 100mm–150mm non-combustible rockwool or rigid PIR sandwich panels ($K \le 0.32\,\text{W}/(\text{m}^2\cdot\text{K})$). Provides EI 120 (2-hour fire endurance) and IP55 weather sealing against extreme sandstorms, heavy blizzards, and chemical fumes.
+• Heavy-Duty Structural Skid Base: Welded from high-yield structural steel beams (Q355B / 09G2S for Siberian cold climates) capable of single-point crane lifting or multi-point hydraulic jacking. The base includes integrated bottom cable raceways, copper grounding grids ($\\ge 50\\times 5\,\\text{mm}$), and vibration-damped transformer mounting pads.
+• Multi-Layer Insulated Enclosure: External 2.0mm–3.0mm Cor-Ten or hot-dip galvanized steel sheet with an internal core of 100mm–150mm non-combustible rockwool or rigid PIR sandwich panels ($K \\le 0.32\,\\text{W}/(\\text{m}^2\\cdot\\text{K})$). Provides EI 120 (2-hour fire endurance) and IP55 weather sealing against extreme sandstorms, heavy blizzards, and chemical fumes.
 • Skid-Mount / Screw-Pile Foundation Compatibility: Eliminates massive concrete basements; E-Houses can be installed directly onto engineered screw piles, precast concrete sleeper pads, or level gravel beds, slashing on-site installation schedules from 6 months to under 15 days.`,
       zh: `传统的现场土建现浇变电站面临工期冗长（通常需 6~9 个月）、受恶劣雨雪冰冻天气影响大、现场二次接线工作量繁复等痛点。预制舱式模块化变电站（E-House / 俄语区称 БМЗ - Блочно-модульное здание）将所有高低压成套开关柜、变压器、继电保护屏、直流屏、UPS 及自动化监控系统在工厂内完成 100% 组装、联调与预出厂测试，实现“整舱吊装、即插即用”。
 
 飞驰电气 E-House 核心结构优势：
-• 重载整体钢构橇座（Skid Base）：采用 Q355B 或耐 -60°C 极低温特种合金钢（09Г2С）工字钢全焊接架构，具备多点起吊与液压顶升刚度。底座内置防鼠防虫电缆夹层、$\ge 50\times 5\,\text{mm}$ 镀锡铜接地母线排及减震变压器导轨。
-• 多重复合保温围护结构：外蒙皮采用 2.0~3.0mm 耐候耐蚀热浸镀锌钢板，内嵌 100~150mm 不燃高密度憎水岩棉或阻燃 PIR 夹芯层（传热系数 $K \le 0.32\,\text{W}/(\text{m}^2\cdot\text{K})$），具备 EI 120（2小时耐火极限）与 IP55 工业级密封，严密阻隔沙尘暴、极寒暴雪与化工酸碱腐蚀。
+• 重载整体钢构橇座（Skid Base）：采用 Q355B 或耐 -60°C 极低温特种合金钢（09Г2С）工字钢全焊接架构，具备多点起吊与液压顶升刚度。底座内置防鼠防虫电缆夹层、$\\ge 50\\times 5\,\\text{mm}$ 镀锡铜接地母线排及减震变压器导轨。
+• 多重复合保温围护结构：外蒙皮采用 2.0~3.0mm 耐候耐蚀热浸镀锌钢板，内嵌 100~150mm 不燃高密度憎水岩棉或阻燃 PIR 夹芯层（传热系数 $K \\le 0.32\,\\text{W}/(\\text{m}^2\\cdot\\text{K})$），具备 EI 120（2小时耐火极限）与 IP55 工业级密封，严密阻隔沙尘暴、极寒暴雪与化工酸碱腐蚀。
 • 免深坑桩基快速就位：支持直接架设在预制混凝土条形基础、螺旋钢管桩基或夯实碎石垫层上，无需复杂深挖地坑，使海外 EPC 项目现场通电周期缩减 75% 以上。`,
       ja: `従来のコンクリート建屋変電所と比較し、工場内で高低圧盤・変圧器・制御システムを100%実装・試験完了して出荷するE-House（BMZ）は、現地据付期間を数ヶ月から約2週間に短縮。耐寒鋼材（-60℃対応）と2時間耐火パネルにより、鉱山や砂漠環境でも卓越した信頼性を発揮します。`,
       es: 'La subestación modular E-House (БМЗ) llega completamente integrada y probada de fábrica. Su chasis reforzado de acero estructural y cerramiento de lana de roca de 100-150mm (EI 120) permiten montaje sobre pilotes en menos de 15 días, eliminando la obra civil pesada.',
@@ -2949,14 +2949,14 @@ Key engineering highlights of Feichi E-House systems:
 
 Feichi Eco-Friendly Switchgear delivers two proven, Zero-SF6 solutions:
 • Solid Insulated Switchgear (SIS / Твердая изоляция): Each phase’s vacuum interrupter, disconnector, and busbar are fully embedded in solid cycloaliphatic epoxy resin, coated with conductive semiconductive grounding paint. Phase-to-phase separation is 100% solid, eliminating all internal gas pressure monitoring and leak detection systems.
-• Dry Air / Technical Air GIS (Осушенный воздух): Uses pure synthetic air (80% N2 + 20% O2, dew point $\le -60^\circ\text{C}$) combined with vacuum circuit breakers. Natural atmospheric air does not liquefy even at -60°C, providing unconditional dielectric stability across harsh climates.`,
+• Dry Air / Technical Air GIS (Осушенный воздух): Uses pure synthetic air (80% N2 + 20% O2, dew point $\\le -60^\\circ\\text{C}$) combined with vacuum circuit breakers. Natural atmospheric air does not liquefy even at -60°C, providing unconditional dielectric stability across harsh climates.`,
       zh: `六氟化硫（SF6）气体凭借优异的绝缘和灭弧性能，在过去四十年统治了中压环网柜市场。然而在当前国际电力市场中，传统 SF6 开关设备面临两大不可逾越的技术与合规瓶颈：
 1. 极高的温室效应（GWP）与全球环保法规禁令：SF6 的温室效应潜能值是二氧化碳的 24,300 倍，且在大气中寿命长达 3,200 年。欧盟最新 F-Gas 法规（EU 2024/573）明确规定：2026 年起全面禁止 24kV 及以下中压配电开关使用含氟温室气体，2030 年全面覆盖至 145kV；全球主要电力公用事业公司（Enel, Iberdrola, E.ON, State Grid）均已制定 SF6-Free 采购路线图。
 2. 极寒工况（-40°C ~ -55°C）下的气体液化与绝缘击穿：在俄罗斯西伯利亚、远东、哈萨克斯坦等独联体高寒矿区（ГОСТ 15150-69 УХЛ1 极寒气候标准），冬季气温骤降至 -50°C。SF6 气体在密闭气箱内发生冷凝液化，气压骤降至临界绝缘阈值以下，极易引发恶性相间燃弧与爆炸事故。
 
 飞驰电气针对上述痛点提供两大自主研发无氟环保架构：
 • 固体绝缘环网柜（SIS 系列）：将真空灭弧室、三工位隔离开关、主母线通过高耐压环氧树脂（APG 自动压力凝胶工艺）实行单相全固封绝缘，外表面喷涂半导电屏蔽接地层。相与相之间完全物理隔离，无气体压力表，终身免维护且杜绝相间短路。
-• 干燥空气绝缘环网柜（Clean Air GIS 系列）：采用环保合成干燥空气（80% N2 + 20% O2，露点 $\le -60^\circ\text{C}$）作为绝缘介质，配合特制长寿命真空灭弧室。干燥空气在 -60°C 极寒下绝不液化，完美契合极地油气田与风电升压站。`,
+• 干燥空气绝缘环网柜（Clean Air GIS 系列）：采用环保合成干燥空气（80% N2 + 20% O2，露点 $\\le -60^\\circ\\text{C}$）作为绝缘介质，配合特制长寿命真空灭弧室。干燥空气在 -60°C 极寒下绝不液化，完美契合极地油气田与风电升压站。`,
       ja: `SF6ガス（温暖化係数24,300）の全廃規制（EU F-Gas規制）およびロシア・シベリア等の極寒地域（-50℃）におけるガス液化破壊を解決するため、飛馳電気はエポキシ樹脂モールド固体絶縁（SIS）と乾燥空気絶縁（Clean Air）の2大エコスイッチギアを確立。完全気密・完全接地シールドにより、過酷環境でも30年以上のノーメンテナンス運転を実現します。`,
       es: 'Debido a las estrictas normativas ambientales globales (Reglamento F-Gas de la UE) y al problema crítico de licuefacción del gas SF6 a -50°C en regiones boreales, Feichi ha desarrollado celdas con aislamiento sólido (SIS) y aire seco (Clean Air) que garantizan cero emisiones (GWP=0) y máxima seguridad operativa sin riesgo de fugas.',
     },
@@ -3213,7 +3213,7 @@ Key Feichi Solid Insulated RMU (SIS) Mechanical & Electrical Specifications:
 Feichi SVG systems utilize a modular chain-circuit cascaded H-bridge (CHB) topology:
 • Direct High-Voltage Grid Coupling: Multiple single-phase power units (each containing an IGBT H-bridge and DC-link capacitor bank) are connected in series per phase. This enables direct connection to 6kV, 10kV, 24kV, or 35kV medium-voltage buses without bulky, lossy step-up coupling transformers.
 • Multilevel Phase-Shifted PWM Synthesis: By synthesizing step voltages from tens of cascaded power cells, the output waveform achieves pure sinusoidal quality ($THD_u < 1.0\%$), eliminating bulky LC passive output filters.
-• Voltage-Source Inverter (VSI) Dynamic Compensation: By controlling the amplitude and phase angle of the SVG output voltage relative to the grid voltage, the device instantaneously generates capacitive reactive current (when $U_{svg} > U_{grid}$) or absorbs inductive reactive current (when $U_{svg} < U_{grid}$) with continuous, step-less power factor correction ($\cos\varphi \ge 0.98$).`,
+• Voltage-Source Inverter (VSI) Dynamic Compensation: By controlling the amplitude and phase angle of the SVG output voltage relative to the grid voltage, the device instantaneously generates capacitive reactive current (when $U_{svg} > U_{grid}$) or absorbs inductive reactive current (when $U_{svg} < U_{grid}$) with continuous, step-less power factor correction ($\\cos\\varphi \\ge 0.98$).`,
       zh: `随着高比例风电、光伏等新能源并网以及大型冲击性负荷（如矿山提升机、轧钢机、电弧炉）的普及，电网对毫秒级动态无功支撑与谐波治理提出了苛刻要求。静止同步无功发生器（SVG，国际通称 STATCOM）是继传统电容器组（FC）和晶闸管控制电抗器（SVC）之后的第三代电能质量治理技术。
 
 飞驰电气高压 SVG 采用成熟可靠的链式级联 H 桥（Cascaded H-Bridge, CHB）拓扑架构：
@@ -3231,28 +3231,28 @@ Feichi SVG systems utilize a modular chain-circuit cascaded H-bridge (CHB) topol
     },
     sec2Text: {
       en: `Benchmarking against the world's premier power electronics manufacturers (ABB PCS 6000 STATCOM, Siemens Energy SVC PLUS MMC, and TGOOD Modular SVG):
-• Sub-5ms Dynamic Response Time: While traditional thyristor-switched SVC requires 20ms–40ms (1–2 grid cycles) to adjust firing angles, Feichi SVG achieves complete transient compensation within $\le 5\,\text{ms}$, successfully suppressing voltage flicker ($\Delta U$) caused by rapid arc furnace strikes or wind gust variations.
-• Intelligent N+1 Power Cell Electronic Bypass: Each power cell is equipped with a high-speed electronic thyristor bypass switch. If any single IGBT or capacitor fails, the faulty cell is electronically bypassed in $< 1\,\text{ms}$ without tripping the high-voltage system. The SVG automatically derates or continues full-rated compensation seamlessly.
+• Sub-5ms Dynamic Response Time: While traditional thyristor-switched SVC requires 20ms–40ms (1–2 grid cycles) to adjust firing angles, Feichi SVG achieves complete transient compensation within $\\le 5\,\\text{ms}$, successfully suppressing voltage flicker ($\\Delta U$) caused by rapid arc furnace strikes or wind gust variations.
+• Intelligent N+1 Power Cell Electronic Bypass: Each power cell is equipped with a high-speed electronic thyristor bypass switch. If any single IGBT or capacitor fails, the faulty cell is electronically bypassed in $< 1\,\\text{ms}$ without tripping the high-voltage system. The SVG automatically derates or continues full-rated compensation seamlessly.
 • Arctic Outdoor Containerized E-House (-50°C УХЛ1): Housed inside thermal-insulated ISO shelters with redundant closed-loop heat pipe/water cooling, PTC preheaters, and C5-M marine anti-corrosion coatings. Fully compliant with Russian GOST 32144-2013 and GOST R 58087-2018.
 
 Key Feichi High-Voltage SVG (STATCOM) Electrical Specifications:
 1. Voltage Class: 6kV / 10kV / 24kV / 35kV (±10% to ±20% grid tolerance)
 2. Rated Capacity Range: ±1.0 Mvar up to ±100 Mvar (Modular Multi-Stack Array)
-3. Total Response Time: $t_{resp} \le 5\,\text{ms}$ (Active current step response $\le 1\,\text{ms}$)
+3. Total Response Time: $t_{resp} \\le 5\,\\text{ms}$ (Active current step response $\\le 1\,\\text{ms}$)
 4. Harmonic Mitigation: 2nd through 25th harmonic active filtering (THD compliant with IEEE 519-2022)
-5. Efficiency at Full Load: $\ge 98.8\%$ (Low switching losses with optimized IGBT driving)
+5. Efficiency at Full Load: $\\ge 98.8\%$ (Low switching losses with optimized IGBT driving)
 6. Communication & SCADA: Native IEC 61850 (GOOSE/MMS), GOST R MEK 60870-5-104, Modbus TCP`,
       zh: `全面对标国际顶级电能质量巨头（ABB PCS 6000 STATCOM、西门子能源 SVC PLUS 模块化多电平装置以及特锐德 TGOOD 模块化集装箱 SVG）：
-• 毫秒级极速动态响应（$t_{resp} \le 5\,\text{ms}$）：传统晶闸管 SVC 依靠调节触发角，响应时间通常需 20~40ms（1~2 个工频周期）；飞驰电气 SVG 采用全控型 IGBT 结合双 DSP+FPGA 全数字控制系统，全响应时间控制在 5ms 以内（瞬态电流阶跃响应 $< 1\,\text{ms}$），彻底平抑电弧炉引弧瞬间或风机突变引起的母线闪变与电压跌落。
-• 智能 N+1 功率单元微秒级旁路：每个功率单元内置高速晶闸管旁路电子开关。当任一单元发生过温、IGBT 击穿或电容故障时，控制系统在 $< 1\,\text{ms}$ 内触发硬件短路旁路，系统不跳闸不停机，自动重构平衡三相输出电压矢量，确保持续不间断供电。
+• 毫秒级极速动态响应（$t_{resp} \\le 5\,\\text{ms}$）：传统晶闸管 SVC 依靠调节触发角，响应时间通常需 20~40ms（1~2 个工频周期）；飞驰电气 SVG 采用全控型 IGBT 结合双 DSP+FPGA 全数字控制系统，全响应时间控制在 5ms 以内（瞬态电流阶跃响应 $< 1\,\\text{ms}$），彻底平抑电弧炉引弧瞬间或风机突变引起的母线闪变与电压跌落。
+• 智能 N+1 功率单元微秒级旁路：每个功率单元内置高速晶闸管旁路电子开关。当任一单元发生过温、IGBT 击穿或电容故障时，控制系统在 $< 1\,\\text{ms}$ 内触发硬件短路旁路，系统不跳闸不停机，自动重构平衡三相输出电压矢量，确保持续不间断供电。
 • 极寒预装式集装箱 E-House 集成（-50°C УХЛ1）：采用 100~150mm 高阻燃保温岩棉集装箱舱体，配备双循环相变热管/水风换热冷却、PTC 智能防结露预热与 C5-M 级海洋重防腐涂装，完全满足俄罗斯 GOST 32144-2013 及 GOST R 58087-2018 高压并网认证。
 
 飞驰电气高压动态无功补偿装置（SVG）核心参数：
 1. 额定电压等级：6kV / 10kV / 24kV / 35kV（电网允许波动 -20% ~ +15%）
 2. 额定容量规格：±1.0 Mvar 至 ±100 Mvar（支持多柜并联模块化扩容）
-3. 全响应时间：$t_{resp} \le 5\,\text{ms}$（控制延迟 $< 0.5\,\text{ms}$）
+3. 全响应时间：$t_{resp} \\le 5\,\\text{ms}$（控制延迟 $< 0.5\,\\text{ms}$）
 4. 谐波治理能力：同时动态补偿 2~25 次特征与非特征谐波（符合 IEEE 519 规范）
-5. 满载运行效率：$\ge 98.8\%$（采用低损耗第四代高压 IGBT 模块）
+5. 满载运行效率：$\\ge 98.8\%$（采用低损耗第四代高压 IGBT 模块）
 6. 自动化远动接口：原生支持 IEC 61850（GOOSE / MMS）、俄网 ГОСТ Р МЭК 60870-5-104 及 Modbus TCP`,
       ja: `ABBやSiemensの設計思想に準拠し、応答時間5ms以下、故障ユニットの1ms以内自動電子バイパス（N+1冗長構成）、および98.8%以上の高効率を達成。シベリア極寒（-50℃）対応の防寒コンテナ仕様（GOST UHL1）により、世界中の厳しい現場で安定稼働します。`,
       es: 'Siguiendo los estándares de ABB y Siemens, nuestro STATCOM ofrece respuesta dinâmica inferior a 5ms, bypass electrónico de celdas en menos de 1ms sin interrupción del servicio, y rendimiento global superior al 98.8%, integrado en contenedores climatizados para -50°C (GOST UHL1).',
@@ -3273,7 +3273,7 @@ Key Feichi High-Voltage SVG (STATCOM) Electrical Specifications:
       en: [
         ['Operating Principle', 'IGBT Voltage-Source Inverter (Chain Cascaded CHB)', 'Thyristor Controlled Reactor + Fixed Capacitors', 'Electromechanical / Contactor Switched Capacitors'],
         ['Dynamic Response Time', '< 5 ms (Real-time sub-cycle compensation)', '20 ms – 40 ms (1 to 2 grid cycles)', '1000 ms – 10,000 ms (Slow mechanical step)'],
-        ['Reactive Output Characteristics', 'Current Source output: Linear output even at low voltage ($I_{out} = I_{max}$)', 'Impedance output: Reactive output drops quadratically ($Q \propto U^2$)', 'Impedance output: Reactive output collapses with grid voltage ($Q \propto U^2$)'],
+        ['Reactive Output Characteristics', 'Current Source output: Linear output even at low voltage ($I_{out} = I_{max}$)', 'Impedance output: Reactive output drops quadratically ($Q \\propto U^2$)', 'Impedance output: Reactive output collapses with grid voltage ($Q \\propto U^2$)'],
         ['Harmonic Performance', 'Active harmonic cancellation (2nd-25th order); THDu < 1.5%', 'Generates massive low-order harmonics (requires bulky filters)', 'Prone to harmonic resonance & capacitor explosion risks'],
         ['Low-Voltage Ride-Through (LVRT)', 'Superior LVRT: Injects 1.1x rated capacitive current at 20% grid voltage', 'Poor: Output collapses during severe grid faults', 'Zero ride-through capability; trips offline immediately'],
         ['Footprint & Land Area', 'Compact modular container (100% baseline footprint)', 'Large outdoor yard (Requires 250%–400% land area for reactors)', 'Medium footprint (150% baseline)'],
@@ -3283,7 +3283,7 @@ Key Feichi High-Voltage SVG (STATCOM) Electrical Specifications:
       zh: [
         ['工作机理与拓扑', '高压全控型 IGBT 电压源逆变器（链式级联 CHB）', '半控型晶闸管控制电抗器 + 固定电容器支路 (TCR+FC)', '交流接触器/复合开关投切电力电容器组 (MSC)'],
         ['全动态响应时间', '≤ 5 ms（实时无级连续跟踪平滑输出）', '20 ms ~ 40 ms（1~2 个工频周波，受晶闸管过零限制）', '1000 ms ~ 10,000 ms（受接触器投切机械延时制约）'],
-        ['低电压下无功输出特性', '电流源特性：电压跌落时仍能输出额定无功电流（$I_{out} = I_{max}$）', '阻抗型特性：输出无功随电压平方衰减（$Q \propto U^2$，低谷期失效）', '阻抗型特性：电网电压跌落时补偿容量急剧塌陷'],
+        ['低电压下无功输出特性', '电流源特性：电压跌落时仍能输出额定无功电流（$I_{out} = I_{max}$）', '阻抗型特性：输出无功随电压平方衰减（$Q \\propto U^2$，低谷期失效）', '阻抗型特性：电网电压跌落时补偿容量急剧塌陷'],
         ['谐波特性与治理能力', '主动动态抵消 2~25 次谐波，自身注入谐波 $THD_u < 1.5\%$', 'TCR 本身产生大量 3、5、7 次特征谐波，必须配置大体积滤波器', '无法滤除谐波，极易引发电网并联谐振导致电容过流炸裂'],
         ['新能源低电压穿越 (LVRT)', '卓越支撑：电网电压跌至 20% 时仍能满额提供容性无功强行抬升电压', '支撑力弱：电网发生故障时输出无功按 $U^2$ 骤降，加剧脱网', '无低穿能力，电网扰动瞬间保护动作直接解列切除'],
         ['占地面积与土建成本', '高度集成集装箱舱体（基准占地 100%）', '需庞大室外空心配电抗器与电容场区（占地 250%~400%）', '中等占地（占地约为 SVG 的 150%）'],
@@ -3293,7 +3293,7 @@ Key Feichi High-Voltage SVG (STATCOM) Electrical Specifications:
       ja: [
         ['基本動作原理', 'IGBT 電圧源インバータ（カスケードCHB構成）', 'サイリスタ制御リアクトル＋固定コンデンサ（TCR+FC）', '接触器駆動式 電力コンデンサ盤（UKRM）'],
         ['過渡応答時間', '5 ms 以下（リアルタイム無段階追従）', '20 ms〜40 ms（1〜2サイクル遅延）', '1000 ms〜10000 ms（機械的ステップ遅延）'],
-        ['低電圧時の出力特性', '電流源特性（電圧降下時も定格電流を維持 $I=I_{max}$）', 'インピーダンス特性（電圧の2乗で出力低下 $Q \propto U^2$）', 'インピーダンス特性（低電圧時に補償能力が急減）'],
+        ['低電圧時の出力特性', '電流源特性（電圧降下時も定格電流を維持 $I=I_{max}$）', 'インピーダンス特性（電圧の2乗で出力低下 $Q \\propto U^2$）', 'インピーダンス特性（低電圧時に補償能力が急減）'],
         ['高調波抑制性能', '2〜25次高調波を能動的に相殺（THDu < 1.5%）', 'TCR自身が高調波を発生（大掛かりなLCフィルタ必須）', '高調波を抑制できず、並列共振による機器破損リスク有'],
         ['低電圧補償 (LVRT)', '優良：系統電圧20%低下時も即座に進み無効電力を注入', '劣る：電圧低下とともに出力が減衰し脱落リスク増大', '機能なし：擾乱発生時に保護トリップ'],
         ['設置面積', 'コンパクトなコンテナ一体型（基準100%）', '屋外リアクトル用地が必要（250%〜400%）', '中程度（150%）'],
@@ -3303,7 +3303,7 @@ Key Feichi High-Voltage SVG (STATCOM) Electrical Specifications:
       es: [
         ['Principio de Operación', 'Inversor de Fuente de Tensión IGBT (Puente H en Cascada)', 'Reactor Controlado por Tiristores + Filtros (TCR+FC)', 'Banco de Condensadores Conmutado por Contactor'],
         ['Tiempo de Respuesta', '< 5 ms (Compensación continua en tiempo real)', '20 ms a 40 ms (1 a 2 ciclos de red)', '1.000 ms a 10.000 ms (Lenta conmutación mecánica)'],
-        ['Característica en Tensión', 'Fuente de corriente: Inyección constante incluso con tensión baja ($I=I_{max}$)', 'Tipo impedancia: La potencia cae con el cuadrado de la tensión ($Q \propto U^2$)', 'Tipo impedancia: La capacidad colapsa durante caídas de tensión'],
+        ['Característica en Tensión', 'Fuente de corriente: Inyección constante incluso con tensión baja ($I=I_{max}$)', 'Tipo impedancia: La potencia cae con el cuadrado de la tensión ($Q \\propto U^2$)', 'Tipo impedancia: La capacidad colapsa durante caídas de tensión'],
         ['Comportamiento Armónico', 'Cancelación activa de armónicos (2º al 25º orden); THDu < 1.5%', 'Genera altos armónicos de bajo orden (requiere filtros grandes)', 'Riesgo de resonancia paralela y daño en condensadores'],
         ['Soporte LVRT (Huecos de Red)', 'Excelente: Inyecta corriente capacitiva con tensión al 20% para levantar la red', 'Bajo: La potencia disminuye durante perturbaciones graves', 'Nulo: Desconexión inmediata por relés de subtensión'],
         ['Espacio en Planta', 'Contenedor modular compacto (100% base de referencia)', 'Gran patio exterior (250% a 400% del área requerida)', 'Espacio medio (150% de referencia)'],
@@ -3337,7 +3337,7 @@ Key Feichi High-Voltage SVG (STATCOM) Electrical Specifications:
         {
           title: 'Remote Siberian Oilfield Pumping Substations (GOST 32144-2013 / MEK 104 Telemetry)',
           recommend: 'Feichi E-House 6kV / ±5 Mvar SVG with Integrated IEC 60870-5-104 SCADA Gateway',
-          reason: 'Provides automated power factor correction ($\cos\varphi \ge 0.98$) and remote telemetry integration with central Rosseti / Gazprom power dispatch.',
+          reason: 'Provides automated power factor correction ($\\cos\\varphi \\ge 0.98$) and remote telemetry integration with central Rosseti / Gazprom power dispatch.',
         },
       ],
       zh: [
@@ -3403,7 +3403,7 @@ Key Feichi High-Voltage SVG (STATCOM) Electrical Specifications:
         {
           title: 'Campos Petroleros Remotos en Siberia (Norma GOST 32144 / Telemetría MEK 104)',
           recommend: 'SVG Feichi en E-House de 6kV / ±5 Mvar con Pasarela SCADA GOST R MEK 60870-5-104',
-          reason: 'Garantiza un factor de potencia continuo $\ge 0.98$ y conexión directa con el despacho de energía ruso.',
+          reason: 'Garantiza un factor de potencia continuo $\\ge 0.98$ y conexión directa con el despacho de energía ruso.',
         },
       ],
     },
@@ -3494,8 +3494,8 @@ Key Mechanical & Core Structural Innovations:
     },
     sec2Text: {
       en: `Benchmarking premier mining equipment suppliers (Becker Mining Systems, Joy Global / Komatsu Mining, and Schneider Electric Mining Solutions):
-• Microprocessor-Controlled Selective Leakage & Ground-Fault Protection: Incorporates symmetrical zero-sequence current detection and active directional pulse injection. Ground faults and insulation degradation ($R_{ins} \le 1.0\,\text{k}\Omega/\text{V}$) are isolated within $\le 15\,\text{ms}$, preventing dangerous sparking in methane-rich coal headings.
-• High-Speed Vacuum Interrupters with Direct Magnetic Actuators: Rated for 10,000 mechanical operations underground. Low contact bounce ($< 2\,\text{ms}$) minimizes transient switching overvoltages on trailing cables and shearer motors.
+• Microprocessor-Controlled Selective Leakage & Ground-Fault Protection: Incorporates symmetrical zero-sequence current detection and active directional pulse injection. Ground faults and insulation degradation ($R_{ins} \\le 1.0\,\\text{k}\\Omega/\\text{V}$) are isolated within $\\le 15\,\\text{ms}$, preventing dangerous sparking in methane-rich coal headings.
+• High-Speed Vacuum Interrupters with Direct Magnetic Actuators: Rated for 10,000 mechanical operations underground. Low contact bounce ($< 2\,\\text{ms}$) minimizes transient switching overvoltages on trailing cables and shearer motors.
 • Universal Telemetry & Intrinsically Safe (Ex ia I) Control Bus: Equipped with RS-485 / Modbus RTU, CANopen, and fiber-optic Ethernet supporting dual IEC 61850 and Russian standard ГОСТ Р МЭК 60870-5-104 SCADA networks for remote surface dispatch monitoring.
 
 Feichi KBSGV / КТПВ Explosion-Proof Mobile Substation Technical Parameters:
@@ -3504,12 +3504,12 @@ Feichi KBSGV / КТПВ Explosion-Proof Mobile Substation Technical Parameters:
 3. Rated Capacity: 200 kVA, 315 kVA, 500 kVA, 630 kVA, 800 kVA, 1000 kVA, 1250 kVA, 1600 kVA, 2000 kVA
 4. Flameproof Protection Class: Ex d I Mb (Underground Methane & Coal Dust), Ex d [ia] I Mb
 5. Short-Circuit Breaking Capacity (HV Switch): 12.5 kA / 16 kA / 20 kA / 25 kA
-6. Selective Leakage Protection Trip Time: $t_{trip} \le 15\,\text{ms}$ (Intrinsically safe auxiliary circuit)
-7. Core Temperature Rise: Class C Insulation ($\le 125\,\text{K}$ rise at full load under 40°C mine ambient)
+6. Selective Leakage Protection Trip Time: $t_{trip} \\le 15\,\\text{ms}$ (Intrinsically safe auxiliary circuit)
+7. Core Temperature Rise: Class C Insulation ($\\le 125\,\\text{K}$ rise at full load under 40°C mine ambient)
 8. Ingress Protection Rating: IP54 (External Enclosure) / IP67 (High-Voltage Terminal Compartment)`,
       zh: `全面对标全球采矿电气巨头（德国 Becker Mining Systems、小松 Komatsu / Joy Global 以及施耐德电气防爆成套）：
-• 微机选择性漏电与绝缘先导监视：采用零序电流矢量算法与直流附加主动检测，当电网发生单相接地或绝缘阻值低于临界安全阈值（$R_{ins} \le 1.0\,\text{k}\Omega/\text{V}$）时，系统在 $\le 15\,\text{ms}$ 内完成超高速分闸与选线闭锁，杜绝井下电火花引爆瓦斯隐患。
-• 永磁机构特种真空灭弧室：高压断路器机械寿命达 10,000 次，触头开距与超程经精密动态调校，分闸弹跳时间 $< 2\,\text{ms}$，彻底抑制采煤机、刮板输送机大电机频繁启停产生的高频操作过电压。
+• 微机选择性漏电与绝缘先导监视：采用零序电流矢量算法与直流附加主动检测，当电网发生单相接地或绝缘阻值低于临界安全阈值（$R_{ins} \\le 1.0\,\\text{k}\\Omega/\\text{V}$）时，系统在 $\\le 15\,\\text{ms}$ 内完成超高速分闸与选线闭锁，杜绝井下电火花引爆瓦斯隐患。
+• 永磁机构特种真空灭弧室：高压断路器机械寿命达 10,000 次，触头开距与超程经精密动态调校，分闸弹跳时间 $< 2\,\\text{ms}$，彻底抑制采煤机、刮板输送机大电机频繁启停产生的高频操作过电压。
 • 本安型（Ex ia I）控制总线与矿用光纤工业以太网：集成 RS-485 / Modbus、CAN 工业总线与本安以太网光口，支持 IEC 61850 及俄罗斯国家矿山安全监控网 ГОСТ Р МЭК 60870-5-104 协议，实现地面中央调度室对井下变电所的“遥测、遥信、遥控、遥调”。
 
 飞驰电气 KBSGV / КТПВ 矿用隔爆移动变电站核心技术参数：
@@ -3518,8 +3518,8 @@ Feichi KBSGV / КТПВ Explosion-Proof Mobile Substation Technical Parameters:
 3. 额定容量规格：200kVA、315kVA、500kVA、630kVA、800kVA、1000kVA、1250kVA、1600kVA、2000kVA
 4. 防爆标志：Ex d I Mb（甲烷与可燃性粉尘环境）、Ex d [ia] I Mb（含本安型控制回路）
 5. 高压真空断路器开断容量：12.5kA / 16kA / 20kA / 25kA
-6. 选择性漏电保护动作时间：$t_{trip} \le 15\,\text{ms}$（总切除时间 $< 40\,\text{ms}$）
-7. 绝缘耐温与温升限值：Nomex C 级绝缘（40°C 矿井环温下满载温升 $\le 125\,\text{K}$）
+6. 选择性漏电保护动作时间：$t_{trip} \\le 15\,\\text{ms}$（总切除时间 $< 40\,\\text{ms}$）
+7. 绝缘耐温与温升限值：Nomex C 级绝缘（40°C 矿井环温下满载温升 $\\le 125\,\\text{K}$）
 8. 外壳防护等级：IP54（整机外壳防尘防水） / IP67（高压接线腔）`,
       ja: `Becker MiningやKomatsu Miningをベンチマークし、15ms超高速選択性漏電保護装置、1万回動作保証の永磁操作真空遮断器、IEC 61850 / GOST 104デュアル通信ポートを標準装備。坑内長距離ケーブルの静電容量漏電を正確に検出し、瞬時にトリップ・インターロックします。`,
       es: 'Comparada con Becker Mining y Schneider, nuestra subestación KBSGV cuenta con relés de fuga a tierra ultrarrápidos (<15ms), interruptores en vacío con actuador magnético permanente (10.000 maniobras) y comunicación de fibra óptica compatible con SCADA minero internacional.',
@@ -3541,14 +3541,14 @@ Feichi KBSGV / КТПВ Explosion-Proof Mobile Substation Technical Parameters:
       en: [
         ['Explosion Protection Class', 'Ex d I Mb / ТР ТС 012/2011 (Flameproof)', 'Ex eb mb I (Non-explosion proof / Non-gassy only)', 'Non-Ex (Strictly prohibited underground)'],
         ['Insulation System & Safety', 'DuPont Nomex C-Class Dry Type (220°C, zero fire hazard)', 'Mineral oil (Severe fire/smoke hazard in tunnels)', 'Air/Epoxy (Standard surface distribution)'],
-        ['Leakage Protection Speed', 'Selective Microprocessor Trip $\le 15\,\text{ms}$', 'External legacy relay 100–300 ms', 'Standard inverse-time relay 200–500 ms'],
+        ['Leakage Protection Speed', 'Selective Microprocessor Trip $\\le 15\,\\text{ms}$', 'External legacy relay 100–300 ms', 'Standard inverse-time relay 200–500 ms'],
         ['Mobility & Skid Strength', '09Г2С Arctic alloy heavy-duty sleds, 25° incline pulling', 'Rigid flat base, cannot be dragged along rock floors', 'Stationary foundation mounting only'],
         ['Mining Certifications', 'IECEx, ATEX M2, EAC EX ТР ТС 012/2011, MA Certified', 'National standard only', 'Surface industrial certification only'],
       ],
       zh: [
         ['防爆安全等级', 'Ex d I Mb / 煤安 MA / 俄罗斯 ТР ТС 012/2011 隔爆认证', '非防爆或仅限无瓦斯涌出矿井（Ex eb mb）', '非防爆等级（严禁下井使用）'],
         ['绝缘介质与防火性能', '美国杜邦 Nomex C 级干式绝缘（220°C，阻燃自熄零火灾风险）', '矿物绝缘油（井下一旦燃弧极易引发火灾及有毒浓烟窒息）', '空气绝缘 / 环氧树脂（常规地面环境）'],
-        ['漏电保护动作速度', '微机矢量选择性漏电切除 $\le 15\,\text{ms}$（本安控制回路）', '外挂式普通继电器 100~300 ms（易产生危险电弧）', '常规反时限保护 200~500 ms'],
+        ['漏电保护动作速度', '微机矢量选择性漏电切除 $\\le 15\,\\text{ms}$（本安控制回路）', '外挂式普通继电器 100~300 ms（易产生危险电弧）', '常规反时限保护 200~500 ms'],
         ['底座抗冲击拖拽能力', '09Г2С 极地特种低合金重载滑靴，承受 25° 陡坡及崎岖巷道拖拽', '平底角钢底座，无法承受长距离直接井下拖拽', '固定地脚螺栓安装，无移动拖拽能力'],
         ['矿山国际资质体系', 'IECEx、ATEX M2、海关联盟 EAC EX（ТР ТС 012/2011）、中国 MA', '仅国内矿用一般型标准', '地面一般工业电力标准'],
       ],
@@ -3562,14 +3562,14 @@ Feichi KBSGV / КТПВ Explosion-Proof Mobile Substation Technical Parameters:
       es: [
         ['Clase de Protección Antiexplosiva', 'Ex d I Mb / ATEX M2 / TR CU 012/2011 (Antideflagrante)', 'No antideflagrante / Solo minas sin gas grisú', 'Sin protección Ex (Prohibido bajo tierra)'],
         ['Sistema de Aislamiento y Fuego', 'Seco con DuPont Nomex Clase C (220°C, cero riesgo de fuego)', 'Aceite mineral (Grave peligro de incendio y humo tóxico)', 'Aire/Epoxi (Estándar de superficie)'],
-        ['Tiempo de Disparo por Fuga', 'Protección Selectiva Microprocesada $\le 15\,\text{ms}$', 'Relé electromecánico externo 100-300 ms', 'Relé temporizado convencional 200-500 ms'],
+        ['Tiempo de Disparo por Fuga', 'Protección Selectiva Microprocesada $\\le 15\,\\text{ms}$', 'Relé electromecánico externo 100-300 ms', 'Relé temporizado convencional 200-500 ms'],
         ['Resistencia de Patines', 'Patines en acero ártico 09Г2С para arrastre en pendientes de 25°', 'Base plana simple (No apta para arrastre continuo)', 'Montaje fijo sobre base de hormigón'],
         ['Certificaciones Mineras', 'IECEx, ATEX M2, EAC EX (TR CU 012/2011), Certificado MA', 'Normativa nacional básica', 'Certificación industrial de superficie'],
       ],
       ru: [
         ['Уровень взрывозащиты', 'РВ Ex d I Mb / ТР ТС 012/2011 (Взрывобезопасное рудничное)', 'РП (Рудничное повышенной надежности, без газа)', 'Общепромышленное (Запрещено в шахтах)'],
         ['Тип изоляции и пожаробезопасность', 'Сухая изоляция DuPont Nomex класс C (220°C, негорючая)', 'Масляная изоляция (Высокий риск взрыва и задымления)', 'Воздушно-барьерная (Наземная установка)'],
-        ['Быстродействие защиты от утечек', 'Микропроцессорная селективная защита $\le 15\,\text{мс}$ (БКИ/АЗУР)', 'Внешнее реле утечки 100-300 мс', 'Стандартная МТЗ 200-500 мс'],
+        ['Быстродействие защиты от утечек', 'Микропроцессорная селективная защита $\\le 15\,\\text{мс}$ (БКИ/АЗУР)', 'Внешнее реле утечки 100-300 мс', 'Стандартная МТЗ 200-500 мс'],
         ['Конструкция салазок (сани)', 'Усиленные сани-лыжи из стали 09Г2С для уклонов до 25°', 'Плоское основание (Без возможности буксировки)', 'Стационарный фундамент'],
         ['Сертификационный пакет', 'ТР ТС 012/2011 (EAC EX), ГОСТ 31610, IECEx, ATEX M2', 'Стандартные шахтные ТУ', 'Общепромышленные ГОСТ'],
       ],
