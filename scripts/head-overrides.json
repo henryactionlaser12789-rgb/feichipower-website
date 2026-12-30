@@ -2254,5 +2254,9 @@
   "/ru/resources/gcs-vs-gck-vs-mns-low-voltage-drawout-switchgear-guide": {
     "title": "GCS, GCK или MNS: выбор низковольтного шкафа | Feichi",
     "description": "Сравнение GCS, GCK и MNS: шаг 20/25 мм, токи до 4000–6300 A, Icw до 100 кА, Form 3b/4b, трёхпозиционные блокировки и координация защиты двигателей типа 2."
+  },
+  "/ru/resources/35kv-photovoltaic-step-up-substation-harmonic-and-inrush-design": {
+    "title": "СЭС 35 кВ: гармоники и бросок тока намагничивания | Feichi",
+    "description": "Выбор параметров солнечной подстанции 35 кВ: двойная расщеплённая обмотка 0,8 кВ, Uk 8–12 %, торможение по 2-й гармонике, POW и THDi < 3 % по IEEE 519."
   }
 }

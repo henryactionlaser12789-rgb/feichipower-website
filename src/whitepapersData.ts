@@ -1658,9 +1658,10 @@ Under IEC 62271-202, the complete internal electrical connection from the HV con
     week: 8,
     slug: '35kv-photovoltaic-step-up-substation-harmonic-and-inrush-design',
     category: 'substation',
-    categoryLabel: { en: 'Substation & Transformers', zh: '箱变与变压器系统', ja: '変電所・変圧器', es: 'Subestaciones y Transformadores' },
+    categoryLabel: { en: 'Substation & Transformers', zh: '箱变与变压器系统', ja: '変電所・変圧器', es: 'Subestaciones y Transformadores', ru: 'Подстанции и трансформаторы' },
     title: {
       en: '35kV Photovoltaic Step-Up Substation Design: Harmonic Mitigation, Transformer Inrush Currents & Inverter Matching',
+      ru: 'Проектирование повышающей подстанции 35 кВ для СЭС: подавление гармоник, токи намагничивания и согласование с инверторами',
       zh: '35kV 光伏升压并网箱变设计：高频谐波抑制、变压器励磁涌流与集中式/组串式逆变器匹配',
       ja: '35kV 太陽光発電用昇圧変電所：高調波抑制・変圧器励磁突入電流対策とパワーコンディショナ（PCS）最適整合',
       es: 'Diseño de Subestaciones Elevadoras Fotovoltaicas de 35kV: Mitigación de Armónicos y Corrientes de Inrush',
@@ -1674,20 +1675,23 @@ Under IEC 62271-202, the complete internal electrical connection from the HV con
     },
     author: {
       en: 'Feichi Renewable Power Systems Dept (Lead: Henry)',
+      ru: 'Отдел возобновляемых источников энергии Feichi (руководитель: Henry)',
       zh: '飞驰电气新能源工程事业部（技术主理：Henry）',
       ja: '飛馳電気 再生可能エネルギー部門（担当：Henry）',
       es: 'Dpto. de Energías Renovables Feichi (Lead: Henry)',
     },
     standards: 'IEEE 519 / IEC 61000-3-6 / IEC 62271-202 / GB/T 19964',
-    readTime: { en: '14 Min Read', zh: '14 分钟深度阅读', ja: '所要时间：14分', es: '14 Min de Lectura' },
+    readTime: { en: '14 Min Read', zh: '14 分钟深度阅读', ja: '所要时间：14分', es: '14 Min de Lectura', ru: '14 мин чтения' },
     summary: {
       en: 'Engineering sizing guide for 35kV / 3150kVA photovoltaic step-up substations, detailing dual-split low-voltage transformer windings, electrostatic shielding, inrush current suppression, and IEEE 519 harmonic compliance.',
+      ru: 'Инженерное руководство по выбору параметров повышающих подстанций 35 кВ / 3 150 кВА для СЭС: двойная расщеплённая обмотка НН, электростатический экран, ограничение бросков тока намагничивания и соответствие IEEE 519.',
       zh: '详解大型地面光伏电站 35kV / 3150kVA 升压箱变的设计要点：双分裂低压绕组阻抗平衡、原副边静电屏蔽层设置、逆变器励磁涌流抑制及 IEEE 519 谐波治理方案。',
       ja: '35kV太陽光昇圧変電所におけるダブルスプリット低圧巻線、静電シールド、励磁突入電流抑制、IEEE 519高調波対策を詳解。',
       es: 'Guía de diseño para subestaciones elevadoras solares de 35kV: devanados de baja tensión divididos, apantallamiento electrostático y mitigación de armónicos.',
     },
     sec1Title: {
       en: '1. Dual-Split Low Voltage Winding Configuration for Large Inverter Arrays',
+      ru: '1. Двойная расщеплённая обмотка низкого напряжения для крупных массивов инверторов',
       zh: '1. 双分裂低压绕组结构与大容量逆变器阵列阻抗解耦',
       ja: '1. ダブルスプリット低圧巻線によるインバータ間干渉抑制',
       es: '1. Devanados de Baja Tensión Divididos para Inversores Centrales',
@@ -1698,6 +1702,11 @@ To prevent circulating currents and electrical resonance between parallel invert
 • Split Ratio & Impedance ($U_k$): High split impedance ($U_{k, split} \\ge 10.0\% - 12.0\%$) electrically decouples the two low-voltage inverter branches.
 • Zero Circulating Current: When branch A experiences a fault, branch B operates normally without backfeeding fault current.
 • Copper Shielding: An electrostatic grounded copper shield between HV and LV windings suppresses high-frequency carrier PWM switching noise from reaching the utility grid.`,
+      ru: `В многомегаваттных солнечных инверторных станциях (блоки 3,125 МВт или 6,25 МВт) выходы нескольких инверторов подключаются к одному повышающему трансформатору.
+Чтобы предотвратить уравнительные токи и электрический резонанс между параллельными инверторами, Feichi применяет трансформатор с двойной расщеплённой обмоткой НН (например, 35 кВ / 0,8 кВ – 0,8 кВ):
+• Коэффициент расщепления и сопротивление ($U_k$): высокое сопротивление расщепления ($U_{k, split} \\ge 10.0\\% – 12.0\\%$) электрически развязывает две ветви низкого напряжения.
+• Нулевой уравнительный ток: при аварии в ветви A ветвь B продолжает работать в нормальном режиме без подпитки током КЗ.
+• Медный экран: заземлённый электростатический медный экран между обмотками ВН и НН подавляет высокочастотные коммутационные помехи ШИМ от инверторов, не пропуская их в сеть.`,
       zh: `在大型集中式或组串式光伏子阵（如 3.125 MW 或 6.25 MW 发电单元）中，多台逆变器输出汇集至单台升压箱变并网。
 为防止并联逆变器之间产生高频环流与电气谐振，飞驰电气采用双分裂低压绕组升压变压器（如 35 kV / 0.8 kV - 0.8 kV）：
 • 分裂阻抗比与参数（$U_k$）：分裂阻抗设计达到 $U_{k, 分裂} \\ge 10.0\% \\sim 12.0\%$，使两个独立的 0.8kV 低压支路实现电气解耦。
@@ -1708,6 +1717,7 @@ To prevent circulating currents and electrical resonance between parallel invert
     },
     sec2Title: {
       en: '2. Inrush Current Dynamics During Grid Re-energization',
+      ru: '2. Динамика бросков тока намагничивания при повторном включении в сеть',
       zh: '2. 电网合闸冲击与变压器励磁涌流（Inrush Current）抑制对策',
       ja: '2. 送電網再投入時の励磁突入電流対策とリレー協调',
       es: '2. Dinámica de Corrientes de Inrush y Coordinación de Protecciones',
@@ -1717,6 +1727,10 @@ To prevent circulating currents and electrical resonance between parallel invert
 Protection engineering solutions implemented by Feichi include:
 1. Microprocessor Relay 2nd Harmonic Restraint: Differentiates inrush current from genuine short-circuit faults to prevent nuisance tripping of 35kV vacuum circuit breakers.
 2. Point-on-Wave (POW) Controlled Switching: Synchronizes breaker pole closing at peak voltage to minimize remanent flux saturation.`,
+      ru: `При включении солнечной подстанции 35 кВ на рассвете или после отключения сети сердечник трансформатора может войти в глубокое магнитное насыщение, создавая бросок тока намагничивания до 6–8 номинальных ($I_{inrush} = 6 - 8 \\times I_n$) с высоким содержанием второй гармоники.
+Инженерные решения защиты, применяемые Feichi:
+1. Торможение по второй гармонике в микропроцессорном терминале: отличает бросок тока намагничивания от реального КЗ и предотвращает ложные отключения вакуумных выключателей 35 кВ.
+2. Синхронизированное включение в заданной точке волны (POW): замыкание полюсов выключателя синхронизируется с максимумом напряжения для минимизации насыщения от остаточного потока.`,
       zh: `光伏升压箱变在日出并网送电或电网故障重合闸瞬间，铁芯进入深度饱和状态，产生高达 6~8 倍额定电流（$I_{涌流} = 6 \\sim 8 \\times I_n$）的励磁涌流，其中富含大量的二次谐波分量。
 飞驰电气的工程保护对策包括：
 1. 35kV 微机保护装置二次谐波制动：通过精准识别二次谐波含量（设定门槛值 15%~20%），可靠闭锁差动保护，杜绝开机瞬间断路器误跳闸。
@@ -1726,12 +1740,14 @@ Protection engineering solutions implemented by Feichi include:
     },
     sec3Title: {
       en: '3. Technical Specification Matrix: 35kV Photovoltaic Substation Series',
+      ru: '3. Матрица технических характеристик: серия подстанций 35 кВ для СЭС',
       zh: '3. 35kV 光伏专用升压变电站技术规格表',
       ja: '3. 35kV 太陽光昇圧変電所仕様表',
       es: '3. Especificaciones de Subestaciones Solares 35kV',
     },
     tableHeaders: {
       en: ['Engineering Parameter', '1,600 kVA Substation (ZGS-PV-1600)', '3,150 kVA Substation (ZGS-PV-3150)', '6,300 kVA Precast Cabin (YB-PV-6300)'],
+      ru: ['Инженерный параметр', 'Подстанция 1 600 кВА (ZGS-PV-1600)', 'Подстанция 3 150 кВА (ZGS-PV-3150)', 'Блочная кабина 6 300 кВА (YB-PV-6300)'],
       zh: ['核心设计参数', '1,600 kVA 光伏箱变 (ZGS-PV-1600)', '3,150 kVA 光伏箱变 (ZGS-PV-3150)', '6,300 kVA 大型预制舱 (YB-PV-6300)'],
       ja: ['設計パラメータ', '1,600 kVA 昇圧変電所', '3,150 kVA 昇圧変電所', '6,300 kVA 大型プレハブ局舎'],
       es: ['Parámetro', 'Subestación Solar 1,600 kVA', 'Subestación Solar 3,150 kVA', 'Cabina Pre-ensamblada 6,300 kVA'],
@@ -1744,6 +1760,14 @@ Protection engineering solutions implemented by Feichi include:
         ['Short-Circuit Impedance ($U_k$)', '6.5% - 7.0%', '7.5% - 8.0% (Split: 11%)', '8.0% - 8.5% (Split: 12%)'],
         ['Total Harmonic Distortion ($THD_i$)', '< 3.0% (IEEE 519 Compliant)', '< 2.5% (IEEE 519 Compliant)', '< 2.0% (IEEE 519 Compliant)'],
         ['Enclosure Protection & Cooling', 'IP54 / ONAN (Natural Oil Cool)', 'IP54 / ONAN with Radiators', 'IP55 / Forced HVAC + Positive Pressure'],
+      ],
+      ru: [
+        ['Номинальное напряжение ВН', '35 кВ / 33 кВ / 38,5 кВ', '35 кВ / 33 кВ / 38,5 кВ', '35 кВ (подключение к сети)'],
+        ['Номинальное напряжение НН', '0,69 кВ или 0,8 кВ', '0,8 кВ – 0,8 кВ (двойное расщепление)', '0,8 кВ – 0,8 кВ (двойное расщепление)'],
+        ['Группа соединений', 'Dy11', 'Dy11y11 (расщеплённая)', 'Dy11y11'],
+        ['Сопротивление КЗ ($U_k$)', '6,5 % – 7,0 %', '7,5 % – 8,0 % (расщепление 11 %)', '8,0 % – 8,5 % (расщепление 12 %)'],
+        ['Суммарный коэффициент гармоник тока ($THD_i$)', '< 3,0 % (соответствие IEEE 519)', '< 2,5 % (соответствие требованиям сети)', '< 2,0 %'],
+        ['Защита оболочки и охлаждение', 'IP54 / ONAN (естественное масляное)', 'IP54 / ONAN с радиаторами', 'IP55 / принудительное HVAC + избыточное давление'],
       ],
       zh: [
         ['高压侧额定电压', '35 kV / 33 kV / 38.5 kV', '35 kV / 33 kV / 38.5 kV', '35 kV (并入区域电网)'],
@@ -1768,6 +1792,7 @@ Protection engineering solutions implemented by Feichi include:
     },
     sec4Title: {
       en: '4. Scenario-Based Application Decision Guide for Solar Farm Developers',
+      ru: '4. Руководство по выбору для застройщиков солнечных электростанций',
       zh: '4. 光伏电站开发商场景化选型决策指南',
       ja: '4. 発電所規模別選定ガイドライン',
       es: '4. Guía de Decisión para Desarrolladores Solares',
@@ -1783,6 +1808,18 @@ Protection engineering solutions implemented by Feichi include:
           title: 'Desert Gigawatt-Scale Solar (GW Mega Base)',
           recommend: 'Pick: 6,300 kVA Pre-fabricated Modular E-House Substation',
           reason: 'Accommodates extra-large inverter capacity with C5-M sandstorm protection, internal MV switchgear, and central SCADA RTUs.',
+        },
+      ],
+      ru: [
+        {
+          title: 'Распределённая коммунальная СЭС (станции 10–50 МВт)',
+          recommend: 'Выбор: подстанция 3 150 кВА с двойным расщеплением (американский тип)',
+          reason: 'Компактна, экономична и напрямую согласована со стандартными контейнерами центральных инверторов 3,125 МВт.',
+        },
+        {
+          title: 'Пустынная СЭС гигаваттного масштаба',
+          recommend: 'Выбор: модульная блочная E-House подстанция 6 300 кВА',
+          reason: 'Вмещает инверторы сверхбольшой мощности с защитой от песчаных бурь C5-M, внутренним КРУ 35 кВ и центральными терминалами SCADA.',
         },
       ],
       zh: [
@@ -1824,12 +1861,14 @@ Protection engineering solutions implemented by Feichi include:
     },
     ctaTitle: {
       en: 'Request 35kV Photovoltaic Substation Single-Line Diagrams & CAD Files',
+      ru: 'Запросить однолинейные схемы и CAD-чертежи подстанции 35 кВ для СЭС',
       zh: '获取 35kV 光伏升压箱变一次单线图、逆变器匹配计算书与报价单',
       ja: '35kV 太陽光変電所 単線結線図・CADデータのご請求',
       es: 'Solicitar Diagramas Unifilares 35kV y Cálculos para Plantas Solares',
     },
     ctaDesc: {
       en: 'Feichi Renewable Dept (led by Henry) delivers impedance calculation sheets, solar layout drawings, and compliance reviews within 24 hours.',
+      ru: 'Отдел ВИЭ Feichi (руководитель — Henry) предоставит расчёты сопротивлений, планировки солнечной станции и проверку соответствия в течение 24 часов.',
       zh: '飞驰电气新能源技术团队将在 24 小时内为您提供分裂变压器阻抗选型、高压一次图与正式报价。',
       ja: '担当のHenryまでお問い合わせください。24時間以内に設計図面を提出します。',
       es: 'El equipo de Feichi entregará planos CAD y cotización formal en 24 horas.',
