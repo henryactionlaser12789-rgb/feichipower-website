@@ -24,7 +24,7 @@ export const RESOURCE_LOCALES: Record<string, string[]> = {
   'high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'iec-62271-202-vs-gb-17467-substation-type-test-certification-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'ktp-substation-siberia-gost-selection-guide': ['en', 'es', 'ja', 'ru', 'zh'],
-  'kyn28-mv-switchgear-internal-arc-and-five-anti-interlock-guide': ['en', 'es', 'ja', 'zh'],
+  'kyn28-mv-switchgear-internal-arc-and-five-anti-interlock-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'metal-clad-arc-resistant-switchgear-and-ultrafast-optical-protection-guide': ['en', 'ru'],
   'mining-explosion-proof-mobile-substation-and-underground-distribution-guide': ['en', 'ru'],
   'mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide': ['en', 'es', 'ja', 'ru', 'zh'],
