@@ -173,6 +173,7 @@ export function localizedProductText(slug: string, locale: string): ProductText 
   if (locale === 'zh') return PRODUCT_TEXT_ZH[slug];
   if (locale === 'ru') return PRODUCT_TEXT_RU[slug];
   if (locale === 'es') return PRODUCT_TEXT_ES[slug];
+  if (locale === 'ja') return PRODUCT_TEXT_JA[slug];
   return undefined;
 }
 export const PRODUCT_TEXT_RU: Record<string, ProductText> = {
@@ -456,6 +457,7 @@ export function localizedProductSpecs(slug: string, locale: string): Record<stri
   if (locale === 'zh') return PRODUCT_SPECS_ZH[slug];
   if (locale === 'ru') return PRODUCT_SPECS_RU[slug];
   if (locale === 'es') return PRODUCT_SPECS_ES[slug];
+  if (locale === 'ja') return PRODUCT_SPECS_JA[slug];
   return undefined;
 }
 
@@ -846,5 +848,304 @@ export const PRODUCT_SPECS_ES: Record<string, Record<string, string>> = {
     "ambientTemp": "−45 °C a +40 °C (operación en regiones de frío extremo)",
     "enclosureMaterial": "Aislamiento de aerogel microporoso de alta eficiencia y cerámica refractaria",
     "shortCircuitWithstand": "Contactor de vacío rápido integrado y protección por fusibles de alta tensión"
+  }
+};
+
+export const PRODUCT_TEXT_JA: Record<string, ProductText> = {
+  "box-substation": {
+    "summary": "高圧開閉装置、高効率変圧器、低圧配電ユニットを一体化した屋外パッケージ型キュービクル式変電設備。モジュール構造の耐候性筐体に各機器を区画収納します。",
+    "tag": "屋外配電",
+    "highlights": [
+      "高圧室・変圧器室・低圧盤室の3区画による物理的分離構造",
+      "サーモスタット制御の強制空冷とPTC結露防止ヒーターを備えた二重換気システム",
+      "アルミ亜鉛めっき鋼板・ステンレス・GRC・100mmサンドイッチパネルなど耐候・耐食筐体を選択可能",
+      "工場で組立・配線・出荷試験を完了し、現地では電源投入のみで運用開始が可能"
+    ],
+    "applications": [
+      "メガソーラー向け昇圧変電設備",
+      "風力発電所の集電・配電",
+      "都市部の配電網変電設備",
+      "重工業製造団地の受変電設備",
+      "鉱山・石油ガス田の遠隔マイクログリッド"
+    ]
+  },
+  "mv-lv-switchgear": {
+    "summary": "4区画分離（LSC2B-PM）、IAC AFLR 31.5kAの内部アーク分類、SCADA対応のマイコン保護を備えた高性能引出形金属閉鎖形開閉装置。",
+    "tag": "保護・制御",
+    "highlights": [
+      "5防インターロックを完備したKYN28A-24 / KYN28A-12 空気絶縁引出形真空開閉装置",
+      "過酷な産業用系統に対応するIEC 62271-200およびGOST 14693 / GOST 15150への適合",
+      "上部に圧力放出フラップを設けた最高連続性区分LSC2B-PM",
+      "インテリジェントMCC（MNS / GCS / Blokset）向けForm 4b / Form 4aの区画分離",
+      "ディジタル保護リレー（GE Multilin / Schneider / ABB / Feichi FPC）とIEC 61850テレメトリ"
+    ],
+    "applications": [
+      "発電所および変電所の制御室",
+      "高層商業ビルの変電設備",
+      "鉄鋼・石油化学コンビナート",
+      "ハイパースケールデータセンターの高圧配電",
+      "鉱山採掘および水処理インフラ"
+    ]
+  },
+  "prefabricated-cabins": {
+    "summary": "高圧・低圧開閉盤、直流UPS、空調、消火設備を事前に統合したコンテナ型変電設備（E-House / BMZ）。大規模太陽光、BESS、鉱山マイクログリッド向けです。",
+    "tag": "モジュール型エネルギー・系統",
+    "highlights": [
+      "ISO海上コンテナ規格（20ft / 40ft / 45ft、または複数モジュールの連結構成）",
+      "ケーブルトレイ、直流バッテリ、スマート空調、自動エアロゾル消火、SCADAを事前統合",
+      "砂漠の高温（+55°C）からシベリアの厳寒（−60°C）まで対応する断熱仕様",
+      "現地の土木工事と試運転期間を最大75%短縮"
+    ],
+    "applications": [
+      "大規模太陽光・風力発電所の昇圧変電設備",
+      "BESS蓄電池の電力変換システム",
+      "遠隔鉱山・油田のモジュール変電設備",
+      "離島・オフグリッドの防衛用マイクログリッド"
+    ]
+  },
+  "dry-type-transformers": {
+    "summary": "難燃・自己消火性のエポキシ樹脂注型乾式変圧器。屋内変電室、高層ビル、データセンター、地下鉄向けで、部分放電は5pC未満です。",
+    "tag": "屋内安全電源",
+    "highlights": [
+      "電解銅箔巻線と石英フィラー入りエポキシ樹脂の真空注型",
+      "F種 / H種絶縁（155°C / 180°C）、難燃性クラスF1の自己消火性",
+      "IEC 60076-11 Ecodesignに適合する極低部分放電（5pC未満）と低負荷損",
+      "三相巻線にPT100温度センサを埋設し、ディジタルファン制御器で冷却",
+      "短絡時の電磁機械力に対する高い耐力を確保"
+    ],
+    "applications": [
+      "高層オフィスビル・商業施設",
+      "地下鉄・鉄道の牽引電源",
+      "病院・空港の清浄系変電室",
+      "ハイパースケールデータセンター",
+      "半導体クリーンルーム工場"
+    ]
+  },
+  "oil-immersed-transformers": {
+    "summary": "波板タンク密閉形の油入変圧器。高い過負荷耐力と堅牢な耐候性を備え、IEC 60076、IEEE C57、GOST 11677に適合する低損失設計です。",
+    "tag": "系統変電",
+    "highlights": [
+      "波板フィンタンクにより油保存器なしで熱膨張を吸収し、絶縁油を外気から完全遮断",
+      "段積み構造の方向性ケイ素鋼板鉄心により無負荷損を25%低減",
+      "真空注油により気泡を排除し、絶縁破壊電圧55kV以上を確保",
+      "高電界強度の鉱物油または生分解性合成エステル油を選択可能",
+      "C5-M防食塗装により30年以上のメンテナンスフリー運転"
+    ],
+    "applications": [
+      "電力会社の系統および一次変電所",
+      "太陽光・風力発電の昇圧設備",
+      "石油化学・冶金の大規模コンビナート",
+      "鉱山の電力拠点および農業電化網"
+    ]
+  },
+  "distribution-boxes": {
+    "summary": "電動機制御、照明、動力分岐回路向けの標準型・特注型低圧配電箱（壁掛形・床置形）。",
+    "tag": "末端動力制御",
+    "highlights": [
+      "絶縁ブスバーとケーブル引込導管を備えた明快なモジュール配置",
+      "スマート計測、漏電保護、サージアレスタをオプション設定",
+      "厚板冷延鋼板キャビネットに静電粉体塗装",
+      "遮断器構成を指定可能（ABB、Schneider、Chintなど）"
+    ],
+    "applications": [
+      "工場のモータコントロールセンター",
+      "商業空調・ポンプステーション",
+      "集合住宅の配電",
+      "工場の照明・コンセント回路"
+    ]
+  },
+  "psa-nitrogen-generator": {
+    "summary": "Feichi独自の高純度PSA式・膜分離式窒素発生装置。炭鉱の坑内不活性化、ガス爆発防止、石油化学配管のパージ、金属熱処理に適用します。",
+    "tag": "独自ガス分離技術",
+    "highlights": [
+      "Feichi FC-N2 独自の炭素分子篩（CMS）PSAガス分離技術",
+      "窒素純度95%〜99.999%、流量50〜3000Nm³/hで調整可能",
+      "MA/KA鉱山安全認証およびEx d I / Ex d II 耐圧防爆構造",
+      "Siemens PLCとタッチパネルによる統合制御、酸素濃度監視と規格外ガス自動放出",
+      "坑内移動と迅速な現地配備に対応するスキッド架台または鉱車シャーシ"
+    ],
+    "applications": [
+      "炭鉱採掘跡（採空区）への窒素注入と坑内火災抑制",
+      "ガス爆発防止と雰囲気の不活性化",
+      "石油・天然ガス配管の置換パージ",
+      "金属熱処理およびレーザ切断用保護ガス"
+    ]
+  },
+  "blokset-switchgear": {
+    "summary": "Schneider Electric正式認可のBlokset。形式試験済みForm 4b区画分離、高い作業安全性、ブスバー温度のインテリジェント監視を備え、大容量系統や産業拠点に対応します。",
+    "tag": "Schneider Electric認可",
+    "highlights": [
+      "Schneider Electricの正式製造認可と純正部品のトレーサビリティ",
+      "保守作業時の安全性を最大化するForm 4b区画分離",
+      "主ブスバー定格6300A、短絡耐力100kA / 1s",
+      "インテリジェント電力計、温度診断、Modbus / IEC 61850プロトコル対応"
+    ],
+    "applications": [
+      "大型発電所および重工業",
+      "高層商業複合施設",
+      "自動車製造工場",
+      "空港・港湾の電力配電"
+    ]
+  },
+  "unisafe-switchgear": {
+    "summary": "ABBの正式認可を受けた空気絶縁形高圧金属閉鎖形開閉装置。5防機械インターロック、VD4/HVX遮断器対応、IAC AFLR耐アーク試験の実績を備えます。",
+    "tag": "ABB戦略的認可",
+    "highlights": [
+      "ABBの完全な技術認可のもと、ABBグローバル品質基準に厳格に準拠して製造",
+      "SF6温室効果ガスに依存しない空気絶縁の環境対応構造",
+      "内部アーク分類IAC AFLR 31.5kA / 1s および 50kA / 1s を認証取得",
+      "ABB VD4真空遮断器または引出形HVX遮断器を搭載"
+    ],
+    "applications": [
+      "電力会社の基幹系統（SGCC / 南方電網）",
+      "地下鉄の牽引電力",
+      "石油化学・石炭化学プラント",
+      "海外EPC発電プロジェクト"
+    ]
+  },
+  "mdmax-digital-switchgear": {
+    "summary": "ABB認可のもとで製造する次世代ディジタル開閉装置。ブスバー温度のワイヤレスリアルタイム監視、予知保全、クラウドSCADAとのシームレス連携を特長とします。",
+    "tag": "ABBディジタル",
+    "highlights": [
+      "ABB認可の次世代スマートモジュール形開閉装置プラットフォーム",
+      "全ブスバー接続部に非接触赤外線・ワイヤレス温度センサを配置",
+      "引出ユニットの挿入深さと動作回数をスマートマイクロスイッチで監視",
+      "SCADA、DCS、エネルギー管理システム、クラウドダッシュボードと連携"
+    ],
+    "applications": [
+      "ハイパースケールデータセンター",
+      "インテリジェントディジタル変電所",
+      "半導体クリーンルーム",
+      "連続プロセス化学プラント"
+    ]
+  },
+  "solid-thermal-storage": {
+    "summary": "夜間電力や再生可能エネルギーの余剰電力を利用し、清浄な蒸気・暖房・産業用熱を供給する高圧固体蓄熱式電熱装置。",
+    "tag": "クリーン熱・ピークシフト",
+    "highlights": [
+      "夜間割安電力と風力・太陽光の余剰電力を活用",
+      "750°Cまで安全に蓄熱できる固体セラミック蓄熱体",
+      "地域熱供給・産業用蒸気向けに50kW〜20MWのモジュール出力",
+      "無人運転に対応するPLC統合自動制御"
+    ],
+    "applications": [
+      "地域集中熱供給",
+      "産業用クリーン蒸気生成",
+      "再生可能エネルギー余剰の吸収",
+      "系統ピークカット・調整力供給"
+    ]
+  }
+};
+
+export const PRODUCT_SPECS_JA: Record<string, Record<string, string>> = {
+  "box-substation": {
+    "standards": "IEC 62271-202 / GB/T 17467 / IEEE C37.121 / GOST 14695 / GOST 15150 УХЛ1",
+    "ratedVoltage": "6kV / 10kV / 24kV / 35kV（高圧）→ 0.4kV（低圧）、50/60Hz",
+    "ratedCapacity": "50kVA〜2500kVA（最大3150kVA / 4000kVAまで特注対応）",
+    "frequency": "50Hz / 60Hz",
+    "ipRating": "IP43 / IP54（屋外筐体）/ IP2X（内部区画）",
+    "ambientTemp": "−60°C〜+45°C（GOST УХЛ1シベリア仕様 / 砂漠+50°C仕様）",
+    "enclosureMaterial": "アルミ亜鉛鋼板 / ステンレス304 / GRC複合材 / 100mmポリウレタンサンドイッチ",
+    "shortCircuitWithstand": "20kA / 25kA / 31.5kA（1秒 / 3秒耐力）"
+  },
+  "mv-lv-switchgear": {
+    "standards": "IEC 62271-200 / IEC 61439-2 / GB 3906 / GOST 14693 / GOST 15150 УХЛ3",
+    "ratedVoltage": "0.4kV、6kV、10kV、24kV、35kV（50Hz / 60Hz）",
+    "ratedCapacity": "主ブスバー定格最大4000A（フィーダ最大3150A）",
+    "frequency": "50Hz / 60Hz",
+    "ipRating": "IP40 / IP42 / IP54（屋内・屋外仕様を選択可能）",
+    "ambientTemp": "−40°C〜+45°C（GOST УХЛ3 / УХЛ1、PTC結露防止ヒーター付）",
+    "enclosureMaterial": "2.0mmアルミ亜鉛めっき鋼板をCNC加工、扉は電気亜鉛めっき",
+    "shortCircuitWithstand": "熱耐力：最大50kA / 4秒｜動的ピーク：最大125kA｜内部アーク：IAC AFLR 31.5kA / 1秒"
+  },
+  "prefabricated-cabins": {
+    "standards": "ISO 1496 / GB/T 17467 / IEC 62271-202 / GOST 22853 / GOST 15150 УХЛ1",
+    "ratedVoltage": "プロジェクトの単線結線図に基づき設計（10kV、35kV、110kV GIS / AIS）",
+    "ratedCapacity": "BESS電力変換ユニット最大5000kVA、または110kV変電所制御室に対応",
+    "frequency": "50Hz / 60Hz",
+    "ipRating": "IP55 / IP65、全溶接密閉形の耐候コンテナ筐体",
+    "ambientTemp": "−60°C〜+55°C（シベリア厳寒 / 中東高温砂漠）",
+    "enclosureMaterial": "耐候性鋼Cor-TenにC5-M海洋グレード多層防食塗装",
+    "shortCircuitWithstand": "プロジェクトの単線結線図および耐震区分に基づき設計"
+  },
+  "dry-type-transformers": {
+    "standards": "IEC 60076-11 / GB 1094.11 / IEEE C57.12.01 / GOST 52719 / EN 50588-1",
+    "ratedVoltage": "6kV、10kV、20kV、35kV（高圧）/ 0.4kV（低圧）、50/60Hz",
+    "ratedCapacity": "30kVA〜3150kVA（最大5000kVAまで特注設計）",
+    "frequency": "50Hz / 60Hz",
+    "ipRating": "IP00（鉄心・巻線）/ IP20 / IP23 / IP31（保護筐体付）",
+    "ambientTemp": "−25°C〜+40°C（シベリア向け−40°C特別仕様あり）",
+    "enclosureMaterial": "冷延鋼板 / ステンレス304筐体、通気ルーバー付",
+    "shortCircuitWithstand": "国家高電圧品質検査センターにてIEC 60076-11に基づき認証取得"
+  },
+  "oil-immersed-transformers": {
+    "standards": "IEC 60076 / GB 1094 / IEEE C57.12.00 / GOST 11677 / GOST 52719",
+    "ratedVoltage": "6kV / 10kV / 24kV / 35kV / 66kV / 110kV（高圧）→ 0.4kV / 6.3kV / 10.5kV（低圧）",
+    "ratedCapacity": "50kVA〜63,000kVA（系統変電所向け特注設計）",
+    "frequency": "50Hz / 60Hz",
+    "ipRating": "IP55 / IP65、屋外防水・密閉構造",
+    "ambientTemp": "−60°C〜+50°C（GOST 15150-69 УХЛ1シベリア仕様）",
+    "enclosureMaterial": "厚鋼板タンク、溶融亜鉛めっきとロボット溶接による波板ラジエータフィン",
+    "shortCircuitWithstand": "国家高電圧試験所における短絡動耐力・熱耐力形式試験に適合"
+  },
+  "distribution-boxes": {
+    "standards": "IEC 61439-1 / GB/T 7251.12",
+    "ratedVoltage": "AC 220V / 380V / 415V / 690V",
+    "ratedCapacity": "主幹遮断器定格 63A〜800A",
+    "frequency": "50Hz / 60Hz",
+    "ipRating": "IP30（屋内）/ IP54（屋外耐候）",
+    "ambientTemp": "−25°C〜+40°C",
+    "enclosureMaterial": "電気亜鉛めっき冷延鋼板、粉体塗装",
+    "shortCircuitWithstand": "15kA〜35kA（1秒）"
+  },
+  "psa-nitrogen-generator": {
+    "standards": "MA/KA認証 / GB 3836 / IEC 60079 / ISO 9001 / GOST 31441 / GOST 31610",
+    "ratedVoltage": "AC 380V / 660V / 1140V（50Hz / 60Hz）",
+    "ratedCapacity": "50〜3000Nm³/h（窒素純度95%〜99.999%）",
+    "frequency": "50Hz / 60Hz",
+    "ipRating": "IP55 / Ex d I Mb（坑内用耐圧防爆）",
+    "ambientTemp": "−20°C〜+45°C（連続高負荷運転）",
+    "enclosureMaterial": "スキッド架台付重厚鋼フレーム / 鉱車式移動シャーシ",
+    "shortCircuitWithstand": "過負荷・地絡保護付耐圧防爆電磁開閉器を統合"
+  },
+  "blokset-switchgear": {
+    "standards": "IEC 61439-1/2 / GB/T 7251.12 / Schneider技術標準",
+    "ratedVoltage": "AC 380V / 400V / 690V",
+    "ratedCapacity": "主ブスバー：最大6300A｜遮断：最大100kA",
+    "frequency": "50Hz / 60Hz",
+    "ipRating": "IP31 / IP42 / IP54（選択可能）",
+    "ambientTemp": "−25°C〜+40°C（+55°Cまで低減運転対応）",
+    "enclosureMaterial": "アルミ亜鉛めっき重厚鋼フレームに静電粉体塗装",
+    "shortCircuitWithstand": "100kA / 1秒（熱）｜220kA（動的ピーク）"
+  },
+  "unisafe-switchgear": {
+    "standards": "IEC 62271-200 / GB 3906 / DL/T 404 / GOST 14693",
+    "ratedVoltage": "12kV / 17.5kV / 24kV",
+    "ratedCapacity": "主ブスバー：630A〜4000A｜遮断：25kA〜50kA / 3秒",
+    "frequency": "50Hz / 60Hz",
+    "ipRating": "IP4X（筐体）/ IP2X（区画間）",
+    "ambientTemp": "−40°C〜+40°C（GOST УХЛ1対応）",
+    "enclosureMaterial": "高品質2.0mmアルミ亜鉛鋼板、多曲げモジュール構造",
+    "shortCircuitWithstand": "50kA / 3秒（熱）｜125kA（ピーク耐力）"
+  },
+  "mdmax-digital-switchgear": {
+    "standards": "IEC 61439-1/2 / GB/T 7251.12 / ABBディジタル標準",
+    "ratedVoltage": "AC 380V / 415V / 690V",
+    "ratedCapacity": "主ブスバー最大6300A｜短絡80kA / 100kA",
+    "frequency": "50Hz / 60Hz",
+    "ipRating": "IP30 / IP40 / IP54",
+    "ambientTemp": "−25°C〜+40°C",
+    "enclosureMaterial": "高精度亜鉛めっきフレーム、モジュール式ディジタル計器扉",
+    "shortCircuitWithstand": "80kA / 1秒｜100kA / 1秒"
+  },
+  "solid-thermal-storage": {
+    "standards": "GB/T 39288 / IEC 60335 / 国家クリーンエネルギー標準",
+    "ratedVoltage": "AC 0.4kV / 6kV / 10kV（高圧直接加熱）",
+    "ratedCapacity": "熱出力：50kW〜20MW（容量は特注設計）",
+    "frequency": "50Hz / 60Hz",
+    "ipRating": "IP43（屋内プラント）/ IP54（屋外コンテナ）",
+    "ambientTemp": "−45°C〜+40°C（寒冷地域運用）",
+    "enclosureMaterial": "高性能マイクロポーラスエアロゲルと耐火セラミック断熱材",
+    "shortCircuitWithstand": "高速真空接触器と高圧ヒューズ保護を統合"
   }
 };
