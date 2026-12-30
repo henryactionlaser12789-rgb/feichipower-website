@@ -2250,5 +2250,9 @@
   "/ru/resources/modular-e-house-prefabricated-cabin-hvac-and-c5m-corrosion-guide": {
     "title": "E-House: HVAC, избыточное давление и C5-M для СЭС | Feichi",
     "description": "Модульные E-House для побережья и пустынь: покрытие ISO 12944 C5-M (DFT 240 мкм), 100 мм каменной ваты, кондиционеры 1+1 и подпор +30 Па против песка."
+  },
+  "/ru/resources/gcs-vs-gck-vs-mns-low-voltage-drawout-switchgear-guide": {
+    "title": "GCS, GCK или MNS: выбор низковольтного шкафа | Feichi",
+    "description": "Сравнение GCS, GCK и MNS: шаг 20/25 мм, токи до 4000–6300 A, Icw до 100 кА, Form 3b/4b, трёхпозиционные блокировки и координация защиты двигателей типа 2."
   }
 }
