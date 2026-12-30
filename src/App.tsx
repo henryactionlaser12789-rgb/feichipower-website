@@ -1918,6 +1918,53 @@ function Header({ locale }: { locale: Locale }) {
   );
 }
 
+const DATASHEET_UI: Record<string, { eyebrow: string; title: string; copy: string; standards: string; protection: string; spec: string; cad: string }> = {
+  "en": {
+    "eyebrow": "EQUIPMENT DATASHEETS & CATALOGUES",
+    "title": "Standard Equipment Lines & Technical Specifications",
+    "copy": "Browse foundational datasheets and type-test ratings across our 7 core product lines.",
+    "standards": "Standards:",
+    "protection": "Protection:",
+    "spec": "Specifications",
+    "cad": "Request CAD Schematics"
+  },
+  "zh": {
+    "eyebrow": "设备数据表与产品目录",
+    "title": "成套电力装备技术规格说明书",
+    "copy": "提供 7 大核心产品线的基础技术参数与型式试验执行标准。",
+    "standards": "执行标准：",
+    "protection": "防护等级：",
+    "spec": "查看规格",
+    "cad": "索取 CAD 图纸"
+  },
+  "ru": {
+    "eyebrow": "ТЕХНИЧЕСКИЕ ЛИСТЫ И КАТАЛОГИ",
+    "title": "Стандартные линейки оборудования и технические характеристики",
+    "copy": "Базовые технические листы и данные типовых испытаний по 7 основным продуктовым линейкам.",
+    "standards": "Стандарты:",
+    "protection": "Степень защиты:",
+    "spec": "Характеристики",
+    "cad": "Запросить схемы CAD"
+  },
+  "es": {
+    "eyebrow": "FICHAS TÉCNICAS Y CATÁLOGOS DE EQUIPOS",
+    "title": "Líneas estándar de equipos y especificaciones técnicas",
+    "copy": "Consulte fichas base y datos de ensayos de tipo de nuestras 7 líneas de producto principales.",
+    "standards": "Normas:",
+    "protection": "Protección:",
+    "spec": "Especificaciones",
+    "cad": "Solicitar esquemas CAD"
+  },
+  "ja": {
+    "eyebrow": "機器データシート・カタログ",
+    "title": "標準機器ラインアップと技術仕様",
+    "copy": "7つの主要製品ラインについて、基本技術仕様と形式試験準拠基準を掲載しています。",
+    "standards": "準拠規格：",
+    "protection": "保護等級：",
+    "spec": "仕様を見る",
+    "cad": "CAD図面を依頼"
+  }
+};
 const FOOTER_TEXT: Record<string, { portfolio: string; applications: string; tags: string[]; products: string[]; industries: string[] }> = {
   "en": {
     "portfolio": "EQUIPMENT PORTFOLIO",
@@ -6810,7 +6857,7 @@ function ProductCard({ product, locale }: { product: ProductItem; locale: Locale
             subtitle={product.voltage}
           />
         )}
-        <span>{product.tag}</span>
+        <span>{localizedProductText(product.slug, locale)?.tag ?? product.tag}</span>
       </div>
       <div className="product-card-body">
         <div>
@@ -8918,9 +8965,9 @@ function ResourcesPage({ locale }: { locale: Locale }) {
 
             <div style={{ marginTop: '60px' }}>
               <SectionTitle
-                eyebrow="EQUIPMENT DATASHEETS & CATALOGUES"
-                title={locale === 'zh' ? '成套电力装备技术规格说明书' : 'Standard Equipment Lines & Technical Specifications'}
-                copy={locale === 'zh' ? '提供 7 大核心产品线的基础技术参数与型式试验执行标准。' : 'Browse foundational datasheets and type-test ratings across our 7 core product lines.'}
+                eyebrow={(DATASHEET_UI[locale] || DATASHEET_UI.en).eyebrow}
+                title={(DATASHEET_UI[locale] || DATASHEET_UI.en).title}
+                copy={(DATASHEET_UI[locale] || DATASHEET_UI.en).copy}
               />
               <div className="resource-grid">
                 {products.map((product) => (
@@ -8932,15 +8979,15 @@ function ResourcesPage({ locale }: { locale: Locale }) {
                     <h3>{localizedProduct(product, locale)}</h3>
                     <p>{localizedProductText(product.slug, locale)?.summary ?? product.summary}</p>
                     <div className="res-specs">
-                      <span><strong>Standards:</strong> {product.specs.standards}</span>
-                      <span><strong>Protection:</strong> {product.specs.ipRating}</span>
+                      <span><strong>{(DATASHEET_UI[locale] || DATASHEET_UI.en).standards}</strong> {localizedProductSpecs(product.slug, locale)?.standards ?? product.specs.standards}</span>
+                      <span><strong>{(DATASHEET_UI[locale] || DATASHEET_UI.en).protection}</strong> {localizedProductSpecs(product.slug, locale)?.ipRating ?? product.specs.ipRating}</span>
                     </div>
                     <div className="res-actions">
                       <Link to={`/${locale}/products/${product.slug}`} className="button button-outline res-btn">
-                        Specifications <ArrowUpRight size={14} />
+                        {(DATASHEET_UI[locale] || DATASHEET_UI.en).spec} <ArrowUpRight size={14} />
                       </Link>
                       <Link to={`/${locale}/contact`} className="res-ext-link">
-                        Request CAD Schematics <ArrowUpRight size={13} />
+                        {(DATASHEET_UI[locale] || DATASHEET_UI.en).cad} <ArrowUpRight size={13} />
                       </Link>
                     </div>
                   </article>
