@@ -56,12 +56,13 @@ export const whitepapersList: WhitepaperItem[] = [
     week: 1,
     slug: 'european-vs-american-compact-substation-sizing-guide',
     category: 'substation',
-    categoryLabel: { en: 'Substation & Transformers', zh: '箱变与变压器系统', ja: '変電所・変圧器', es: 'Subestaciones y Transformadores' },
+    categoryLabel: { en: 'Substation & Transformers', zh: '箱变与变压器系统', ja: '変電所・変圧器', es: 'Subestaciones y Transformadores', ru: 'Подстанции и трансформаторы' },
     title: {
       en: 'European-Style vs American-Style Compact Substation: Engineering Sizing & Selection Guide for Global Power Projects',
       zh: '欧式箱变 vs 美式箱变：海外电网与新能源项目工程选型与单线图配置指南',
       ja: '欧州式キュービクル vs 米国式パッドマウント変電所：海外電力プロジェクト最適選定ガイド',
       es: 'Subestaciones Compactas Tipo Europeo vs Americano: Guía de Selección para Proyectos Globales',
+      ru: 'Комплектные подстанции европейского и американского типов: инженерный расчёт и выбор для проектов в разных странах',
     },
     eyebrow: {
       en: 'FE-SPEC-01 / COMPACT SUBSTATION DOSSIER',
@@ -75,20 +76,23 @@ export const whitepapersList: WhitepaperItem[] = [
       zh: '飞驰电气技术工程部（总工/外贸对接人：Henry）',
       ja: '飛馳電気 技術部門（担当：Henry）',
       es: 'Departamento Técnico Feichi (Lead: Henry)',
+      ru: 'Инженерно-технический отдел Feichi (руководитель: Henry)',
     },
     standards: 'IEC 62271-202 vs IEEE C57.12.28 / ANSI C37',
-    readTime: { en: '12 Min Read', zh: '12 分钟深度阅读', ja: '所要時間：12分', es: '12 Min de Lectura' },
+    readTime: { en: '12 Min Read', zh: '12 分钟深度阅读', ja: '所要時間：12分', es: '12 Min de Lectura', ru: '12 мин чтения' },
     summary: {
       en: 'Comprehensive structural and protection analysis comparing 3-compartment European prefabricated substations (YB series) against oil-immersed integrated American padmounts (ZGS series).',
       zh: '深入解析欧式三舱独立隔离箱变与美式油浸一体化共箱箱变的结构拓扑、断路器/双熔丝保护机制及场景决策。',
       ja: '3室独立型欧州式キュービクルと油槽一体型米国式パッドマウントの構造・保護方式・適用産業を徹底比較。',
       es: 'Análisis detallado entre subestaciones modulares europeas de 3 compartimentos y transformadores padmount americanos.',
+      ru: 'Подробный анализ конструкции и систем защиты: сравнение европейских КТП с тремя изолированными отсеками (серия YB) и американских моноблочных подстанций с масляным трансформатором (серия ZGS).',
     },
     sec1Title: {
       en: '1. Architectural Topology: Three Independent Chambers vs Integrated Oil-Immersed Padmount',
       zh: '1. 结构拓扑对比：三舱独立封闭隔舱 vs 油浸一体化共箱',
       ja: '1. 構造トポロジー比較：3室独立構造 vs 一体型油浸構造',
       es: '1. Topología Arquitectónica: 3 Cámaras Aisladas vs Tanque Integrado',
+      ru: '1. Архитектура конструкции: три независимых отсека против моноблочного масляного бака',
     },
     sec1Text: {
       en: `When specifying outdoor distribution substations for utility and industrial projects, electrical engineers face a fundamental topological choice: the European-Style Substation (Prefabricated Compact Substation / YB Series) versus the American-Style Substation (Pad-Mounted Transformer / ZGS Series).
@@ -103,12 +107,18 @@ Conversely, the American-style padmount integrates the core, coils, high-voltage
 相比之下，美式箱变采用“共箱式”紧凑结构，将变压器铁芯、绕组、高压负荷开关及保护熔断器置于同一个密封油箱内。该设计使设备占地面积大幅缩减 40%~50%，但开关与变压器共油运行，检修独立性相对较低。`,
       ja: `欧州式は高圧室・変圧器室・低圧室が完全に物理分離されており、油入変圧器またはモールド変圧器を自由に選定可能。米国式は変圧器とスイッチを同一油槽に収めた高密度設計で、設置面積を約40%削減します。`,
       es: `El diseño tipo europeo organiza media tensión, transformador y baja tensión en 3 compartimentos independientes con paneles ignífugos. El tipo americano integra núcleo y seccionador en un solo tanque, reduciendo el espacio hasta un 50%.`,
+      ru: `При выборе наружных распределительных подстанций для сетевых и промышленных проектов инженер-электрик сталкивается с принципиальным выбором архитектуры: подстанция европейского типа (комплектная трансформаторная подстанция, серия YB) или подстанция американского типа (подстанция на фундаменте с трансформатором, серия ZGS).
+
+В европейской конструкции распределительное устройство высокого напряжения, трансформатор и распределительное устройство низкого напряжения размещаются в трёх физически изолированных отсеках, разделённых противопожарными и дугостойкими металлическими перегородками. Такая модульная компоновка позволяет комплектовать подстанцию масляными (S11/S13/S20) или сухими трансформаторами с литой изоляцией (SCB10/SCB13/SCB14) и различными конфигурациями камер РУНН (RMU).
+
+Американская подстанция панельного типа, напротив, объединяет магнитопровод, обмотки, выключатель нагрузки высокого напряжения и предохранители защиты внутри единого герметичного масляного бака трансформатора. Это позволяет сократить занимаемую площадь на 40–50 %, но привязывает обслуживание коммутационного аппарата и трансформатора к одному жидкостному объёму.`,
     },
     sec2Title: {
       en: '2. Protection Schemes & Arc Flash Safety Comparison',
       zh: '2. 保护配置与内部电弧安全分析',
       ja: '2. 保護方式とアーク安全性の比較',
       es: '2. Esquemas de Protección y Seguridad contra Arco Eléctrico',
+      ru: '2. Схемы защиты и сравнение безопасности при внутренней дуге',
     },
     sec2Text: {
       en: `Protection philosophy differs significantly between the two architectures:
@@ -119,18 +129,23 @@ Conversely, the American-style padmount integrates the core, coils, high-voltage
 • 美式箱变：高压保护依靠油浸式双熔断器协同（插入式 Bay-O-Net 熔断器作为过载保护，与后备限流熔断器串联）。采用全绝缘、全密封的肘型电缆插头实现死前沿（Dead-Front）安全操作。`,
       ja: `欧州式はSF6/固体絶縁RMUと真空遮断器を採用しIEC 62271-200アーク試験に適合。米国式は油中デュアルヒューズとエルボコネクタによるデッドフロント構造を採用しています。`,
       es: `El tipo europeo utiliza celdas RMU con interruptores en vacío y relés digitales (IEC 62271-200 IAC-AFL). El tipo americano emplea fusibles en aceite tipo Bay-O-Net y conectores acodados frontales.`,
+      ru: `Принципы защиты двух архитектур существенно различаются:
+• Европейский тип: применяются стандартные камеры РУНН (RMU) с элегазовой или твёрдой изоляцией и вакуумными выключателями. Защита выполняется микропроцессорными терминалами, вакуумными выключателями (VCB) и трансформаторами тока (CT). Каналы выброса дуги отводят внутренние повреждения в сторону от рабочих проходов, что соответствует классификации внутренней дуги по IEC 62271-200 (IAC-AFL).
+• Американский тип: защита высокого напряжения основана на координации масляных предохранителей двойного действия (перегрузочный предохранитель Bay-O-Net последовательно с токоограничивающим резервным предохранителем). Коммутация нагрузки выполняется масляными двух- или четырёхпозиционными выключателями с полностью изолированными угловыми соединителями (dead-front).`,
     },
     sec3Title: {
       en: '3. Technical Specification & Parameter Comparison Matrix',
       zh: '3. 核心技术参数与工程规格对照表',
       ja: '3. 主要仕様・パラメータ対比表',
       es: '3. Matriz Comparativa de Especificaciones Técnicas',
+      ru: '3. Сводная таблица технических характеристик и параметров',
     },
     tableHeaders: {
       en: ['Engineering Parameter', 'European Compact Substation (YB / IEC)', 'American Pad-Mounted Substation (ZGS / ANSI)'],
       zh: ['核心技术参数', '欧式预装式箱变 (YB / IEC)', '美式组合式箱变 (ZGS / ANSI)'],
       ja: ['設計パラメータ', '欧州式キュービクル (YB / IEC)', '米国式パッドマウント (ZGS / ANSI)'],
       es: ['Parámetro Técnico', 'Subestación Tipo Europeo (YB / IEC)', 'Subestación Tipo Americano (ZGS / ANSI)'],
+      ru: ['Инженерный параметр', 'Комплектная подстанция европейского типа (YB / IEC)', 'Подстанция американского типа (ZGS / ANSI)'],
     },
     tableRows: {
       en: [
@@ -167,12 +182,23 @@ Conversely, the American-style padmount integrates the core, coils, high-voltage
         ['Tipo de Transformador', 'En Aceite o Resina Seca (SCB13)', 'Solo en Aceite (Mineral o FR3)'],
         ['Normas Aplicables', 'IEC 62271-202, IEC 60076', 'IEEE C57.12.28, ANSI C37'],
       ],
+      ru: [
+        ['Физическая конструкция', '3 изолированных модульных отсека (ВН / трансформатор / НН)', 'Единый масляный бак + передний кабельный отсек'],
+        ['Диапазон напряжения', '10 кВ, 24 кВ, 35 кВ (до 40,5 кВ)', '10 кВ, 15 кВ, 35 кВ (исполнение dead-front)'],
+        ['Номинальная мощность', 'от 100 кВА до 3 150 кВА (стандарт)', 'от 200 кВА до 2 000 кВА (компактное исполнение)'],
+        ['Тип трансформатора', 'Масляный (S13/S20) ИЛИ сухой с литой изоляцией (SCB13)', 'Только масляный (минеральное масло или эфир FR3)'],
+        ['Оболочка и степень защиты', 'IP54 / IP44 (двухстенный оцинкованный металл / композит)', 'IP43 / NEMA 3R (непосредственное охлаждение от оребрённого бака)'],
+        ['Модульность распределительного устройства', 'Полная гибкость RMU (выключатель / выключатель нагрузки)', 'Встроенный масляный выключатель на 2/4 положения + предохранитель Bay-O-Net'],
+        ['Компенсация реактивной мощности', 'Встроенный автоматический регулятор коэффициента мощности и батарея конденсаторов', 'Ограничена / требуется отдельный наружный шкаф'],
+        ['Применимые стандарты', 'IEC 62271-202, IEC 60076, GB/T 17467', 'IEEE C57.12.28, IEEE C37.74, ANSI C57.12.00'],
+      ],
     },
     sec4Title: {
       en: '4. Scenario-Based Application Decision Guide',
       zh: '4. 重点应用场景选型决策指南',
       ja: '4. 適用産業別選定マトリクス',
       es: '4. Guía de Decisión por Sector Industrial',
+      ru: '4. Руководство по выбору для типовых применений',
     },
     scenarios: {
       en: [
@@ -233,6 +259,23 @@ Conversely, the American-style padmount integrates the core, coils, high-voltage
           reason: 'Elimina riesgo de incendio en zonas densamente pobladas.',
         },
       ],
+      ru: [
+        {
+          title: 'Солнечные и ветровые электростанции (повышающие подстанции инверторов)',
+          recommend: 'Рекомендация: подстанция американского типа / комплектные контейнерные кабины',
+          reason: 'Низкие капитальные затраты, минимальная площадь и прямые угловые соединители делают подстанции панельного типа экономически эффективными для распределённых фотоэлектрических цепочек.',
+        },
+        {
+          title: 'Городские распределительные сети и коммерческие здания',
+          recommend: 'Рекомендация: европейская подстанция с сухим трансформатором с литой изоляцией',
+          reason: 'Исключает опасность масляного пожара в плотной жилой и коммерческой застройке и соответствует строгим муниципальным нормам IEC.',
+        },
+        {
+          title: 'Тяжёлая промышленность и горнодобывающие комплексы',
+          recommend: 'Рекомендация: европейская подстанция в усиленном корпусе C5-M с защитой от коррозии',
+          reason: 'Независимые отсеки позволяют разместить многолучевые автоматические выключатели НН, интеллектуальные фидеры с электроприводом и встроенную фильтрацию гармоник.',
+        },
+      ],
     },
     hasCalculator: 'sld',
     ctaTitle: {
@@ -240,12 +283,14 @@ Conversely, the American-style padmount integrates the core, coils, high-voltage
       zh: '需要获取该工况的 CAD 一次接线图与技术方案？',
       ja: '単線結線図（CAD）や詳細見積が必要ですか？',
       es: '¿Requiere Diagramas Unifilares CAD o Cotización?',
+      ru: 'Нужны однолинейные схемы или CAD-чертежи под вашу подстанцию?',
     },
     ctaDesc: {
       en: 'Our engineering department in Shenyang (led by Henry) provides primary schematic design, busbar sizing, and compliance verification within 24 hours.',
       zh: '沈阳飞驰电气工程技术团队（由技术负责人 Henry 主理）将在 24 小时内为您提供母线选型计算、CAD 接线图与正式报价单。',
       ja: '飛馳電気技術チーム（担当：Henry）が24時間以内にカスタム設計案を提出します。',
       es: 'Nuestro equipo de ingeniería en Shenyang (liderado por Henry) entregará su propuesta técnica en 24 horas.',
+      ru: 'Инженерный отдел в Шэньяне (руководитель — Henry) подготовит принципиальную схему, расчёт шин и проверку соответствия в течение 24 часов.',
     },
   },
   {
