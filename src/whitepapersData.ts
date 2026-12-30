@@ -298,9 +298,10 @@ Conversely, the American-style padmount integrates the core, coils, high-voltage
     week: 2,
     slug: 'kyn28-mv-switchgear-internal-arc-and-five-anti-interlock-guide',
     category: 'switchgear',
-    categoryLabel: { en: 'MV/LV Switchgear & Protection', zh: '高低压开关柜与保护', ja: 'スイッチギア・保護継電', es: 'Celdas de MT/BT y Protección' },
+    categoryLabel: { en: 'MV/LV Switchgear & Protection', zh: '高低压开关柜与保护', ja: 'スイッチギア・保護継電', es: 'Celdas de MT/BT y Protección', ru: 'КРУ среднего и низкого напряжения и релейная защита' },
     title: {
       en: 'KYN28A-24 vs KYN28A-12 MV Switchgear: Internal Arc Classification (IAC AFLR) & "Five-Anti" Mechanical Interlock Safety Architecture',
+      ru: 'KYN28A-24 и KYN28A-12 (КРУ 12–24 кВ): класс внутренней дуги (IAC AFLR) и механическая блокировка «пять запретов»',
       zh: 'KYN28A-24 与 KYN28A-12 中置柜：内部燃弧安全（IAC AFLR）与“五防”机械联锁工程解析',
       ja: 'KYN28A 高圧スイッチギア：アーク短絡安全基準（IAC AFLR）と「五防」機械連動インターロック構造',
       es: 'Celdas de Media Tensión KYN28: Clasificación de Arco Interno (IAC AFLR) y Seguridad Mecánica "Cinco-Anti"',
@@ -314,20 +315,23 @@ Conversely, the American-style padmount integrates the core, coils, high-voltage
     },
     author: {
       en: 'Feichi Engineering & Technical Dept (Lead: Henry)',
+      ru: 'Инженерно-технический отдел Feichi (руководитель: Henry)',
       zh: '飞驰电气技术工程部（总工/外贸对接人：Henry）',
       ja: '飛馳電気 技術部門（担当：Henry）',
       es: 'Departamento Técnico Feichi (Lead: Henry)',
     },
     standards: 'IEC 62271-200 / GB/T 3906 / DL/T 404',
-    readTime: { en: '14 Min Read', zh: '14 分钟深度阅读', ja: '所要時間：14分', es: '14 Min de Lectura' },
+    readTime: { en: '14 Min Read', zh: '14 分钟深度阅读', ja: '所要時間：14分', es: '14 Min de Lectura', ru: '14 мин чтения' },
     summary: {
       en: 'Engineering analysis of metal-clad withdrawable switchgear (KYN28), detailing air insulation clearance distances, gas exhaust pressure-relief flaps, and the comprehensive 5-anti interlock logic.',
+      ru: 'Инженерный анализ сборных металлических КРУ с выкатными элементами (KYN28): расстояния воздушной изоляции, разгрузочные клапаны сброса давления и полная логика пяти блокировок.',
       zh: '深度解析KYN28金属铠装中置式开关柜在12kV与24kV电网中的绝缘爬距、燃弧泄压通道设计以及防止带负荷误操作的五防机械联锁闭锁逻辑。',
       ja: 'KYN28型引出形スイッチギアの絶縁距離、ガス圧力開放ベント、誤操作防止「五防」インターロックの機械設計を解説。',
       es: 'Análisis de celdas blindadas extraíbles KYN28, distancias de aislamiento en aire, canales de despresurización y enclavamientos mecánicos de seguridad.',
     },
     sec1Title: {
       en: '1. Metal-Clad Enclosure Compartmentalization & Arc Venting Dynamics',
+      ru: '1. Компоновка отсеков металлического КРУ и динамика выброса дуги',
       zh: '1. 金属铠装四隔离隔室与顶部燃弧定向泄压动力学',
       ja: '1. 4区画完全金属隔離構造とアーク圧力開放ダイナミクス',
       es: '1. Compartimentación Metálica y Dinámica de Venteo de Arco',
@@ -340,6 +344,13 @@ Conversely, the American-style padmount integrates the core, coils, high-voltage
 4. Low-Voltage Instrument Compartment: Accommodates microprocessor protection relays, smart meters, terminal blocks, and auxiliary tripping circuits.
 
 Crucially, each high-voltage chamber is equipped with an independent pressure-relief flap at the cabinet roof. In the rare event of an internal arc flash (up to 31.5kA / 40kA for 1s), the generated overpressure forces the flap open within 10–15ms, exhausting ionized gases upward into the substation ceiling duct away from operating personnel, achieving strict IEC 62271-200 IAC AFLR compliance.`,
+      ru: `Серия KYN28A (воздушное металлическое КРУ с выкатными элементами) — отраслевой эталон для первичного распределения 12–24 кВ. Шкаф разделён на четыре независимых заземлённых металлических отсека:
+1. Отсек сборных шин: главные медные шины с изоляцией из термоусадочной трубки и эпоксидными опорными изоляторами.
+2. Отсек выключателя (выкатной тележки): вакуумный выключатель (например, VS1 или VD4) на прецизионных направляющих с автоматическими защитными заслонками.
+3. Кабельный отсек: просторная нижняя зона, вмещающая до 3–6 одножильных кабелей на фазу, трансформаторы тока (ТТ), ТТ нулевой последовательности, ограничители перенапряжений и заземлители.
+4. Отсек низковольтных цепей и приборов: микропроцессорные терминалы защиты, счётчики, клеммники и цепи оперативного тока.
+
+Каждый высоковольтный отсек имеет независимый клапан сброса давления в крыше шкафа. При внутренней дуге (до 31,5 кА / 40 кА в течение 1 с) избыточное давление открывает клапан за 10–15 мс и выводит ионизированные газы вверх, в короб подстанции, в сторону от персонала, что обеспечивает соответствие IEC 62271-200 IAC AFLR.`,
       zh: `KYN28A 系列（铠装移开式交流金属封闭开关设备）是 12kV~24kV 主配电网的核心骨干装备。柜体采用敷铝锌钢板经 CNC 高精度弯折加工后螺栓组装，分为四个相互独立的接地金属隔室：
 1. 母线室：布置主母线与分支母线，母线表面包裹高分子热缩套管，并采用阻燃环氧树脂绝缘子支撑。
 2. 断路器（手车）室：安装可抽出式真空断路器手车（如 VS1、VD4 或 ZN63），配备双向导向滑轨与自动联锁绝缘活门。
@@ -352,6 +363,7 @@ Crucially, each high-voltage chamber is equipped with an independent pressure-re
     },
     sec2Title: {
       en: '2. The "Five-Anti" Comprehensive Mechanical & Electrical Interlocking Logic',
+      ru: '2. Полная механическая и электрическая логика «пяти запретов»',
       zh: '2. “五防”机械与电气闭锁逻辑详解',
       ja: '2. 「五防」機械・電気インターロック機構',
       es: '2. Lógica de Seguridad "Cinco-Anti" Mecánica y Eléctrica',
@@ -363,6 +375,12 @@ Crucially, each high-voltage chamber is equipped with an independent pressure-re
 3. Prevent Closing Earth Switch on Live Bus: The earthing switch interlock prevents the earthing blade from closing if the handcart is in the "Operating" position.
 4. Prevent Closing Breaker with Earth Switch Closed: The handcart cannot be pushed into the "Operating" position while the earthing switch is closed.
 5. Prevent Inadvertent Entry into Live Compartment: The cable compartment door and handcart door cannot be unlocked unless the earthing switch is closed and the breaker handcart is racked out to the "Test" position.`,
+      ru: `Для исключения ошибочных действий персонала на подстанциях высокого напряжения KYN28 оснащается обязательной системой блокировок «пять запретов»:
+1. Запрет включения под нагрузкой: выкатную тележку выключателя нельзя перемещать между положениями «контрольное» и «рабочее», пока выключатель полностью не отключён.
+2. Запрет самопроизвольного включения выключателя: включение невозможно, если тележка находится в промежуточном положении.
+3. Запрет включения заземлителя на шины под напряжением: блокировка не позволяет включить нож заземления, когда тележка находится в «рабочем» положении.
+4. Запрет включения выключателя при включённом заземлителе: тележку нельзя вкатить в «рабочее» положение, пока заземлитель включён.
+5. Запрет доступа в отсек под напряжением: дверь кабельного отсека и дверь отсека тележки открываются только при включённом заземлителе и выкаченной в «контрольное» положение тележке.`,
       zh: `为杜绝中高压配电所中因人为误操作引发的人身伤亡与大面积停电，KYN28 严格内置五重机械与电气防误联锁：
 1. 防止误分、误合断路器：手车在移动或未到位时，真空断路器合闸回路被机械与电气双重切断。
 2. 防止带负荷推拉断路器手车：断路器处于合闸状态时，底盘推进机构被机械卡死，无法在“试验位置”与“工作位置”之间摇动。
@@ -374,12 +392,14 @@ Crucially, each high-voltage chamber is equipped with an independent pressure-re
     },
     sec3Title: {
       en: '3. Engineering Parameter Comparison: KYN28A-12 vs KYN28A-24',
+      ru: '3. Сравнение технических параметров: KYN28A-12 и KYN28A-24',
       zh: '3. KYN28A-12 与 KYN28A-24 开关柜规格对照表',
       ja: '3. 12kV vs 24kV スイッチギア仕様比較',
       es: '3. Comparativa de Especificaciones Técnicas 12kV vs 24kV',
     },
     tableHeaders: {
       en: ['Technical Specification', 'KYN28A-12 (12 kV Class)', 'KYN28A-24 (24 kV Class)'],
+      ru: ['Технический параметр', 'KYN28A-12 (класс 12 кВ)', 'KYN28A-24 (класс 24 кВ)'],
       zh: ['核心技术参数', 'KYN28A-12 (12 kV 级中置柜)', 'KYN28A-24 (24 kV 级中置柜)'],
       ja: ['設計パラメータ', 'KYN28A-12 (12kV級)', 'KYN28A-24 (24kV級)'],
       es: ['Parámetro Técnico', 'KYN28A-12 (12 kV)', 'KYN28A-24 (24 kV)'],
@@ -395,6 +415,17 @@ Crucially, each high-voltage chamber is equipped with an independent pressure-re
         ['Internal Arc Rating (IAC)', 'IAC AFLR 31.5kA / 1s or 40kA / 1s', 'IAC AFLR 25kA / 1s or 31.5kA / 1s'],
         ['Air Clearance (Phase-Phase / Phase-Earth)', '≥ 125 mm (Pure Air) or Composite Insulation', '≥ 180 mm (Pure Air) with Epoxy Barriers'],
         ['Standard Dimensions (W × D × H)', '800/1000 × 1500 × 2200 mm', '1000 × 1700 × 2300 mm'],
+      ],
+      ru: [
+        ['Номинальное напряжение (Ur)', '12 кВ', '24 кВ'],
+        ['Испытательное напряжение частоты (1 мин)', '42 кВ (сухое) / 48 кВ (по изолирующему промежутку)', '65 кВ (сухое) / 79 кВ (по изолирующему промежутку)'],
+        ['Импульсное напряжение грозы (BIL / Up)', '75 кВ (амплитуда) / 85 кВ (по промежутку)', '125 кВ (амплитуда) / 145 кВ (по промежутку)'],
+        ['Номинальный ток (Ir)', '630 A / 1250 A / 2000 A / 3150 A / 4000 A', '630 A / 1250 A / 2000 A / 2500 A / 3150 A'],
+        ['Ток термической стойкости (Ik / 4 с)', '25 кА / 31,5 кА / 40 кА / 50 кА', '25 кА / 31,5 кА'],
+        ['Пиковый ток стойкости (Ip)', '63 кА / 80 кА / 100 кА / 125 кА', '63 кА / 80 кА'],
+        ['Класс внутренней дуги (IAC)', 'IAC AFLR 31,5 кА / 1 с или 40 кА / 1 с', 'IAC AFLR 25 кА / 1 с или 31,5 кА / 1 с'],
+        ['Воздушный зазор (фаза-фаза / фаза-земля)', '≥ 125 мм (чистый воздух) или комбинированная изоляция', '≥ 180 мм (чистый воздух) с эпоксидными барьерами'],
+        ['Стандартные габариты (Ш × Г × В)', '800/1000 × 1500 × 2200 мм', '1000 × 1700 × 2300 мм'],
       ],
       zh: [
         ['额定工作电压 (Ur)', '12 kV', '24 kV'],
@@ -426,6 +457,7 @@ Crucially, each high-voltage chamber is equipped with an independent pressure-re
     },
     sec4Title: {
       en: '4. Critical Engineering Considerations for Overseas Grid Integration',
+      ru: '4. Ключевые инженерные аспекты интеграции в зарубежные сети',
       zh: '4. 海外配电工程中的关键电气设计考量',
       ja: '4. 海外プロジェクトにおける設計上の留意点',
       es: '4. Consideraciones Críticas para Proyectos de Exportación',
@@ -441,6 +473,18 @@ Crucially, each high-voltage chamber is equipped with an independent pressure-re
           title: 'High Ambient Temperature & Humidity (Tropical Substation)',
           recommend: 'Mitigation: Forced Ventilation Louvers & Dehumidifier Heating Elements',
           reason: 'Prevents condensation on busbar insulators and derates continuous current busbar cross-section to avoid exceeding 105°C temperature rise limits.',
+        },
+      ],
+      ru: [
+        {
+          title: 'Высота над уровнем моря более 1000 м: снижение изоляционной стойкости',
+          recommend: 'Решение: увеличить воздушные зазоры и удельные пути утечки эпоксидных вводов',
+          reason: 'С ростом высоты электрическая прочность воздуха падает. Для подстанций на 2000–3000 м испытательное напряжение снижается коэффициентом Ka по IEC 62271-1.',
+        },
+        {
+          title: 'Высокая температура и влажность (тропическая подстанция)',
+          recommend: 'Решение: принудительная вентиляция с жалюзи и подогрев против конденсации',
+          reason: 'Предотвращает конденсацию на изоляторах шин; сечение шин по длительному току снижается, чтобы не превышать предел превышения температуры 105 °C.',
         },
       ],
       zh: [
@@ -482,12 +526,14 @@ Crucially, each high-voltage chamber is equipped with an independent pressure-re
     },
     ctaTitle: {
       en: 'Request KYN28 Primary Schematics & Busbar Sizing Calculations',
+      ru: 'Запросить первичные схемы KYN28 и расчёт шин',
       zh: '索取 KYN28 开关柜一次方案图集与母线动热稳定校验报告',
       ja: 'KYN28 系統図面・母線計算書の提供依頼',
       es: 'Solicitar Planos Unifilares y Cálculo de Pletinas KYN28',
     },
     ctaDesc: {
       en: 'Feichi Electrical provides tailored secondary protection schematics, CT/PT ratio selection, and CAD drawings within 24 hours.',
+      ru: 'Feichi Electrical подготовит схемы вторичной защиты, выбор коэффициентов ТТ/ТН и CAD-чертежи в течение 24 часов.',
       zh: '飞驰电气技术团队将在 24 小时内为您提供完整的微机二次接线图、互感器精度校验与 CAD 图纸。',
       ja: '飛馳電気技術チームが24時間以内に二次保護図面およびCADデータを作成します。',
       es: 'Feichi Electrical entrega diagramas de protección secundaria y planos CAD en 24 horas.',
