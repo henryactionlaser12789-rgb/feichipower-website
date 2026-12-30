@@ -2257,9 +2257,10 @@ The low-voltage protection unit of the KBSGZY substation features:
     week: 11,
     slug: 'epc-single-line-diagram-sld-engineering-design-checklist',
     category: 'standards',
-    categoryLabel: { en: 'Standards, E-House & Grid Compliance', zh: '预制舱、标准与电网并网', ja: '規格・プレハブ局舎', es: 'Normas, Cabinas y Red' },
+    categoryLabel: { en: 'Standards, E-House & Grid Compliance', zh: '预制舱、标准与电网并网', ja: '規格・プレハブ局舎', es: 'Normas, Cabinas y Red', ru: 'Стандарты, блочные здания и соответствие сетям' },
     title: {
       en: 'Single-Line Diagram (SLD) Design Checklist for EPC Contractors: From Utility Grid Infeed to Terminal Distribution Panels',
+      ru: 'Чек-лист проектирования однолинейной схемы (SLD) для EPC-подрядчиков: от ввода от сети до конечных распределительных щитов',
       zh: '工程总包（EPC）电气一次系统图（SLD）设计审核清单：从高压电网进线到终端低压动力分配全流程',
       ja: 'EPC事業者のための単線結線図（SLD）設計・照査チェックリスト：高圧引込から端末配電盤まで',
       es: 'Lista de Verificación de Diagramas Unifilares (SLD) para Contratistas EPC: Desde la Red de Media Tensión hasta Cuadros Terminales',
@@ -2273,20 +2274,23 @@ The low-voltage protection unit of the KBSGZY substation features:
     },
     author: {
       en: 'Feichi Engineering & Technical Dept (Lead: Henry)',
+      ru: 'Инженерно-технический отдел Feichi (руководитель: Henry)',
       zh: '飞驰电气技术工程部（总工/外贸对接人：Henry）',
       ja: '飛馳電気 技術部門（担当：Henry）',
       es: 'Departamento Técnico Feichi (Lead: Henry)',
     },
     standards: 'IEC 60617 / IEEE 141 (Red Book) / IEC 60364 / GB 50052',
-    readTime: { en: '14 Min Read', zh: '14 分钟深度阅读', ja: '所要时间：14分', es: '14 Min de Lectura' },
+    readTime: { en: '14 Min Read', zh: '14 分钟深度阅读', ja: '所要时间：14分', es: '14 Min de Lectura', ru: '14 мин чтения' },
     summary: {
       en: 'A step-by-step engineering verification protocol for primary single-line diagrams (SLD), covering busbar capacity calculations, CT/PT accuracy classes (0.2S vs 5P20), transformer inrush discrimination, and fault loop impedance.',
+      ru: 'Пошаговый инженерный протокол проверки первичных однолинейных схем (SLD): расчёт пропускной способности шин, классы точности ТТ/ТН (0.2S и 5P20), отстройка от броска тока намагничивания и сопротивление петли КЗ.',
       zh: '为海外电气工程师与 EPC 项目经理制定的系统化一次系统图（SLD）审核协议：涵盖母线载流量校核、互感器精度等级选择（计量0.2S级与保护5P20级）、电压降与短路选择性配合。',
       ja: '単線結線図（SLD）の設計・照査マニュアル：母線容量、変成器精度クラス（0.2S / 5P20）、短絡保護協調、電圧降下計算の要点を網羅。',
       es: 'Protocolo de verificación para diagramas unifilares: dimensionamiento de barras, clases de precisión en TC/TT y selectividad de protecciones.',
     },
     sec1Title: {
       en: '1. Infeed Architecture & Instrument Transformer Accuracy Classes',
+      ru: '1. Архитектура ввода и классы точности измерительных трансформаторов',
       zh: '1. 高压进线架构与互感器精度等级（计量 0.2S 级 vs 保护 5P20 级）选型原则',
       ja: '1. 高圧引込構成と計器用変成器（計量用0.2S vs 保護用5P20）の選定',
       es: '1. Arquitectura de Entrada y Clases de Precisión de Transformadores de Medida',
@@ -2297,6 +2301,11 @@ The low-voltage protection unit of the KBSGZY substation features:
 • Metering Core (Class 0.2S / 0.5S with low saturation factor $FS \\le 5$): Protects sensitive revenue meters during short-circuit faults.
 • Protection Core (Class 5P20 or 10P20 with Accuracy Limit Factor $ALF = 20$): Ensures non-saturated linear reproduction of fault currents up to 20 times rated current for microprocessor overcurrent and differential relays.
 2. Voltage Transformer (PT) Configurations: Open-delta for ground fault zero-sequence voltage ($3U_0$) detection and star-grounded configuration for line-to-line revenue metering.`,
+      ru: `Основой любой первичной схемы высокого напряжения является вводная ячейка. Грамотная SLD должна определять:
+1. Обмотки трансформаторов тока (ТТ):
+• Измерительная обмотка (класс 0.2S / 0.5S с низким коэффициентом предельной кратности $FS \\le 5$): защищает чувствительные коммерческие счётчики при КЗ.
+• Обмотка релейной защиты (класс 5P20 или 10P20 с коэффициентом предельной кратности $ALF = 20$): обеспечивает без насыщения линейное воспроизведение токов КЗ до 20-кратного номинала для микропроцессорных защит от перегрузки и дифференциальных защит.
+2. Схемы трансформаторов напряжения (ТН): разомкнутый треугольник для обнаружения напряжения нулевой последовательности ($3U_0$) при замыкании на землю и схема «звезда с заземлённой нейтралью» для коммерческого учёта линейных напряжений.`,
       zh: `高压一次系统图的基石是进线柜与计量保护回路。一份规范的 SLD 必须明确标注：
 1. 电流互感器（CT）多绕组划分：
 • 计量绕组（0.2S 级或 0.5S 级，仪表保安系数 $FS \\le 5$）：在发生短路时铁芯迅速饱和，保护高精度的电网电度表不被大电流烧毁。
@@ -2307,6 +2316,7 @@ The low-voltage protection unit of the KBSGZY substation features:
     },
     sec2Title: {
       en: '2. Busbar Ampacity Calculation & Skin Effect Derating Factor',
+      ru: '2. Расчёт нагрузочной способности шин и коэффициент снижения из-за поверхностного эффекта',
       zh: '2. 主母线载流量热稳定计算与集肤效应（Skin Effect）修正',
       ja: '2. 主母線許容電流計算と表皮効果補正',
       es: '2. Cálculo de Ampacidad de Embarrados y Efecto Pelicular',
@@ -2317,6 +2327,11 @@ The low-voltage protection unit of the KBSGZY substation features:
 $$I_{rated} = I_0 \\cdot k_t \\cdot k_p \\cdot k_s$$
 
 Where $I_0$ is open-air DC current capacity, $k_t$ is ambient temperature derating factor ($k_t = 0.82$ for $50^\\circ\\text{C}$ tropical ambient), $k_p$ is enclosure ventilation coefficient, and $k_s$ accounts for AC eddy current concentration on conductor edges (critical for currents $> 2000\\text{ A}$).`,
+      ru: `Медные шины внутри закрытого распределительного устройства должны рассчитываться с учётом температуры окружающей среды (стандарт $40^\\circ\\text{C}$), числа параллельных полос и поверхностного эффекта на переменном токе ($k_s$):
+
+$$I_{rated} = I_0 \\cdot k_t \\cdot k_p \\cdot k_s$$
+
+где $I_0$ — длительно допустимый ток на открытом воздухе при постоянном токе, $k_t$ — коэффициент снижения по температуре окружающей среды ($k_t = 0.82$ для тропических $50^\\circ\\text{C}$), $k_p$ — коэффициент вентиляции оболочки, $k_s$ учитывает концентрацию вихревых токов на краях проводника (критично для токов $> 2000\\text{ A}$).`,
       zh: `封闭开关柜内部的铜母线载流量必须综合考虑环境温度（基准 40℃）、多条并联布置方式以及交流集肤效应系数（$k_s$）：
 
 $$I_{rated} = I_0 \\cdot k_t \\cdot k_p \\cdot k_s$$
@@ -2327,12 +2342,14 @@ $$I_{rated} = I_0 \\cdot k_t \\cdot k_p \\cdot k_s$$
     },
     sec3Title: {
       en: '3. 8-Point Comprehensive SLD Engineering Verification Checklist',
+      ru: '3. Комплексный чек-лист проверки SLD из 8 пунктов',
       zh: '3. 飞驰工程部 8 步一次系统图审核清单',
       ja: '3. SLD 8ステップ設計照査チェックリスト',
       es: '3. Lista de Verificación en 8 Puntos para el Diagrama Unifilar',
     },
     tableHeaders: {
       en: ['Checklist Item', 'Verification Standard', 'Key Engineering Focus & Action'],
+      ru: ['Пункт проверки', 'Нормативная база', 'Ключевой предмет проверки и действие'],
       zh: ['审核关键节点', '参考执行标准', '核心工程核查重点与修正措施'],
       ja: ['照査項目', '適用基準', '設計検証のポイント'],
       es: ['Punto de Control', 'Norma Aplicable', 'Foco de Ingeniería'],
@@ -2347,6 +2364,16 @@ $$I_{rated} = I_0 \\cdot k_t \\cdot k_p \\cdot k_s$$
         ['6. Reactive Power Compensation', 'IEC 61921', 'Ensure 7% or 14% detuned reactors are added if THD-V > 3.0%'],
         ['7. Earthing & Neutral System (TN-S/IT)', 'IEC 60364-4-41', 'Verify 4-pole vs 3-pole breaker selection for dual source transfer'],
         ['8. Surge Protection Devices (SPD)', 'IEC 61643-11', 'Install Class I+II surge arresters at main incomer with remote telemetry'],
+      ],
+      ru: [
+        ['1. Пропускная способность ввода и уровень КЗ', 'IEC 60909', 'Проверить соответствие тока КЗ сети Ik" (например, 25 кА / 31,5 кА) отключающей способности вакуумного выключателя'],
+        ['2. Мощность и сопротивление трансформатора', 'IEC 60076', 'Проверить Uk % и группу соединений (Dyn11 — стандарт для подавления гармоник)'],
+        ['3. Класс дугостойкости КРУ', 'IEC 62271-200', 'Убедиться, что для коридоров безопасности персонала указан класс IAC AFLR'],
+        ['4. Нагрузка и точность ТТ/ТН', 'IEC 61869-2/3', 'Рассчитать суммарную нагрузку VA с учётом сопротивления вторичных кабелей'],
+        ['5. Селективное отключение главного автомата НН', 'IEC 60947-2', 'Согласовать выдержку времени ACB (Isd, tsd) с характеристиками нижестоящих MCCB'],
+        ['6. Компенсация реактивной мощности', 'IEC 61921', 'Предусмотреть реакторы с расстройкой 7 % или 14 %, если THD-V > 3,0 %'],
+        ['7. Система заземления и нейтрали (TN-S/IT)', 'IEC 60364-4-41', 'Проверить выбор 4-полюсного или 3-полюсного автомата при переключении двух источников'],
+        ['8. Устройства защиты от импульсных перенапряжений (SPD)', 'IEC 61643-11', 'Установить ОПН класса I+II на главном вводе с дистанционной сигнализацией'],
       ],
       zh: [
         ['1. 电网进线容量与短路水平', 'IEC 60909 / GB 15576', '核实电网短路开断容量（如 25kA/31.5kA）与进线断路器参数匹配'],
@@ -2375,6 +2402,7 @@ $$I_{rated} = I_0 \\cdot k_t \\cdot k_p \\cdot k_s$$
     },
     sec4Title: {
       en: '4. Feichi Engineering Support & 24-Hour SLD Review Turnaround',
+      ru: '4. Инженерная поддержка Feichi и проверка SLD за 24 часа',
       zh: '4. 飞驰电气工程支持与 24 小时一次系统图免费审核通道',
       ja: '4. 24時間以内の単線結線図レビューサービス',
       es: '4. Servicio de Revisión de Diagramas Unifilares en 24 Horas',
@@ -2390,6 +2418,18 @@ $$I_{rated} = I_0 \\cdot k_t \\cdot k_p \\cdot k_s$$
           title: 'Overseas Tender & Bidding Document Preparation',
           recommend: 'Send: Client Technical Specification & Single-Line Draft',
           reason: 'We provide full compliance cross-referencing, equipment datasheets, and cost estimation.',
+        },
+      ],
+      ru: [
+        {
+          title: 'Строительство нового промышленного объекта (гринфилд)',
+          recommend: 'Отправить: эскизную схему AutoCAD (.dwg) + таблицу нагрузок',
+          reason: 'Наши инженеры-электрики оптимизируют мощность трансформаторов, характеристики автоматов и компоновку шин.',
+        },
+        {
+          title: 'Подготовка к зарубежному тендеру',
+          recommend: 'Отправить: технические требования заказчика и черновик однолинейной схемы',
+          reason: 'Мы предоставим полную таблицу соответствия, паспорта оборудования и оценку стоимости.',
         },
       ],
       zh: [
@@ -2431,12 +2471,14 @@ $$I_{rated} = I_0 \\cdot k_t \\cdot k_p \\cdot k_s$$
     },
     ctaTitle: {
       en: 'Submit Your Project SLD for 24-Hour Engineering Review',
+      ru: 'Отправьте SLD вашего проекта на инженерную проверку за 24 часа',
       zh: '提交您的一次系统接线图（SLD），获取 24 小时免费工程审查与报价',
       ja: '単線結線図（SLD）の無料技術診断・見積依頼',
       es: 'Enviar Diagrama Unifilar (SLD) para Revisión Técnica Gratuita',
     },
     ctaDesc: {
       en: 'Send your project schematics to Lead Henry at Feichi Electrical via WhatsApp or email for prompt engineering verification.',
+      ru: 'Пришлите схемы проекта руководителю Henry в Feichi Electrical через WhatsApp или email для быстрой инженерной проверки.',
       zh: '将您的图纸或负荷清单发送至技术负责人 Henry（WhatsApp / 邮箱），我们将在 24 小时内提供专业的审核优化意见与技术方案。',
       ja: '担当のHenryまで図面をお送りください。24時間以内に技術回答とお見積もりを作成します。',
       es: 'Envíe sus esquemas al Ing. Henry en Feichi para una revisión técnica completa.',
