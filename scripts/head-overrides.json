@@ -2258,5 +2258,9 @@
   "/ru/resources/35kv-photovoltaic-step-up-substation-harmonic-and-inrush-design": {
     "title": "СЭС 35 кВ: гармоники и бросок тока намагничивания | Feichi",
     "description": "Выбор параметров солнечной подстанции 35 кВ: двойная расщеплённая обмотка 0,8 кВ, Uk 8–12 %, торможение по 2-й гармонике, POW и THDi < 3 % по IEEE 519."
+  },
+  "/ru/resources/epc-single-line-diagram-sld-engineering-design-checklist": {
+    "title": "SLD для EPC: чек-лист из 8 пунктов и классы ТТ | Feichi",
+    "description": "Проверка однолинейной схемы: классы ТТ 0.2S/5P20, расчёт шин с skin-эффектом, координация ACB/MCCB, IAC AFLR, компенсация гармоник и SPD."
   }
 }

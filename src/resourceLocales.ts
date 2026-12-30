@@ -18,7 +18,7 @@ export const RESOURCE_LOCALES: Record<string, string[]> = {
   'ccteg-psa-nitrogen-generation-and-coal-mine-safety-sizing-guide': ['en', 'es', 'ja', 'zh'],
   'dual-power-ats-and-fast-bus-transfer-bzt-system-guide': ['en', 'es', 'ja', 'zh'],
   'ehouse-prefabricated-modular-substation-engineering-guide': ['en', 'es', 'ja', 'zh'],
-  'epc-single-line-diagram-sld-engineering-design-checklist': ['en', 'es', 'ja', 'zh'],
+  'epc-single-line-diagram-sld-engineering-design-checklist': ['en', 'es', 'ja', 'ru', 'zh'],
   'european-vs-american-compact-substation-sizing-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'gcs-vs-gck-vs-mns-low-voltage-drawout-switchgear-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide': ['en', 'es', 'ja', 'ru', 'zh'],
