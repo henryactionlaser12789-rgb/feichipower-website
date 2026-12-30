@@ -59,22 +59,22 @@ export const week25Whitepaper: WhitepaperItem = {
     en: `In modern utility-scale transmission and heavy industrial power grids (110kV to 220kV), power transformer no-load losses ($P_0$) and sound power levels are primary lifecycle cost (TCO) drivers.
 
 Feichi High-Voltage Transformers utilize state-of-the-art 7-Step Step-Lap core topology:
-• Premium Laser-Treated Domain-Refined Silicon Steel: Fabricated using 0.23mm and 0.27mm high-permeability cold-rolled grain-oriented (CRGO) electrical steel sheets ($23\text{Q110} / 27\text{Q120}$), achieving saturation flux densities up to $1.70\text{T} \sim 1.72\text{T}$.
+• Premium Laser-Treated Domain-Refined Silicon Steel: Fabricated using 0.23mm and 0.27mm high-permeability cold-rolled grain-oriented (CRGO) electrical steel sheets ($23\\text{Q110} / 27\\text{Q120}$), achieving saturation flux densities up to $1.70\\text{T} \\sim 1.72\\text{T}$.
 • 7-Step Step-Lap Mitered Stacking: By staggering the longitudinal lamination overlaps across 7 micro-steps at each corner joint, magnetic flux transfers smoothly across air gaps with minimal localized saturation and eddy-current vortex formation.
 • Measurable Engineering Gains:
-  1. No-Load Loss ($P_0$) reduced by $18\% \sim 23\%$ compared to standard IEC 60076 and Russian GOST 52719 benchmarks.
+  1. No-Load Loss ($P_0$) reduced by $18\% \\sim 23\%$ compared to standard IEC 60076 and Russian GOST 52719 benchmarks.
   2. No-Load Exciting Current ($I_0$) reduced by over $40\%$, dramatically slashing system reactive power draw.
-  3. Acoustic Noise Level reduced by $6 \sim 10\text{ dB(A)}$, satisfying strict substation boundary environmental regulations ($<58\text{ dB(A)}$ at 2 meters).
+  3. Acoustic Noise Level reduced by $6 \\sim 10\\text{ dB(A)}$, satisfying strict substation boundary environmental regulations ($<58\\text{ dB(A)}$ at 2 meters).
 • Rigorous Rigid Clamping: Non-magnetic stainless steel tie-plates and epoxy-impregnated glass-ribbon banding prevent lamination vibration under continuous electromagnetic excitation.`,
     zh: `在 110kV 与 220kV 区域主干电网、高载能重工业冶炼及大型新能源汇集枢纽中，主电力变压器的空载损耗（$P_0$）、负载损耗（$P_k$）与运行声级是决定全生命周期综合拥有成本（TCO）与电网能效评级的核心指标。
 
 飞驰电气 110kV–220kV 大型电力变压器采用先进的 7 级阶梯步进叠片（7-Step Step-Lap）铁芯制造工艺：
-• 顶级高导磁晶粒取向激光细化硅钢片：选用 0.23mm / 0.27mm 超薄高导磁冷轧取向硅钢片（牌号 $23\text{Q110} / 27\text{Q120}$），磁通密度设计裕度合理控制在 $1.68\text{T} \sim 1.72\text{T}$，避免强励磁时进入深度饱和区。
+• 顶级高导磁晶粒取向激光细化硅钢片：选用 0.23mm / 0.27mm 超薄高导磁冷轧取向硅钢片（牌号 $23\\text{Q110} / 27\\text{Q120}$），磁通密度设计裕度合理控制在 $1.68\\text{T} \\sim 1.72\\text{T}$，避免强励磁时进入深度饱和区。
 • 7 级 Step-Lap 全斜阶梯步进搭接结构：在铁芯边柱与上下铁轭的搭接处，将传统单一接缝分解为 7 层微阶梯渐变错位，使交变磁通在层间过渡时平滑分流，彻底消除接缝局部的畸变磁通涡流与漏磁热点。
 • 显著的工程性能收益：
-  1. 空载损耗（$P_0$）相比国际 IEC 60076 基础值及俄罗斯 ГОСТ 52719 标称值显著降低 $18\% \sim 23\%$，每年为电网减少数十万度无谓线损电耗。
+  1. 空载损耗（$P_0$）相比国际 IEC 60076 基础值及俄罗斯 ГОСТ 52719 标称值显著降低 $18\% \\sim 23\%$，每年为电网减少数十万度无谓线损电耗。
   2. 空载励磁电流（$I_0$）大幅下降 $40\%$ 以上，极大减轻电网侧无功无功潮流负担。
-  3. 铁芯电磁振动与本体噪声降低 $6 \sim 10\text{ dB(A)}$，满载运行本体噪声稳定控制在 $58\text{ dB(A)}$ 以下，完全符合严苛的城市变电站与工业环保声学标准。
+  3. 铁芯电磁振动与本体噪声降低 $6 \\sim 10\\text{ dB(A)}$，满载运行本体噪声稳定控制在 $58\\text{ dB(A)}$ 以下，完全符合严苛的城市变电站与工业环保声学标准。
 • 无冲孔全绑扎刚性夹紧体系：采用非磁性高强度不锈钢拉板配合环氧无纬玻璃粘带整体绑扎，杜绝冲孔引起的局部磁通畸变，确保经过长途铁路/陆运颠簸后铁芯紧固力矩无衰减。`,
     ja: `110kV〜220kV送電網および大規模受変電設備において、主変圧器の無負荷損（P0）と運転騒音はTCO（総所有コスト）を決定づける最重要ファクターです。飛馳電気は最先端の0.23mm/0.27mm高透磁率レーザー細化珪素鋼板を採用し、7段Step-Lap階段状積厚工法を導入。磁束の急激な屈曲と局所渦電流を抑制することで、無負荷損失を標準IEC/GOST比で約20%削減、励磁電流を40%低減、運転騒音を6〜10dB(A)静音化（58dB(A)以下）を実現しています。`,
     es: 'En subestaciones principales de 110kV a 220kV, las pérdidas en vacío (P0) y el nivel de ruido determinan la eficiencia del sistema. Los transformadores Feichi integran núcleos de acero al silicio de grano orientado con tratamiento láser de 0.23mm montados con técnica Step-Lap de 7 escalones. Esto reduce las pérdidas en vacío entre un 18% y un 23%, disminuye la corriente de excitación en más de un 40% y atenúa el ruido electromagnético de 6 a 10 dB(A) frente a diseños tradicionales.',

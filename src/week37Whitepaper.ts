@@ -43,7 +43,7 @@ export const week37Whitepaper: WhitepaperItem = {
   },
   summary: {
     en: 'An authoritative technical whitepaper on 10kV, 20kV, and 35kV Medium-Voltage Air-Core Dry-Type Current-Limiting Series & Shunt Reactors (Russian GOST series RTOS, RTST, RBKS; Chinese FE-CLR-10/35 series) for urban high-fault distribution substations, thermal/hydro generator feeder outlets, heavy industrial metallurgical arc furnace lines, and harmonic filter capacitor banks (rated continuous current 630A to 4000A, inductive reactance $X_L = 0.1\\,\\Omega \\sim 2.5\\,\\Omega$, percentage reactance $x_k = 3\\% \\sim 12\\%$). Benchmarking international leaders Trench Group (Germany/Austria), Coilcraft (USA), and Russian pioneer JSC SVEL Group (Yekaterinburg), this dossier explores: 1) Physical mechanics of short-circuit current suppression—inserting calibrated series inductive reactance to clamp 50kA prospective utility grid short-circuit currents down below 25kA, protecting downstream medium-voltage switchgear and avoiding costly circuit breaker upgrades; 2) Spatial magnetic field distribution analysis using Biot-Savart integrals to determine mandatory safe clearance distances from surrounding steel building frames, transformer tanks, and rebar concrete ($B_{stray} < 5.0\\text{ mT}$) to prevent severe eddy-current inductive overheating ($T_{steel} < 65^\\circ\\text{C}$); 3) High-grade multi-strand insulated aluminum/copper transposed conductors encapsulated in vacuum-pressure impregnated (VPI) high-modulus glass-fiber epoxy resin with Class H/F insulation (180°C/155°C); 4) Siberian Arctic -50°C cantilever mechanical bending withstand under massive electrodynamic peak forces ($I_{peak} \\ge 100\\text{kA}$); and 5) Complete PJSC Rosseti dry-type reactor Опросный лист questionnaire templates.',
-    zh: '系统阐述 10kV、20kV 与 35kV 中高压干式空心限流串联电抗器与无功并联电抗器（俄标 РТОС, РТСТ, РБКС 系列；国标飞驰 FE-CLR-10/35 系列）在城市大容量高短路容量枢纽变电站、大型火电/水电发电机出线端、重型冶金电弧炉母线分段及高压滤波电容器组中的核心限流保护机理与工程选型规范（额定连续通流能力 630A 至 4000A，电抗阻抗值 $X_L = 0.1\,\Omega \sim 2.5\,\Omega$，百分比电抗率 $x_k = 3\% \sim 12\%$）。深度对标德国/奥地利 Trench Group（全球空心电抗器技术发源地）、美国 Coilcraft 以及俄罗斯叶卡捷琳堡成套电气巨头 Группа «СВЭЛ»（РТОС 系列），重点解析：1）短路电流物理抑制机理——通过串联高线性度无铁芯电抗，将上级电网高达 50kA 的极端短路电流瞬时深度压制在 25kA 安全开断范围以内，大幅降低出线中置柜断路器开断负荷，节省全站开关设备重置改造成本；2）基于毕奥-萨伐尔（Biot-Savart）积分定律的空间漏磁场三维解析模型，精确计算周围钢结构建筑物、变压器油箱及地面钢筋网的磁场安全净距（严格控制交变漏磁密 $B_{stray} < 5.0\text{ mT}$），彻底消除闭合金属回路涡流电磁感应发热隐患（结构温升 $T_{steel} < 65^\circ\text{C}$）；3）真空压力浸漆（VPI）无碱玻璃纤维高模量连续环氧树脂封装与多股换位铝/铜导线绝缘系统（H/F 级 180°C/155°C 耐温）；4）西伯利亚 -50°C 极寒工况下支柱瓷瓶/复合绝缘子承受高达 $I_{peak} \ge 100\text{kA}$ 峰值冲击电动力时的悬臂抗弯力学刚度；以及 5）符合俄罗斯国家电网 ПАО «Россети» 与海关联盟 ТР ТС 004/2011 认证的《Опросный лист на реактор токоограничивающий сухой РТОС-10 / РТОС-35》工程选型技术规范。',
+    zh: '系统阐述 10kV、20kV 与 35kV 中高压干式空心限流串联电抗器与无功并联电抗器（俄标 РТОС, РТСТ, РБКС 系列；国标飞驰 FE-CLR-10/35 系列）在城市大容量高短路容量枢纽变电站、大型火电/水电发电机出线端、重型冶金电弧炉母线分段及高压滤波电容器组中的核心限流保护机理与工程选型规范（额定连续通流能力 630A 至 4000A，电抗阻抗值 $X_L = 0.1\,\\Omega \\sim 2.5\,\\Omega$，百分比电抗率 $x_k = 3\% \\sim 12\%$）。深度对标德国/奥地利 Trench Group（全球空心电抗器技术发源地）、美国 Coilcraft 以及俄罗斯叶卡捷琳堡成套电气巨头 Группа «СВЭЛ»（РТОС 系列），重点解析：1）短路电流物理抑制机理——通过串联高线性度无铁芯电抗，将上级电网高达 50kA 的极端短路电流瞬时深度压制在 25kA 安全开断范围以内，大幅降低出线中置柜断路器开断负荷，节省全站开关设备重置改造成本；2）基于毕奥-萨伐尔（Biot-Savart）积分定律的空间漏磁场三维解析模型，精确计算周围钢结构建筑物、变压器油箱及地面钢筋网的磁场安全净距（严格控制交变漏磁密 $B_{stray} < 5.0\\text{ mT}$），彻底消除闭合金属回路涡流电磁感应发热隐患（结构温升 $T_{steel} < 65^\\circ\\text{C}$）；3）真空压力浸漆（VPI）无碱玻璃纤维高模量连续环氧树脂封装与多股换位铝/铜导线绝缘系统（H/F 级 180°C/155°C 耐温）；4）西伯利亚 -50°C 极寒工况下支柱瓷瓶/复合绝缘子承受高达 $I_{peak} \\ge 100\\text{kA}$ 峰值冲击电动力时的悬臂抗弯力学刚度；以及 5）符合俄罗斯国家电网 ПАО «Россети» 与海关联盟 ТР ТС 004/2011 认证的《Опросный лист на реактор токоограничивающий сухой РТОС-10 / РТОС-35》工程选型技术规范。',
     ja: '10kV/20kV/35kV 乾式空心限流リアクトルおよび分路リアクトル（ロシアGOST РТОС/РТСТ/РБКС、飛馳FE-CLR-10/35）の完全設計解説書（定格電流630A〜4000A、リアクタンス率3%〜12%）。ドイツTrench、米国Coilcraft、ロシアSVELをベンチマークし、50kA過大短絡電流の25kA以下への制限技術、ビオ・サバール積分による周囲鉄骨・変圧器への漏れ磁束渦電流発熱（<65℃）回避空間離隔距離設計、H種（180℃）高強度エポキシガラス繊維連続巻線、シベリア-50℃極寒9級耐震カンチレバー曲げ剛性、およびロシアRosseti標準Опросный лист問診票を網羅。',
     es: 'Expediente técnico de Reactores Limitadores de Corriente en Serie Tipo Seco de Núcleo de Aire 10kV–35kV (РТОС / РТСТ / FE-CLR-10/35) para subestaciones y centrales (630A a 4000A, $x_k = 3\\% \\sim 12\\%$). Limita corrientes de cortocircuito de 50kA a $<25\\text{kA}$ protegiendo interruptores de media tensión. Modela campos magnéticos dispersos para evitar calentamiento por inducción en estructuras de acero ($B < 5\\text{ mT}$), encapsulado en fibra de vidrio epoxi Clase H (180°C), resistencia a flexión a -50°C y cuestionarios oficiales de licitación.',
     ru: 'Полное техническое руководство по сухим токоограничивающим и фильтровым реакторам с воздушным сердечником серий РТОС, РТСТ, РБКС на напряжение 10, 20 и 35 кВ с номинальными токами 630-4000 А и индуктивным сопротивлением $X_L = 0.1-2.5$ Ом (процентное сопротивление $x_k = 3-12\\%$) по ГОСТ 14794-79 и СТО Россети. Рассмотрены: расчет ограничения ударных токов КЗ с 50 кА до безопасных 25 кА для разгрузки распределительных устройств; моделирование пространственного распределения полей рассеяния по закону Био-Савара для исключения вихревого нагрева металлоконструкций и арматуры ($B < 5.0$ мТл); монолитная изоляция обмоток стеклопластиком с пропиткой эпоксидным компаундом (класс нагревостойкости H 180°C); механическая прочность опорных изоляторов на изгиб при токах КЗ до 100 кА в условиях Сибири при -50°C (УХЛ1) и полный Опросный лист ПАО Россети.',
@@ -82,7 +82,7 @@ export const week37Whitepaper: WhitepaperItem = {
    - **核心物理优势**：空心结构内部绝无铁芯，磁导率恒为 $\\mu_0$，在承受 $50\\text{kA}$ 极端短路峰值电流冲击时电抗值绝不发生磁饱和衰减，具备 $100\\%$ 理想线性度。`,
     ja: '短絡容量が50kAを超える変電所において、空心直列限流リアクトル（X_L）を挿入することで下流短絡電流を25kA以下に確実に制限。鉄芯を持たない空心構造により大電流下でも磁気飽和ゼロ、インピーダンス直線性100%を維持。正常運転時の電圧降下率（feederで4〜8%、bus-tieで8〜12%）を最適設計します。',
     es: 'En subestaciones con corrientes de cortocircuito $>50\\text{kA}$, el reactor limitador en serie $X_L$ reduce la falla a $<25\\text{kA}$, evitando reemplazar los interruptores de media tensión. Al ser de núcleo de aire ($\\\\mu_r = 1$), la impedancia permanece 100% lineal sin saturación magnética, con una caída de tensión nominal controlada ($x_k = 4\\% \\sim 8\\%$).',
-    ru: 'При токах КЗ в энергосистеме свыше 50 кА установка сухого токоограничивающего реактора $X_L$ снижает ток КЗ до допустимого уровня отключающей способности выключателей ($\le 25$ кА). Воздушный сердечник гарантирует идеальную линейность индуктивности без насыщения при любых токах КЗ. Падение напряжения при номинальном токе поддерживается на уровне $x_k = 4-8\\%$ для фидеров и $8-12\\%$ для секционных реакторов.',
+    ru: 'При токах КЗ в энергосистеме свыше 50 кА установка сухого токоограничивающего реактора $X_L$ снижает ток КЗ до допустимого уровня отключающей способности выключателей ($\\le 25$ кА). Воздушный сердечник гарантирует идеальную линейность индуктивности без насыщения при любых токах КЗ. Падение напряжения при номинальном токе поддерживается на уровне $x_k = 4-8\\%$ для фидеров и $8-12\\%$ для секционных реакторов.',
   },
   sec2Title: {
     en: '2. Stray Magnetic Fields (Biot-Savart Model), Induced Structural Eddy Heating & Cantilever Electrodynamic Resonance at -50°C',
@@ -104,21 +104,21 @@ export const week37Whitepaper: WhitepaperItem = {
 2. **Electrodynamic Mechanical Withstand at -50°C (ГОСТ 14794-79 / УХЛ1)**:
    - During three-phase short circuits, inter-phase repulsive electromagnetic forces peak at $F_{peak} \\propto I_{peak}^2 / d_{phase}$ ($F_{peak} > 45\\text{ kN}$).
    - High-modulus cycloaliphatic epoxy resin encapsulation and high-strength porcelain/silicone post insulators provide cantilever bending strength exceeding $M_{bending} \\ge 16\\text{ kN}\\cdot\\text{m}$, fully validated under Siberian Arctic -50°C and 9-degree Richter seismic accelerations.`,
-    zh: `由于干式空心电抗器无铁芯导磁回路，全部主工作磁通经由电抗器线圈外部空气空间闭合，周围空间存在强交变漏磁场，极易在邻近闭合钢结构回路中感应出剧烈涡流并引发局部过热（甚至超过 $150^\circ\text{C}$ 烧损防腐漆与引燃电缆）。
+    zh: `由于干式空心电抗器无铁芯导磁回路，全部主工作磁通经由电抗器线圈外部空气空间闭合，周围空间存在强交变漏磁场，极易在邻近闭合钢结构回路中感应出剧烈涡流并引发局部过热（甚至超过 $150^\\circ\\text{C}$ 烧损防腐漆与引燃电缆）。
 
 **漏磁场空间积分模型与极寒高刚度力学架构**：
 1. **毕奥-萨伐尔空间漏磁场安全净距解析模型**：
-   - 半径 $R_c$、高 $H_c$ 的圆柱空心线圈在空间任意点 $(r, z)$ 激发的交变磁感应强度 $\vec{B}(\vec{r})$ 由数值椭圆积分确定：
-     $$\vec{B}(\vec{r}) = \frac{\mu_0}{4\pi} \oint \frac{I \cdot \mathrm{d}\vec{l} \times \vec{r}'}{|\vec{r}'|^3}$$
-   - 为确保周围闭合金属结构温升安全（按 IEC 60076-6 规范 $T_{steel} < 65^\circ\text{C}$），必须严格执行磁场安全隔离净距：
-     - 闭合金属回路（钢结构立柱、金属网栏）：净距 $D_{clearance} \ge (1.0 \sim 1.5) \cdot D_{reactor}$；
-     - 主变压器油箱、高压开关柜及控制屏：净距 $D_{clearance} \ge (1.5 \sim 2.0) \cdot D_{reactor}$。
+   - 半径 $R_c$、高 $H_c$ 的圆柱空心线圈在空间任意点 $(r, z)$ 激发的交变磁感应强度 $\\vec{B}(\\vec{r})$ 由数值椭圆积分确定：
+     $$\\vec{B}(\\vec{r}) = \\frac{\\mu_0}{4\\pi} \\oint \\frac{I \\cdot \\mathrm{d}\\vec{l} \\times \\vec{r}'}{|\\vec{r}'|^3}$$
+   - 为确保周围闭合金属结构温升安全（按 IEC 60076-6 规范 $T_{steel} < 65^\\circ\\text{C}$），必须严格执行磁场安全隔离净距：
+     - 闭合金属回路（钢结构立柱、金属网栏）：净距 $D_{clearance} \\ge (1.0 \\sim 1.5) \\cdot D_{reactor}$；
+     - 主变压器油箱、高压开关柜及控制屏：净距 $D_{clearance} \\ge (1.5 \\sim 2.0) \\cdot D_{reactor}$。
 2. **西伯利亚 -50°C 极寒悬臂抗弯力学刚度（ГОСТ 14794-79 / УХЛ1）**：
-   - 在发生三相短路瞬间，相间产生巨大的交变相间斥力与端部引线拉力（峰值电动力 $F_{peak} \propto I_{peak}^2 / d_{phase} > 45\text{ kN}$）；
-   - 采用高强度无碱玻璃纤维浸渍环氧树脂真空压力一体化固化包封，配合重型高抗弯支柱绝缘子，整机悬臂抗弯弯矩力学极限高达 $M_{bending} \ge 16\text{ kN}\cdot\text{m}$，在西伯利亚 -50°C 严寒与 9 度烈度地震加速度下无共振形变与绝缘开裂。`,
+   - 在发生三相短路瞬间，相间产生巨大的交变相间斥力与端部引线拉力（峰值电动力 $F_{peak} \\propto I_{peak}^2 / d_{phase} > 45\\text{ kN}$）；
+   - 采用高强度无碱玻璃纤维浸渍环氧树脂真空压力一体化固化包封，配合重型高抗弯支柱绝缘子，整机悬臂抗弯弯矩力学极限高达 $M_{bending} \\ge 16\\text{ kN}\\cdot\\text{m}$，在西伯利亚 -50°C 严寒与 9 度烈度地震加速度下无共振形变与绝缘开裂。`,
     ja: '空心リアクトルは鉄芯がないため外部空間に漏れ磁束が広がります。ビオ・サバール積分解析に基づき、周辺鉄骨や変圧器タンクへの安全離隔距離（リアクトル外径の1.0〜2.0倍）を確保し、渦電流過熱（<65℃）を完全防止。短絡時の45kN以上の相間電磁反発力に対し、エポキシガラス繊維モノリス構造と高強度支持がいしが16kN・m以上の曲げ剛性を発揮し、シベリア-50℃極寒でもクラックゼロを担保します。',
     es: 'Al carecer de núcleo ferroso, el flujo magnético se cierra por el aire. El modelo Biot-Savart define distancias libres ($1.0 \\sim 2.0$ veces el diámetro del reactor) para evitar calentamientos inductivos en estructuras metálicas ($<65^\\circ\\text{C}$). El encapsulado de fibra de vidrio epoxi y aisladores soporte de alta resistencia soportan fuerzas electrodinámicas de $>45\\text{ kN}$ y flexión de $\\ge 16\\text{ kN}\\cdot\\text{m}$ a -50°C en Siberia.',
-    ru: 'Поскольку сухие реакторы не имеют стального сердечника, рабочий магнитный поток замыкается через окружающее пространство. Расчет по закону Био-Савара определяет безопасные расстояния до замкнутых металлоконструкций и баков трансформаторов (1.0-2.0 диаметра реактора) для ограничения вихревого нагрева не более 65°C по ГОСТ 14794. Монолитная стеклопластиковая конструкция обмоток и опорные изоляторы выдерживают электродинамические усилия при КЗ более 45 кН и изгибающий момент $\ge 16$ кН·м при -50°C (УХЛ1).',
+    ru: 'Поскольку сухие реакторы не имеют стального сердечника, рабочий магнитный поток замыкается через окружающее пространство. Расчет по закону Био-Савара определяет безопасные расстояния до замкнутых металлоконструкций и баков трансформаторов (1.0-2.0 диаметра реактора) для ограничения вихревого нагрева не более 65°C по ГОСТ 14794. Монолитная стеклопластиковая конструкция обмоток и опорные изоляторы выдерживают электродинамические усилия при КЗ более 45 кН и изгибающий момент $\\ge 16$ кН·м при -50°C (УХЛ1).',
   },
   sec3Title: {
     en: '3. Technical Benchmarking Matrix: Feichi FE-CLR vs. Trench Group Dry-Type vs. Coilcraft Heavy Reactor vs. Russian SVEL RTOS',
@@ -231,12 +231,12 @@ export const week37Whitepaper: WhitepaperItem = {
     ],
     zh: [
       {
-        title: '特大城市枢纽变电站母联分段限流隔离（短路容量激增 $S_{sc} > 1500\text{ MVA}$）',
+        title: '特大城市枢纽变电站母联分段限流隔离（短路容量激增 $S_{sc} > 1500\\text{ MVA}$）',
         recommend: '选型推荐：飞驰 FE-CLR-10/35 母联干式空心电抗器（俄标 РТОС-10/1600-0.35Ω）',
         reason: '有效阻断相邻母线段短路故障电流横向倒灌，在保障多台主变并列运行供电可靠性的同时，彻底免除出线 25kA 开关柜昂贵的增容更换投资。',
       },
       {
-        title: '大型火电厂、水电站发电机机端 10.5kV/13.8kV 直配出线回路（$P > 50\text{MW}$）',
+        title: '大型火电厂、水电站发电机机端 10.5kV/13.8kV 直配出线回路（$P > 50\\text{MW}$）',
         recommend: '选型推荐：大容量干式空心串联电抗器 FE-CLR（俄标 РТСТ-10/3150-0.20Ω）',
         reason: '将发电机近区极端短路电流钳制在断路器安全开断范围内，连续载流 3150A 且品质因数 $Q > 35$，整机年运行发热损耗极低。',
       },
