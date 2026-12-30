@@ -689,12 +689,13 @@ $$Q_N = \\frac{Q_0 \\cdot (C_0 - C_1)}{C_1 - C_N} \\cdot K$$
     week: 4,
     slug: 'scb14-dry-type-vs-s20-oil-transformer-tco-and-loss-guide',
     category: 'substation',
-    categoryLabel: { en: 'Substation & Transformers', zh: '箱变与变压器系统', ja: '変電所・変圧器', es: 'Subestaciones y Transformadores' },
+    categoryLabel: { en: 'Substation & Transformers', zh: '箱变与变压器系统', ja: '変電所・変圧器', es: 'Subestaciones y Transformadores', ru: 'Подстанции и трансформаторы' },
     title: {
       en: 'SCB14 Cast Resin Dry-Type vs S20 Oil-Immersed Transformers: Total Cost of Ownership (TCO), No-Load Loss & Fire Safety Selection Guide',
       zh: 'SCB14 环氧树脂干式变压器 vs S20 节能油变：全生命周期成本（TCO）、空载损耗与防火等级工程选型指南',
       ja: 'SCB14 モールド乾式変圧器 vs S20 省エネ油入変圧器：TCO・無負荷損・防災性能比較',
       es: 'Transformadores Secos SCB14 vs Baño de Aceite S20: Costo Total (TCO), Pérdidas y Seguridad contra Fuego',
+      ru: 'Сухие трансформаторы SCB14 с литой изоляцией и масляные S20: полная стоимость владения (TCO), потери холостого хода и пожарная безопасность',
     },
     eyebrow: {
       en: 'FE-EFF-04 / ECO-DESIGN TRANSFORMER EFFICIENCY',
@@ -708,20 +709,23 @@ $$Q_N = \\frac{Q_0 \\cdot (C_0 - C_1)}{C_1 - C_N} \\cdot K$$
       zh: '飞驰电气技术工程部（总工/外贸对接人：Henry）',
       ja: '飛馳電気 技術部門（担当：Henry）',
       es: 'Departamento Técnico Feichi (Lead: Henry)',
+      ru: 'Инженерно-технический отдел Feichi (руководитель: Henry)',
     },
     standards: 'IEC 60076-11 vs IEC 60076-1 / GB 20052-2020 Level 1 Efficiency',
-    readTime: { en: '11 Min Read', zh: '11 分钟深度阅读', ja: '所要時間：11分', es: '11 Min de Lectura' },
+    readTime: { en: '11 Min Read', zh: '11 分钟深度阅读', ja: '所要時間：11分', es: '11 Min de Lectura', ru: '11 мин чтения' },
     summary: {
       en: 'Detailed technical analysis comparing high-efficiency cast resin dry-type transformers (SCB14) against hermetically sealed oil transformers (S20), covering 10kV–35kV losses, F1 fire ratings, and 20-year energy payback.',
       zh: '深度对比SCB14一级能效环氧树脂干变与S20密封油浸式变压器的空载损耗、负载损耗、F1级阻燃特性及20年综合电费TCO投资回收期。',
       ja: 'SCB14モールド乾式とS20油入変圧器の損失低減率、F1難燃性、20年間の電力コスト回収計算（TCO）を分析。',
       es: 'Comparativa de pérdidas en vacío, clasificación F1 contra incendios y retorno de inversión a 20 años entre transformadores SCB14 y S20.',
+      ru: 'Детальный технический анализ: сравнение энергоэффективных сухих трансформаторов с литой эпоксидной изоляцией (SCB14) и герметичных масляных трансформаторов (S20) — потери при 10–35 кВ, класс пожарной безопасности F1 и срок окупаемости по электроэнергии за 20 лет.',
     },
     sec1Title: {
       en: '1. Core Loss Physics: Amorphous vs High-Permeability Silicon Steel',
       zh: '1. 磁路损耗机理：高导磁取向硅钢片与空载损耗降幅分析',
       ja: '1. コア損失物理：高配向性ケイ素鋼板による無負荷損削減',
       es: '1. Física de Pérdidas en el Núcleo y Reducción de Pérdidas en Vacío',
+      ru: '1. Физика потерь в магнитопроводе: аморфная сталь и высокопроницаемая кремнистая сталь',
     },
     sec1Text: {
       en: `Under China's national mandatory energy standard GB 20052-2020 (aligned with EU EcoDesign Tier 2 and IEC standards), power transformers must meet strict efficiency tiers.
@@ -736,12 +740,18 @@ SCB14 系列环氧树脂浇注干式变压器采用激光刻痕高导磁晶粒�
 S20 油浸式变压器得益于优质变压器油优异的自然对流散热性能，空载与负载损耗更低，但其在室内安装时必须配套建设防爆事故储油坑与泡沫灭火系统。`,
       ja: `高配向性ケイ素鋼板とステップラップ接合により、SCB14は従来のSCB10比で無負荷損失を30%以上削減。S20は油冷による高い熱効率を誇る一方、防火ピット設備が必要です。`,
       es: `El transformador SCB14 emplea chapa magnética orientada con corte a 45° reduciendo las pérdidas en vacío un 30% frente a modelos tradicionales SCB10.`,
+      ru: `Согласно национальному обязательному стандарту КНР по энергоэффективности GB 20052-2020 (гармонизированному с EU EcoDesign Tier 2 и IEC), силовые трансформаторы должны соответствовать строгим уровням КПД.
+
+Сухой трансформатор SCB14 использует лазерно-насечённую высокопроницаемую текстурированную кремнистую сталь (например, 23Q110 или 20Q085) со ступенчатым соединением step-lap под 45°. Это снижает потери холостого хода (гистерезис и вихревые токи) примерно на 15 % по сравнению с SCB13 и более чем на 30 % по сравнению с прежними SCB10.
+
+Масляный трансформатор S20 обеспечивает ещё меньшие потери холостого хода благодаря лучшему отводу тепла минеральным маслом, что допускает более высокую магнитную индукцию без локальных перегревов. Однако масляные установки требуют решений по удержанию пролива и противопожарной защите.`,
     },
     sec2Title: {
       en: '2. Fire Safety & Environmental Classifications (F1 / C2 / E2)',
       zh: '2. 防火阻燃与环境适应等级（F1 / C2 / E2）解析',
       ja: '2. 防災・耐環境性能評価（F1 / C2 / E2）',
       es: '2. Seguridad contra Fuego y Clasificación Ambiental (F1 / C2 / E2)',
+      ru: '2. Пожарная безопасность и классы условий эксплуатации (F1 / C2 / E2)',
     },
     sec2Text: {
       en: `According to IEC 60076-11:
@@ -754,18 +764,24 @@ S20 油浸式变压器得益于优质变压器油优异的自然对流散热性�
 • 环境等级 E2 级：可承受重度冷凝水滴落、高湿度盐雾及重度工业粉尘侵蚀。`,
       ja: `IEC 60076-11基準：F1難燃性（自消性・有害ガスフリー）、C2耐寒性（-25℃対応）、E2耐環境性（結露・塩害対応）を満たし、都市重要施設に最適。`,
       es: `Certificación IEC 60076-11 F1 (autoextinguible, sin halógenos tóxicos), C2 (-25°C) y E2 (alta resistencia a condensación y salinidad).`,
+      ru: `Согласно IEC 60076-11:
+• Класс поведения при пожаре F1: сертифицированный самозатухающий материал; при внешнем воздействии огня не выделяет токсичных галогенов и густого едкого чёрного дыма. Обязателен для высотных зданий, метрополитена, больниц и объектов атомной энергетики.
+• Климатический класс C2: надёжная работа при температуре до −25 °C без растрескивания изоляции.
+• Класс условий окружающей среды E2: устойчивость к интенсивной промышленной конденсации, соляному туману и сильному загрязнению.`,
     },
     sec3Title: {
       en: '3. Technical Parameter Comparison: SCB14 Dry vs S20 Oil (1000 kVA Example)',
       zh: '3. 1000 kVA 变压器核心电气参数与损耗对比',
       ja: '3. 1000kVA 変圧器の主要パラメータ比較',
       es: '3. Parámetros Técnicos y Pérdidas (Ejemplo 1000 kVA)',
+      ru: '3. Сравнение технических параметров: сухой SCB14 и масляный S20 (пример 1000 кВА)',
     },
     tableHeaders: {
       en: ['Engineering Metric', 'SCB14-1000/10 (Cast Resin Dry)', 'S20-1000/10 (Hermetic Oil-Immersed)'],
       zh: ['核心工程指标', 'SCB14-1000/10 (环氧树脂干变)', 'S20-1000/10 (全密封节能油变)'],
       ja: ['指標項目', 'SCB14-1000/10 (モールド乾式)', 'S20-1000/10 (油入変圧器)'],
       es: ['Parámetro', 'SCB14-1000/10 (Seco Encapsulado)', 'S20-1000/10 (Aceite Sellado)'],
+      ru: ['Инженерный показатель', 'SCB14-1000/10 (сухой с литой изоляцией)', 'S20-1000/10 (герметичный масляный)'],
     },
     tableRows: {
       en: [
@@ -806,12 +822,24 @@ S20 油浸式变压器得益于优质变压器油优异的自然对流散热性�
         ['Pérdidas en Carga (Pk)', '7,800 W', '7,200 W'],
         ['Requisitos Anti-incendios', 'Sin foso de aceite (directo en sala)', 'Foso de recogida de aceite obligatorio'],
       ],
+      ru: [
+        ['Номинальная мощность', '1 000 кВА', '1 000 кВА'],
+        ['Сочетание напряжений', '10 (или 20) / 0,4 кВ', '10 (или 20, 35) / 0,4 кВ'],
+        ['Группа соединения', 'Dyn11 (стандарт)', 'Dyn11 (стандарт)'],
+        ['Потери холостого хода (P0)', '1 770 Вт (низкое потребление в режиме ожидания)', '1 120 Вт (сверхнизкие потери в стали)'],
+        ['Потери короткого замыкания (Pk при 120 °C / 75 °C)', '7 800 Вт', '7 200 Вт'],
+        ['Напряжение короткого замыкания (Uk)', '6,0 %', '4,5 %'],
+        ['Способ охлаждения', 'AN (естественное воздушное) / AF (принудительное, +40 %)', 'ONAN (естественное масляное и воздушное)'],
+        ['Класс нагревостойкости изоляции', 'Класс F (155 °C) / класс H (180 °C)', 'Класс A (105 °C) с минеральным маслом'],
+        ['Требуемые системы пожаротушения', 'Не требуются (прямая установка внутри помещений)', 'Обязательны маслоприёмник и противопожарные стены'],
+      ],
     },
     sec4Title: {
       en: '4. Decision Matrix: CapEx vs OpEx Lifecycle Evaluation',
       zh: '4. 选型决策：初始投资（CapEx）与运行能耗（OpEx）综合权衡',
       ja: '4. 導入コスト（CapEx）と維持費（OpEx）の総合評価',
       es: '4. Evaluación de Inversión Inicial (CapEx) vs Operación (OpEx)',
+      ru: '4. Матрица выбора: оценка CapEx и OpEx за жизненный цикл',
     },
     scenarios: {
       en: [
@@ -862,18 +890,32 @@ S20 油浸式变压器得益于优质变压器油优异的自然对流散热性�
           reason: 'Menor costo inicial y óptima disipación térmica para carga base continua.',
         },
       ],
+      ru: [
+        {
+          title: 'Внутренние подстанции и коммерческие здания высокой плотности',
+          recommend: 'Выбор: сухой трансформатор SCB14',
+          reason: 'Устраняет маслопожарные риски и снижает затраты на противопожарные строительные преграды до 25 %.',
+        },
+        {
+          title: 'Наружная тяжёлая промышленность и сетевые подстанции большой мощности',
+          recommend: 'Выбор: масляный трансформатор S20',
+          reason: 'Ниже стоимость оборудования, больше тепловой запас по перегрузке и сверхнизкие потери холостого хода при круглосуточной базовой нагрузке.',
+        },
+      ],
     },
     ctaTitle: {
       en: 'Request Transformer Loss Calculations & Factory Test Reports',
       zh: '获取变压器型式试验报告、损耗实测数据与出厂检验单',
       ja: '変圧器試験成績書・損失計算書のご請求',
       es: 'Solicitar Informes de Ensayos y Cálculo de Pérdidas de Transformador',
+      ru: 'Запросить расчёт потерь трансформатора и протоколы заводских испытаний',
     },
     ctaDesc: {
       en: 'Contact Lead Henry at Feichi Electrical for complete SCB14 / S20 datasheets, dimension drawings, and customized voltage ratio designs.',
       zh: '联系飞驰电气外贸技术负责人 Henry，获取完整的变压器外形尺寸 CAD 图纸、阻抗电压定制方案与出厂检验报告。',
       ja: '飛馳電気のHenryまでお問い合わせください。寸法図および試験レポートを提出します。',
       es: 'Contacte a Henry en Feichi para planos dimensionales y cotización formal.',
+      ru: 'Свяжитесь с руководителем Henry в Feichi Electrical, чтобы получить полные технические данные SCB14 / S20, габаритные чертежи и индивидуальные сочетания напряжений.',
     },
   },
   {
