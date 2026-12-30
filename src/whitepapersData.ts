@@ -969,9 +969,10 @@ S20 油浸式变压器得益于优质变压器油优异的自然对流散热性�
     week: 5,
     slug: 'modular-e-house-prefabricated-cabin-hvac-and-c5m-corrosion-guide',
     category: 'standards',
-    categoryLabel: { en: 'Standards, E-House & Grid Compliance', zh: '预制舱、标准与电网并网', ja: '規格・プレハブ局舎', es: 'Normas, Cabinas y Red' },
+    categoryLabel: { en: 'Standards, E-House & Grid Compliance', zh: '预制舱、标准与电网并网', ja: '規格・プレハブ局舎', es: 'Normas, Cabinas y Red', ru: 'Стандарты, блочные здания и соответствие сетям' },
     title: {
       en: 'Pre-fabricated Modular E-House (Substation Cabin) HVAC & C5-M Anti-Corrosion Thermal Simulation for Coastal & Desert Solar Farms',
+      ru: 'Модульные E-House (блочные подстанции): расчёт HVAC и антикоррозионная защита C5-M для прибрежных и пустынных солнечных электростанций',
       zh: '智能预制舱式变电站（E-House）：C5-M 重防腐外壳与沿海/荒漠光伏电站暖通温控热仿真设计',
       ja: 'プレハブ変電局舎（E-House）：C5-M高耐候防食構造と過酷環境向け空調・熱シミュレーション設計',
       es: 'Cabinas Modulares E-House: Protección Anticorrosiva C5-M y Climatización HVAC para Plantas Solares',
@@ -985,20 +986,23 @@ S20 油浸式变压器得益于优质变压器油优异的自然对流散热性�
     },
     author: {
       en: 'Feichi Engineering & Technical Dept (Lead: Henry)',
+      ru: 'Инженерно-технический отдел Feichi (руководитель: Henry)',
       zh: '飞驰电气技术工程部（总工/外贸对接人：Henry）',
       ja: '飛馳電気 技術部門（担当：Henry）',
       es: 'Departamento Técnico Feichi (Lead: Henry)',
     },
     standards: 'ISO 12944 (C5-M Heavy Marine) / IEC 60529 (IP54/IP55) / GB/T 17467',
-    readTime: { en: '13 Min Read', zh: '13 分钟深度阅读', ja: '所要时间：13分', es: '13 Min de Lectura' },
+    readTime: { en: '13 Min Read', zh: '13 分钟深度阅读', ja: '所要时间：13分', es: '13 Min de Lectura', ru: '13 мин чтения' },
     summary: {
       en: 'Structural engineering principles of containerized E-Houses, including double-layer thermal barrier rockwool insulation, positive pressure sand filtration, and multi-tier industrial HVAC thermal balance.',
+      ru: 'Принципы проектирования контейнерных E-House: двухслойная теплоизоляция из каменной ваты, приточная вентиляция с фильтрацией песка и баланс тепла промышленных систем HVAC.',
       zh: '深入解析集装箱式智能预制舱的双层隔热保温岩棉夹芯板结构、C5-M海工级重防腐涂层工艺、正压防尘风道与工业空调热平衡仿真算法。',
       ja: 'コンテナ型E-Houseの二重断熱構造、ISO 12944 C5-M防食塗装、正圧防塵ファン、熱流体解析による空調設計を解説。',
       es: 'Ingeniería estructural de E-Houses prefabricadas: aislamiento en lana de roca, pintura marina C5-M y climatización industrial.',
     },
     sec1Title: {
       en: '1. Heavy-Duty Structural Enclosure: Double-Skin Panel & C5-M Anti-Corrosion Coating',
+      ru: '1. Несущая оболочка повышенной прочности: двухслойные панели и покрытие C5-M',
       zh: '1. 舱体机械结构：双层镀锌钢板夹芯岩棉与 ISO 12944 C5-M 重防腐工艺',
       ja: '1. 耐久構造：二重鋼板サンドイッチパネルとC5-M防食塗装',
       es: '1. Envolvente Estructural: Paneles Dobles y Recubrimiento C5-M',
@@ -1013,6 +1017,15 @@ Feichi's prefabricated cabins adopt a structural frame constructed from high-ten
 4. Aliphatic Polyurethane Topcoat: DFT ≥ 60 µm providing UV resistance and gloss retention (Total System DFT ≥ 240 µm).
 
 Inside the walls, 75mm–100mm high-density hydrophobic rockwool (density ≥ 120 kg/m³, Class A1 non-combustible) ensures thermal conductivity $\\lambda \\le 0.038\ \\text{W/(m}\\cdot\\text{K)}$.`,
+      ru: `Блочные электротехнические здания (E-House), применяемые на прибрежных ветропарках или в пустынных солнечных электростанциях с высокой засолённостью, подвергаются экстремальной коррозии и перепадам температур (от −40 °C до +55 °C).
+
+Каркас E-House Feichi — из высокопрочной конструкционной стали (Q355B) с гофрированными стеновыми панелями. Лакокрасочное покрытие проходит 4-ступенчатую морскую защиту по ISO 12944 C5-M:
+1. Дробеструйная очистка: шероховатость Sa 2.5 (40–75 мкм).
+2. Цинконаполненный эпоксидный грунт: толщина сухого слоя (DFT) ≥ 80 мкм.
+3. Промежуточный эпоксидный слой с железной слюдкой (MIO): DFT ≥ 100 мкм для барьерной непроницаемости.
+4. Алифатический полиуретановый финиш: DFT ≥ 60 мкм, стойкость к УФ и сохранение блеска (суммарно DFT ≥ 240 мкм).
+
+Внутри стен — 75–100 мм гидрофобизированной каменной ваты высокой плотности (≥ 120 кг/м³, класс A1 негорючий), теплопроводность $\\lambda \\le 0.038\\ \\text{W/(m}\\cdot\\text{K)}$.`,
       zh: `部署在沿海潮湿盐雾环境（如海上风电陆上集控中心）或高温强紫外荒漠（如中东/西北大型光伏基地）的智能预制舱，面临着严苛的腐蚀与巨大昼夜温差（-40℃ 至 +55℃）。
 
 飞驰电气预制舱主体框架采用 Q355B 高强度耐候型钢，墙体为双层防腐热镀锌压型钢板。全舱外表面严格执行 ISO 12944 C5-M（高盐雾高湿度重工业腐蚀环境）四道防护涂装工艺：
@@ -1027,6 +1040,7 @@ Inside the walls, 75mm–100mm high-density hydrophobic rockwool (density ≥ 12
     },
     sec2Title: {
       en: '2. HVAC Thermal Load Calculation & Positive Pressure Micro-climate Management',
+      ru: '2. Расчёт тепловой нагрузки HVAC и управление микроклиматом с избыточным давлением',
       zh: '2. 暖通热负荷平衡计算与正压防沙微气候管理',
       ja: '2. 空調熱負荷計算と正圧防塵換気システム',
       es: '2. Cálculo de Carga Térmica HVAC y Gestión de Presión Positiva',
@@ -1037,6 +1051,11 @@ Inside the walls, 75mm–100mm high-density hydrophobic rockwool (density ≥ 12
 $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
 
 To maintain switchgear temperature within the optimal range of 15°C–25°C, dual industrial-grade redundant HVAC units with automatic master/slave failover are installed. In addition, an intelligent positive-pressure air supply system maintains cabin interior pressure at +20 to +50 Pa relative to outside, completely preventing fine sand and moisture ingress through door gaskets.`,
+      ru: `Суммарная внутренняя тепловая нагрузка $Q_{total}$ в работающем E-House складывается из электрических потерь оборудования, солнечного нагрева и теплопередачи через ограждающие конструкции:
+
+$$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
+
+Для поддержания температуры КРУ в оптимальном диапазоне 15–25 °C устанавливаются два промышленных кондиционера с автоматическим переключением «основной/резервный». Кроме того, интеллектуальная система приточной вентиляции поддерживает в кабине избыточное давление +20…+50 Па относительно окружающей среды, полностью предотвращая попадание мелкого песка и влаги через уплотнители дверей.`,
       zh: `预制舱内部总热负荷 $Q_{total}$ 由一次电气设备运行热损耗、舱体外壁太阳辐射吸热及围护结构对流传热组成：
 
 $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
@@ -1047,12 +1066,14 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
     },
     sec3Title: {
       en: '3. Technical Specification Matrix: Feichi Modular E-House Series',
+      ru: '3. Матрица технических характеристик: модульные E-House Feichi',
       zh: '3. 飞驰模块化预制舱系列规格参数表',
       ja: '3. プレハブE-House主要仕様',
       es: '3. Especificaciones de Cabinas Modulares E-House',
     },
     tableHeaders: {
       en: ['Design Parameter', 'Standard 20ft E-House', 'Standard 40ft E-House', 'Custom Multi-Modular Splice Cabin'],
+      ru: ['Параметр конструкции', 'Стандартный E-House 20 футов', 'Стандартный E-House 40 футов', 'Заказной многомодульный блок'],
       zh: ['设计参数项目', '标准 20 尺预制舱 (6.0m)', '标准 40 尺预制舱 (12.2m)', '定制双拼/多联大型配电舱'],
       ja: ['設計パラメータ', '標準 20ft 局舎', '標準 40ft 局舎', '多連結カスタム大型局舎'],
       es: ['Parámetro', 'E-House Estándar 20ft', 'E-House Estándar 40ft', 'Cabina Modular Personalizada'],
@@ -1066,6 +1087,15 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
         ['Internal Cabin Capacity', 'Hosts 6–8 MV/LV Switchgear panels', 'Hosts 12–18 MV/LV Switchgear panels', 'Complete Substation (HV + Trafo + LV + SCADA)'],
         ['HVAC Cooling Capacity', '2 × 5 kW (1+1 Redundant)', '2 × 12 kW (1+1 Redundant)', 'Multi-zone VRV / 4 × 15 kW Precision Units'],
         ['Positive Pressure System', '+30 Pa with Multi-stage G4/F7 filter', '+30 Pa with Multi-stage G4/F7 filter', '+50 Pa with F9 Chemical Sand Filter'],
+      ],
+      ru: [
+        ['Габариты (Д × Ш × В)', '6 058 × 2 800 × 3 200 мм', '12 192 × 3 000 × 3 400 мм', 'до 24 000 × 6 000 × 3 800 мм'],
+        ['Степень защиты оболочки', 'IP54 / IP55 (IEC 60529)', 'IP54 / IP55', 'IP55 / IP56'],
+        ['Класс антикоррозионной защиты', 'ISO 12944 C5-M (тяжёлая морская)', 'ISO 12944 C5-M', 'ISO 12944 C5-M / CX (экстремальная)'],
+        ['Класс огнестойкости изоляции', 'Класс A1 негорючий (каменная вата)', 'Класс A1 негорючий', 'Класс A1 негорючий'],
+        ['Вместимость кабины', '6–8 панелей КРУ среднего/низкого напряжения', '12–18 панелей КРУ среднего/низкого напряжения', 'Полная подстанция (ВН + трансформатор + НН + SCADA)'],
+        ['Холодопроизводительность HVAC', '2 × 5 кВт (резервирование 1+1)', '2 × 12 кВт (резервирование 1+1)', 'Многозональная VRV / 4 × 15 кВт прецизионных блоков'],
+        ['Система избыточного давления', '+30 Па с двухступенчатым фильтром G4/F7', '+30 Па с двухступенчатым фильтром G4/F7', '+50 Па с химическим противопесочным фильтром F9'],
       ],
       zh: [
         ['外形尺寸 (长×宽×高)', '6,058 × 2,800 × 3,200 mm', '12,192 × 3,000 × 3,400 mm', '最大可扩展至 24,000 × 6,000 × 3,800 mm'],
@@ -1091,6 +1121,7 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
     },
     sec4Title: {
       en: '4. Factory Plug-and-Play Commissioning & Logistics Advantages',
+      ru: '4. Заводская готовность к подключению и логистические преимущества',
       zh: '4. 出厂前预装调试与现场“即插即用”交付优势',
       ja: '4. 工場出荷前全数試験と現場「プラグ＆プレイ」納入',
       es: '4. Ventajas de Entrega "Plug-and-Play" y Ahorro en Obra',
@@ -1106,6 +1137,18 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
           title: 'Port Terminals & Coastal Chemical Plants',
           recommend: 'Heavy C5-M Coated Cabin with Bottom Cable Penetration Seals',
           reason: 'Resists constant salt spray, chemical vapor attack, and high humidity, ensuring 25-year design lifespan.',
+        },
+      ],
+      ru: [
+        {
+          title: 'Удалённые объекты возобновляемой энергетики (СЭС / ВЭС)',
+          recommend: 'Предварительно собранный E-House со всеми испытаниями на заводе',
+          reason: 'Сокращает сроки монтажа на площадке более чем на 70 % и снижает нехватку квалифицированного персонала в отдалённых районах.',
+        },
+        {
+          title: 'Портовые терминалы и прибрежные химические заводы',
+          recommend: 'Кабина с покрытием C5-M и герметичными вводами кабелей снизу',
+          reason: 'Противостоит постоянному соляному туману, химическим парам и высокой влажности, обеспечивая 25-летний срок службы.',
         },
       ],
       zh: [
@@ -1147,12 +1190,14 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
     },
     ctaTitle: {
       en: 'Request E-House Structural CAD Layouts & HVAC Thermal Reports',
+      ru: 'Запросить CAD-планировки E-House и тепловые расчёты HVAC',
       zh: '获取智能预制舱结构施工 CAD 图、暖通热平衡计算书与海运装箱方案',
       ja: 'E-House 構造CAD図面・空調熱計算書・輸送計画のご請求',
       es: 'Solicitar Planos Estructurales E-House y Cálculo de Climatización',
     },
     ctaDesc: {
       en: 'Our engineering department (led by Henry) will provide cabin layout drawings, container shipping splits, and complete quotation within 24 hours.',
+      ru: 'Наш инженерный отдел (руководитель — Henry) предоставит планировки кабины, схему разбивки для транспортировки и полное предложение в течение 24 часов.',
       zh: '飞驰电气技术团队将在 24 小时内为您提供预制舱内部屏柜排布图、海运拆分吊装方案与正式技术报价单。',
       ja: '飛馳電気技術チームが24時間以内に局舎レイアウト図面および詳細見積を提出します。',
       es: 'Feichi Electrical proporciona planos de distribución y cotización en 24 horas.',
