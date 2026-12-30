@@ -1208,9 +1208,10 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
     week: 6,
     slug: 'gcs-vs-gck-vs-mns-low-voltage-drawout-switchgear-guide',
     category: 'switchgear',
-    categoryLabel: { en: 'MV/LV Switchgear & Protection', zh: '高低压开关柜与保护', ja: 'スイッチギア・保護継电', es: 'Celdas de MT/BT y Protección' },
+    categoryLabel: { en: 'MV/LV Switchgear & Protection', zh: '高低压开关柜与保护', ja: 'スイッチギア・保護継电', es: 'Celdas de MT/BT y Protección', ru: 'КРУ среднего и низкого напряжения и релейная защита' },
     title: {
       en: 'GCS vs GCK vs MNS Low-Voltage Draw-out Switchgear: Horizontal Busbar Dynamics & Motor Control Center (MCC) Protection Coordination',
+      ru: 'GCS, GCK и MNS — низковольтные выкатные шкафы: динамика горизонтальных шин и координация защиты двигателей (MCC)',
       zh: 'GCS / GCK / MNS 低压抽出式开关柜深度对比：水平母线后置架构与马达控制中心（MCC）保护级差配合',
       ja: '低圧引出形スイッチギア比較（GCS / GCK / MNS）：母線配置とモータコントロールセンタ（MCC）保護協調',
       es: 'Celdas de Baja Tensión GCS vs GCK vs MNS: Distribución de Embarrados y Protección en Centros de Control de Motores (MCC)',
@@ -1224,20 +1225,23 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
     },
     author: {
       en: 'Feichi Engineering & Technical Dept (Lead: Henry)',
+      ru: 'Инженерно-технический отдел Feichi (руководитель: Henry)',
       zh: '飞驰电气技术工程部（总工/外贸对接人：Henry）',
       ja: '飛馳電気 技術部門（担当：Henry）',
       es: 'Departamento Técnico Feichi (Lead: Henry)',
     },
     standards: 'IEC 61439-2 / GB/T 7251.12',
-    readTime: { en: '12 Min Read', zh: '12 分钟深度阅读', ja: '所要时间：12分', es: '12 Min de Lectura' },
+    readTime: { en: '12 Min Read', zh: '12 分钟深度阅读', ja: '所要时间：12分', es: '12 Min de Lectura', ru: '12 мин чтения' },
     summary: {
       en: 'Comparative analysis of modular low-voltage draw-out switchboard architectures (20mm vs 25mm modular pitch), drawer mechanical interlocks, and 50kA/80kA short-circuit thermal dynamics for industrial motor drives.',
+      ru: 'Сравнительный анализ модульных низковольтных выкатных распределительных устройств (шаг 20 и 25 мм), механических блокировок выкатных блоков и термической динамики 50/80 кА для промышленных электроприводов.',
       zh: '系统对比 GCS（后置母线高密度抽屉）、GCK 与 MNS 低压成套开关柜的模数设计（20mm/25mm）、抽屉三工位机械联锁及大容量电动机回路短路热稳定配合。',
       ja: 'GCS・GCK・MNS低圧スイッチギアのバスバー配置、引出ユニット（20mm/25mmモジュール）、50kA短絡耐力、モータ保護協調を比較。',
       es: 'Comparación técnica de celdas de BT extraíbles GCS, GCK y MNS, diseño modular, enclavamientos mecánicos y dinámica de cortocircuito.',
     },
     sec1Title: {
       en: '1. Topological Differences: Top-Mounted vs Rear-Mounted Main Busbars',
+      ru: '1. Топологические различия: верхнее и заднее расположение сборных шин',
       zh: '1. 母线系统拓扑结构差异：顶置母线 vs 平行后置母线',
       ja: '1. 主母線トポロジー：上部配置 vs 背面水平配置',
       es: '1. Diferencias Topológicas: Embarrado Superior vs Posterior',
@@ -1247,6 +1251,10 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
 • GCS Architecture: Utilizes rear-flat-lying horizontal busbars. This layout isolates cable compartments to the right and drawer units to the left, enabling superior heat dissipation and high drawer density (up to 22 half-unit circuits per 800mm cabinet).
 • GCK Architecture: Features top-mounted horizontal busbars with vertical busbars running behind drawers. It offers robust mechanical strength at a lower fabrication cost.
 • MNS Architecture: Employs a standardized 25mm 'C' profile framework with high modularity and full Form 4b separation.`,
+      ru: `Низковольтные выкатные распределительные устройства — основа промышленных центров управления двигателями (MCC). Три распространённые архитектуры имеют различные тепловые и компоновочные характеристики:
+• Архитектура GCS: горизонтальные шины расположены плашмя в задней части. Такая компоновка отделяет кабельный отсек справа, а выкатные блоки слева, обеспечивая лучшее охлаждение и высокую плотность блоков (до 22 полублочных присоединений на шкаф 800 мм).
+• Архитектура GCK: горизонтальные шины установлены сверху, вертикальные шины проходят за выкатными блоками. Высокая механическая прочность при меньшей стоимости изготовления.
+• Архитектура MNS: стандартизованный каркас из C-профиля 25 мм, высокая модульность и полное разделение Form 4b.`,
       zh: `低压抽出式成套开关设备是工业自动化与马达控制中心（MCC）的心脏。三大主流低压柜型在母线布局与热稳定性上各有特点：
 • GCS 柜型：采用水平母线平后置对称排列架构。母线室置于柜后，功能单元室在左，电缆室在右，上下通风对流极佳，支持 1/2 单元高密度抽屉（单柜最多容纳 22 个回路），是石化、电厂首选。
 • GCK 柜型：采用水平母线顶置结构，垂直母线位于抽屉后方，机械强度高且经济实用，常用于中小型工矿和建筑配电。
@@ -1256,6 +1264,7 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
     },
     sec2Title: {
       en: '2. Drawer Three-Position Mechanical Interlocking Dynamics',
+      ru: '2. Механика трёхпозиционной блокировки выкатного блока',
       zh: '2. 抽屉单元三工位机械闭锁动力学与插拔可靠性',
       ja: '2. 引出ユニット3位置（接続・試験・分離）インターロック機構',
       es: '2. Dinámica de Enclavamiento en 3 Posiciones del Módulo Extraíble',
@@ -1265,6 +1274,10 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
 1. Connected Position: Main and auxiliary circuits fully engaged.
 2. Test Position: Main isolating contacts disconnected; secondary auxiliary control contacts remain closed for relay logic testing.
 3. Disconnected Position: Both main and secondary circuits isolated; drawer can be padlocked for maintenance.`,
+      ru: `Ключевой показатель надёжности низковольтных выкатных шкафов — механизм перемещения блока. В GCS и MNS применяются трёхпозиционные механические фиксаторы:
+1. Рабочее положение: главные и вспомогательные цепи полностью соединены.
+2. Испытательное положение: главные разъединяющие контакты разомкнуты, вторичные вспомогательные контакты остаются замкнутыми для проверки релейной логики.
+3. Отсоединённое положение: главные и вторичные цепи разомкнуты, блок можно запереть на замок для обслуживания.`,
       zh: `低压抽出式开关柜的核心可靠性取决于抽屉机构的插拔寿命与闭锁精准度。飞驰 GCS 与 MNS 抽屉配置高精度三工位机械推进机构：
 1. 连接位置（工作状态）：主回路一次插件与二次控制插件完全闭合导通。
 2. 试验位置：一次主插件脱开安全隔离距离，二次微动辅助接点接通，可在断电状态下校验接触器与继电器二次回路。
@@ -1274,12 +1287,14 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
     },
     sec3Title: {
       en: '3. Technical Comparison Matrix: GCS vs GCK vs MNS',
+      ru: '3. Матрица сравнения: GCS, GCK и MNS',
       zh: '3. GCS、GCK 与 MNS 技术规格与电气参数对照表',
       ja: '3. GCS / GCK / MNS 仕様対比表',
       es: '3. Comparativa GCS vs GCK vs MNS',
     },
     tableHeaders: {
       en: ['Technical Specification', 'GCS Series (China Standard High-Density)', 'GCK Series (Industrial Robust)', 'MNS Series (Modular Global Standard)'],
+      ru: ['Технический параметр', 'Серия GCS (китайский стандарт, высокая плотность)', 'Серия GCK (промышленная, усиленная)', 'Серия MNS (модульный мировой стандарт)'],
       zh: ['核心技术指标', 'GCS 系列 (后置母线高密度型)', 'GCK 系列 (顶置母线实用型)', 'MNS 系列 (模数化全隔离型)'],
       ja: ['設計パラメータ', 'GCS シリーズ', 'GCK シリーズ', 'MNS シリーズ'],
       es: ['Parámetro Técnico', 'Serie GCS', 'Serie GCK', 'Serie MNS'],
@@ -1293,6 +1308,15 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
         ['Max Drawer Circuits per Cabinet', '22 Circuits (Half-Unit Drawers)', '9 Circuits (1-Unit Drawers)', '22 Circuits (Quarter/Half Units)'],
         ['Enclosure Ingress Rating', 'IP30 / IP40', 'IP30 / IP40', 'IP30 / IP42 / IP54'],
         ['Internal Separation Form', 'Form 3b / Form 4a', 'Form 3b', 'Form 4b (Highest Separation)'],
+      ],
+      ru: [
+        ['Модульный шаг (E)', '20 мм (1E = 20 мм)', '25 мм (1E = 25 мм)', '25 мм (8E = 200 мм)'],
+        ['Максимальный ток главных шин', 'до 4 000 A', 'до 3 150 A', 'до 6 300 A'],
+        ['Ток кратковременной стойкости (Icw / 1 с)', '50 кА / 80 кА', '50 кА', '50 кА / 80 кА / 100 кА'],
+        ['Пиковый ток КЗ (Ipk)', '105 кА / 176 кА', '105 кА', '105 кА / 176 кА / 220 кА'],
+        ['Максимум блоков на шкаф', '22 присоединения (полублоки)', '9 присоединений (блоки 1E)', '22 присоединения (1/4 или 1/2)'],
+        ['Степень защиты оболочки', 'IP30 / IP40', 'IP30 / IP40', 'IP30 / IP42 / IP54'],
+        ['Форма внутреннего разделения', 'Form 3b / Form 4a', 'Form 3b', 'Form 4b (высшая степень)'],
       ],
       zh: [
         ['基准模数 (E)', '20 mm (1E = 20mm)', '25 mm (1模数 = 25mm)', '25 mm (8E = 200mm)'],
@@ -1320,6 +1344,7 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
     },
     sec4Title: {
       en: '4. Motor Protection Coordination & Short-Circuit Discrimination',
+      ru: '4. Координация защиты электродвигателей и селективность при КЗ',
       zh: '4. 电动机回路保护级差配合与短路选择性设计',
       ja: '4. モータ保護協調と遮断器トリップ特性',
       es: '4. Coordinación de Protecciones y Selectividad en Motores',
@@ -1335,6 +1360,18 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
           title: 'Commercial Infrastructure & General Industrial Workshops',
           recommend: 'Pick: GCK Low-Voltage Switchgear',
           reason: 'Cost-effective, highly rugged mechanical build, easy field maintenance with standard MCCBs.',
+        },
+      ],
+      ru: [
+        {
+          title: 'Тяжёлая промышленность (нефтехимия, электростанции)',
+          recommend: 'Выбор: GCS или MNS с интеллектуальными реле защиты двигателей',
+          reason: 'Обеспечивает высокую плотность, непрерывную телеметрию и координацию типа 2, исключающую сваривание контакторов при КЗ.',
+        },
+        {
+          title: 'Коммерческая инфраструктура и промышленные мастерские',
+          recommend: 'Выбор: низковольтный шкаф GCK',
+          reason: 'Экономичная и прочная механическая конструкция, простое обслуживание со стандартными автоматическими выключателями.',
         },
       ],
       zh: [
@@ -1376,12 +1413,14 @@ $$Q_{total} = Q_{equip} + Q_{solar} + Q_{ambient} + Q_{lighting}$$
     },
     ctaTitle: {
       en: 'Request GCS / GCK Schematic Drawings & Drawer Layout Sizing',
+      ru: 'Запросить схемы GCS/GCK и расчёт компоновки выкатных блоков',
       zh: '获取 GCS / GCK 一次配电系统图、抽屉回路排布表与技术报价',
       ja: 'GCS / GCK 系統図・引出回路図面・見積依頼',
       es: 'Solicitar Diagramas Unifilares GCS/GCK y Distribución de Módulos',
     },
     ctaDesc: {
       en: 'Feichi Electrical provides complete primary and secondary schematics, motor starting sizing, and formal proposals within 24 hours.',
+      ru: 'Feichi Electrical предоставит полные первичные и вторичные схемы, расчёт пуска двигателей и официальное предложение в течение 24 часов.',
       zh: '飞驰电气技术工程部将在 24 小时内为您提供回路选型计算书、抽屉排布 CAD 图与正式报价。',
       ja: '飛馳電気技術チームが24時間以内に単線結線図およびモータ選定書を提出します。',
       es: 'El departamento técnico de Feichi entrega planos y propuesta formal en 24 horas.',

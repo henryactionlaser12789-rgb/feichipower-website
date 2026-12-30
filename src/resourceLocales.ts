@@ -20,7 +20,7 @@ export const RESOURCE_LOCALES: Record<string, string[]> = {
   'ehouse-prefabricated-modular-substation-engineering-guide': ['en', 'es', 'ja', 'zh'],
   'epc-single-line-diagram-sld-engineering-design-checklist': ['en', 'es', 'ja', 'zh'],
   'european-vs-american-compact-substation-sizing-guide': ['en', 'es', 'ja', 'ru', 'zh'],
-  'gcs-vs-gck-vs-mns-low-voltage-drawout-switchgear-guide': ['en', 'es', 'ja', 'zh'],
+  'gcs-vs-gck-vs-mns-low-voltage-drawout-switchgear-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'iec-62271-202-vs-gb-17467-substation-type-test-certification-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'ktp-substation-siberia-gost-selection-guide': ['en', 'es', 'ja', 'ru', 'zh'],
