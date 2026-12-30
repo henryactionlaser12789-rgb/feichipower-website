@@ -2246,5 +2246,9 @@
   "/ru/resources/kyn28-mv-switchgear-internal-arc-and-five-anti-interlock-guide": {
     "title": "KYN28A-12/24: IAC AFLR и блокировки «пять запретов» | Feichi",
     "description": "КРУ KYN28A-12 и KYN28A-24: отсеки и сброс давления при дуге, пять механических блокировок, таблица параметров 12/24 кВ и поправки на высоту и влажность."
+  },
+  "/ru/resources/modular-e-house-prefabricated-cabin-hvac-and-c5m-corrosion-guide": {
+    "title": "E-House: HVAC, избыточное давление и C5-M для СЭС | Feichi",
+    "description": "Модульные E-House для побережья и пустынь: покрытие ISO 12944 C5-M (DFT 240 мкм), 100 мм каменной ваты, кондиционеры 1+1 и подпор +30 Па против песка."
   }
 }

@@ -29,7 +29,7 @@ export const RESOURCE_LOCALES: Record<string, string[]> = {
   'mining-explosion-proof-mobile-substation-and-underground-distribution-guide': ['en', 'ru'],
   'mining-flameproof-mobile-substation-and-explosion-proof-vacuum-switchgear-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'mobile-modular-digital-substation-35kv-110kv-mmps-engineering-guide': ['en', 'ru'],
-  'modular-e-house-prefabricated-cabin-hvac-and-c5m-corrosion-guide': ['en', 'es', 'ja', 'zh'],
+  'modular-e-house-prefabricated-cabin-hvac-and-c5m-corrosion-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'neutral-grounding-resistor-and-arc-suppression-coil-design-guide': ['en', 'ru'],
   'outdoor-hv-disconnector-earthing-switch-ice-breaking-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'outdoor-hv-live-tank-dead-tank-circuit-breaker-trv-guide': ['en', 'es', 'ja', 'ru', 'zh'],
