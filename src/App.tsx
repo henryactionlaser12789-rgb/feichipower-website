@@ -9780,10 +9780,26 @@ const PRODUCT_UI_ES: Record<string, string> = {
   "FACTORY WITNESS & TESTING": "INSPECCIÓN Y PRUEBAS EN FÁBRICA",
   "Factory Acceptance Testing (FAT) with video live-stream verification or 3rd-party inspector witness (SGS / BV / TÜV).": "Pruebas de aceptación en fábrica (FAT) con verificación por video en vivo o presencia de inspector externo (SGS / BV / TÜV)."
 };
+const PRODUCT_UI_JA: Record<string, string> = {
+  "Engineering Specifications & Operational Parameters": "技術仕様・運用パラメータ",
+  "Feichi Electrical supports full engineering customization based on your voltage rating, short-circuit withstand requirements, installation footprint, environmental severity class, and component vendor list.": "Feichi Electricalは、電圧階級、短絡耐力要件、設置スペース、環境厳しさ区分、部品メーカー指定リストに基づくフルエンジニアリング対応が可能です。",
+  "Key Design & Engineering Highlights": "設計・エンジニアリングの特長",
+  "TECHNICAL DOSSIER & SYSTEM ARCHITECTURE": "技術資料・システム構成",
+  "Engineering FAQs & Technical Q&A": "技術FAQ・Q&A",
+  "Download Technical Catalog": "技術カタログをダウンロード",
+  "WhatsApp Engineering Line": "WhatsApp技術窓口",
+  "RECOMMENDED APPLICATIONS": "推奨用途",
+  "TECHNICAL SPECIFICATIONS & CAD": "技術仕様・CAD",
+  "Manufactured by Shenyang Feichi Electrical Equipment Co., Ltd.": "製造：瀋陽飛馳電気設備有限公司",
+  "Browse Engineering Whitepapers & CAD": "技術ホワイトペーパー・CADを見る",
+  "FACTORY WITNESS & TESTING": "工場立会検査・試験",
+  "Factory Acceptance Testing (FAT) with video live-stream verification or 3rd-party inspector witness (SGS / BV / TÜV).": "出荷前検査（FAT）はビデオライブ配信による確認、または第三者検査員（SGS / BV / TÜV）の立会いに対応します。"
+};
 function productUiLabel(key: string, locale: string): string {
   if (locale === 'zh') return PRODUCT_UI_ZH[key] || key;
   if (locale === 'ru') return PRODUCT_UI_RU[key] || key;
   if (locale === 'es') return PRODUCT_UI_ES[key] || key;
+  if (locale === 'ja') return PRODUCT_UI_JA[key] || key;
   return key;
 }
 
