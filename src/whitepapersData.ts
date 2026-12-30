@@ -2386,12 +2386,14 @@ Feichi BZT microcomputer relays utilize three prioritized transfer modes:
       zh: '极寒箱变与西伯利亚工程选型',
       ja: '極寒冷地変電所・シベリア仕様',
       es: 'Subestaciones para Climas Extremos de Siberia y CEI',
+      ru: 'Подстанции для экстремального холода Сибири и СНГ',
     },
     title: {
       en: 'Prefabricated Compact Substations (KTP / 2KTPN) for Siberian & CIS Extreme Climates: GOST 15150-69 UHL1 Engineering Selection Guide (-60°C to +40°C)',
       zh: '极寒与独联体工况预装式变电站（КТП/2КТПН）：ГОСТ 15150-69 УХЛ1 标准工程选型与西伯利亚油气矿山严苛环境技术白皮书',
       ja: 'シベリア・CIS極寒環境対応変電所（KTP / 2KTPN）：GOST 15150-69 UHL1 規格技術ガイド（-60℃〜+40℃）',
       es: 'Subestaciones Compactas (KTP / 2KTPN) para Climas Extremos de Siberia y CEI: Guía de Selección GOST 15150-69 UHL1 (-60°C a +40°C)',
+      ru: 'Комплектные подстанции (КТП / 2КТПН) для экстремальных климатических условий Сибири и СНГ: руководство по выбору по ГОСТ 15150-69 УХЛ1 (от −60 °C до +40 °C)',
     },
     eyebrow: {
       en: 'FE-CIS-13 / ГОСТ УХЛ1 COLD-CLIMATE ENGINEERING',
@@ -2405,6 +2407,7 @@ Feichi BZT microcomputer relays utilize three prioritized transfer modes:
       zh: '飞驰电气重工技术工程部（总工/外贸对接人：Henry）',
       ja: '飛馳電気 重工業技術部門（担当：Henry）',
       es: 'Departamento Técnico de Industria Pesada Feichi (Lead: Henry)',
+      ru: 'Инженерный отдел тяжёлой промышленности Feichi (руководитель: Henry / проекты СНГ)',
     },
     standards: 'ГОСТ 15150-69 (УХЛ1 / ХЛ1), ГОСТ 14695-80, ГОСТ 14693-90, ТР ТС 004/2011, ТР ТС 012/2011',
     readTime: {
@@ -2412,18 +2415,21 @@ Feichi BZT microcomputer relays utilize three prioritized transfer modes:
       zh: '15 分钟深度阅读',
       ja: '所要時間：15分',
       es: '15 Min de Lectura',
+      ru: '15 мин чтения',
     },
     summary: {
       en: 'In-depth technical breakdown of prefabricated transformer substations (KTP/2KTPN) engineered for Siberian permafrost, oilfields, and open-pit mining. Details thermal insulation enclosures (100mm PU sandwich), automatic PTC pre-heating de-icing systems, vacuum circuit breakers rated for -60°C, and standardized Russian Oprosny List integration.',
       zh: '深度解析专为西伯利亚永久冻土带、大型油气田与露天煤矿定制的 КТП / 2КТПН 预装式变电站工程方案。涵盖 100mm 阻燃聚氨酯保温舱体、PTC 智能梯级预热除湿系统、-60°C 极低温特种真空断路器选型及俄标《Опросный лист》（选型问卷）实战指南。',
       ja: 'シベリア永久凍土、油田、炭鉱向けKTP/2KTPN変電所の技術解説。100mm断熱構造、PTC自動予熱除湿、-60℃対応真空遮断器、GOST規格選定要領を網羅。',
       es: 'Guía técnica exhaustiva sobre subestaciones KTP/2KTPN para condiciones extremas de Siberia y minería de la CEI, aislamiento térmico de 100mm y normativa GOST.',
+      ru: 'Подробный технический разбор комплектных подстанций КТП/2КТПН для вечной мерзлоты, нефтегазовых месторождений и открытых горных работ Сибири. Рассмотрены теплоизолированные корпуса (сэндвич-панель 100 мм с ППУ), автоматические системы предварительного подогрева и осушения на базе ПТК, вакуумные выключатели в исполнении до −60 °C и интеграция со стандартным российским опросным листом.',
     },
     sec1Title: {
       en: '1. Climatic Category UHL1 / HL1 & Thermal Insulation Architecture (ГОСТ 15150-69)',
       zh: '1. 气候环境等级 УХЛ1 / ХЛ1 与舱体超厚复合保温架构（ГОСТ 15150-69）',
       ja: '1. 耐環境規格 UHL1 / HL1 と超高断熱キャビン構造（GOST 15150-69）',
       es: '1. Categoría Climática UHL1 / HL1 y Arquitectura Térmica Reforzada (GOST 15150-69)',
+      ru: '1. Климатическое исполнение УХЛ1 / ХЛ1 и конструкция теплозащитного корпуса (ГОСТ 15150-69)',
     },
     sec1Text: {
       en: `Substations deployed across Siberia, the Russian Far East, and Kazakhstan encounter ambient temperatures dipping to -60°C alongside severe snowdrifts and permafrost ground shifting. Standard IEC tropicalized enclosures fail rapidly due to seal embrittlement, oil condensation, and mechanism freezing.
@@ -2440,12 +2446,19 @@ Feichi KTP / 2KTPN substations employ a specialized ГОСТ 15150-69 УХЛ1 ar
 • 氟硅三道迷宫式密封：耐 -65°C 超低温特种氟硅橡胶发泡密封条，具备永久弹性回弹，确保全天候 IP54 防吹雪暴防护等级。`,
       ja: `シベリア・極寒地仕様のKTP/2KTPN変電所は、GOST 15150-69 UHL1に準拠。100mm厚ウレタン断熱パネル、耐凍土Iビームベースフレーム、-65℃対応特殊フッ素シリコンパッキンを採用し、-60℃の極寒環境下でも内部結露や機構凍結を完全防止します。`,
       es: `Las subestaciones KTP/2KTPN para Siberia cumplen la norma GOST 15150-69 UHL1 con envolvente aislada de 100mm de poliuretano ignífugo, base trineo reforzada para permafrost y juntas de fluorosilicona para -65°C.`,
+      ru: `Подстанции, эксплуатируемые в Сибири, на Дальнем Востоке России и в Казахстане, работают при температурах окружающего воздуха до −60 °C, при сильных снежных заносах и подвижках вечномёрзлых грунтов. Стандартные корпуса, рассчитанные на тропическое исполнение по IEC, быстро выходят из строя: уплотнения теряют эластичность, в отсеках конденсируется влага, а механизмы замерзают.
+
+Комплектные подстанции Feichi КТП / 2КТПН выполняются по специальной конструкции ГОСТ 15150-69 УХЛ1:
+• Двухстенный теплоизолированный корпус: изготавливается из горячеоцинкованной или атмосферостойкой стали Cor-Ten толщиной 2,0 мм с внутренним теплоизоляционным слоем 100 мм из огнестойкого пенополиуретана или минеральной ваты ($K \le 0.38\,\text{W}/(\text{m}^2\cdot\text{K})$).
+• Усиленное салазочное основание для вечномёрзлых грунтов: жёсткая сварная рама-сани из швеллера и двутавра 200–300 мм с антикоррозионным цинковым напылением ($\ge 120\,\mu\text{m}$), допускающая установку непосредственно на утрамбованный гравий или винтовые сваи без глубоких земляных работ.
+• Герметичное лабиринтное уплотнение: трёхконтурные прокладки из фторсиликоновой резины сохраняют эластичность до −65 °C и обеспечивают степень защиты IP54 от наметающего снега и пыли.`,
     },
     sec2Title: {
       en: '2. Multi-Stage Intelligent PTC Pre-Heating & Microclimate Management',
       zh: '2. 智能多梯级 PTC 自动预热与温湿度微气候管理系统',
       ja: '2. 多段階インテリジェントPTC予熱および湿度制御システム',
       es: '2. Sistema Inteligente de Precalentamiento PTC y Gestión de Microclima',
+      ru: '2. Многоступенчатый интеллектуальный предварительный подогрев ПТК и управление микроклиматом',
     },
     sec2Text: {
       en: `To guarantee instantaneous breaker tripping and digital relay reliability in -60°C weather, internal chamber temperatures must remain above -10°C at all times.
@@ -2462,18 +2475,26 @@ Feichi integrates an active dual-loop microclimate protection suite:
 • 辅助加热电源冗余备份：柜内 220V 辅助加热回路配备双回路冗余电源切换（站用变压器 + 外部自备应急发电机双进线）。`,
       ja: `内部空間を常に-10℃以上に維持するため、各室に1.5〜3.0kWのPTCセラミックヒーターを分散配置。外気温-15℃以下で電動ダンパーが自動密閉し、露点制御ヒーターにより結露を防止します。`,
       es: `Calefactores PTC cerámicos distribuidos de 1.5 a 3.0 kW con compuertas motorizadas herméticas mantienen los compartimentos por encima de -10°C evitando condensaciones y agarrotamientos mecánicos.`,
+      ru: `Чтобы гарантировать мгновенное срабатывание выключателей и надёжную работу цифровых терминалов релейной защиты при −60 °C, температура внутри отсеков должна постоянно поддерживаться выше −10 °C.
+
+Feichi применяет активный двухконтурный комплекс защиты микроклимата:
+• Ступенчатые керамические нагреватели ПТК: в отсеках высокого напряжения, трансформатора и низкого напряжения распределяются нагреватели принудительного обдува мощностью 1,5–3,0 кВт. При снижении температуры окружающей среды ниже −20 °C автоматически включаются контуры предварительного подогрева, поддерживающие оптимальную вязкость смазки механизмов.
+• Интеллектуальное осушение и воздушные заслонки: автоматические жалюзи с электроприводом герметично закрываются при температуре ниже −15 °C, исключая обратный заброс холодного воздуха; контроллер микроклимата отслеживает кривую точки росы и предотвращает конденсацию в период сезонных оттепелей.
+• Резервирование питания цепей обогрева: внутренние цепи обогрева 220 В переменного тока дополняются двумя независимыми вводами аварийного питания (отдельный трансформатор собственных нужд и ввод от внешнего резервного генератора).`,
     },
     sec3Title: {
       en: '3. Engineering Parameter Comparison: Standard IEC KTP vs Feichi Siberian Extreme Class (2KTPN-УХЛ1)',
       zh: '3. 核心工程参数对比：标准普通预装式变电站 vs 飞驰西伯利亚极寒重工型（2КТПН-УХЛ1）',
       ja: '3. 技術仕様比較：標準型変電所 vs 飛馳シベリア極寒重工仕様（2KTPN-UHL1）',
       es: '3. Comparativa Técnica: Subestación Estándar vs Modelo Siberian Heavy-Duty Feichi (2KTPN-UHL1)',
+      ru: '3. Сравнение инженерных параметров: стандартная подстанция по IEC и усиленное сибирское исполнение Feichi (2КТПН-УХЛ1)',
     },
     tableHeaders: {
       en: ['Engineering Parameter', 'Standard Tropical/IEC Substation', 'Feichi Siberian Heavy-Duty Class (2KTPN-УХЛ1)', 'Russian / CIS Standard (ГОСТ)'],
       zh: ['工程技术参数', '普通标准型预装式变电站 (IEC)', '飞驰西伯利亚极寒重工型 (2КТПН-УХЛ1)', '俄罗斯与独联体准入标准 (ГОСТ)'],
       ja: ['技術項目', '標準IEC変電所', '飛馳シベリア仕様 (2KTPN-UHL1)', 'ロシア・CIS規格 (GOST)'],
       es: ['Parámetro Técnico', 'Subestación Estándar IEC', 'Feichi Serie Ártica Siberian (2KTPN-UHL1)', 'Normativa Rusia / CEI (GOST)'],
+      ru: ['Инженерный параметр', 'Стандартная подстанция (IEC)', 'Усиленное сибирское исполнение Feichi (2КТПН-УХЛ1)', 'Норматив России / СНГ (ГОСТ)'],
     },
     tableRows: {
       en: [
@@ -2508,12 +2529,21 @@ Feichi integrates an active dual-loop microclimate protection suite:
         ['Base para Permafrost', 'Perfil de acero estándar', 'Chasis tipo trineo en viga I de 200-300mm con galvanizado', 'Carga de nieve $\ge 3.2\,\text{kPa}$'],
         ['Cuestionario de Diseño', 'Especificaciones generales', 'Conformidad total con «Опросный лист» ruso', 'Estándar Rosseti'],
       ],
+      ru: [
+        ['Диапазон рабочих температур', 'от −25 °C до +40 °C', 'от −60 °C до +40 °C (расширенный арктический диапазон)', 'ГОСТ 15150-69 (категория УХЛ1 / ХЛ1)'],
+        ['Теплоизоляция корпуса', 'Однослойная стенка или пенополистирол 40 мм', 'Жёсткая сэндвич-панель с ППУ высокой плотности 100 мм ($K \le 0.38$)', 'ГОСТ 14695-80, п. 3.2.1'],
+        ['Коммутационный аппарат', 'Стандартный вакуумный выключатель (минимум −25 °C)', 'Низкотемпературная вакуумная дугогасительная камера с подогревом механизма (−60 °C)', 'ГОСТ 14693-90 / ГОСТ Р 55190'],
+        ['Изоляционная среда трансформатора', 'Стандартное минеральное масло (температура застывания −15 °C)', 'Маловязкое арктическое масло ТКП/ГК (температура застывания $\le -45°C$) или сухой трансформатор ТСЗЛ', 'ГОСТ 52719-2007 / ГОСТ 982-80'],
+        ['Основание для вечномёрзлых грунтов', 'Стандартная рама из угловой стали', 'Тяжёлое салазочное шасси из двутавра 200–300 мм (цинковое напыление $\ge 120\mu m$)', 'Снеговая нагрузка $S_0 \ge 3.2\,\text{kPa}$'],
+        ['Форма технического задания', 'Нестандартный запрос RFQ', 'Полное соответствие российскому стандарту «Опросный лист»', 'Типовая схема Россети / Минэнерго'],
+      ],
     },
     sec4Title: {
       en: '4. Typical Application Scenarios in Siberia, CIS Oilfields & Heavy Mining',
       zh: '4. 西伯利亚、独联体油气能源田与重型矿山典型应用工程决策',
       ja: '4. シベリア・CIS油田・露天掘り鉱山での推奨構成',
       es: '4. Escenarios de Aplicación en Campos Petrolíferos y Minería de Siberia y CEI',
+      ru: '4. Типовые области применения: Сибирь, нефтегазовые месторождения СНГ и тяжёлая горнодобыча',
     },
     scenarios: {
       en: [
@@ -2564,6 +2594,18 @@ Feichi integrates an active dual-loop microclimate protection suite:
           reason: 'Resiste vibraciones severas de voladuras y se conecta directamente a maquinaria minera rusa de 6kV.',
         },
       ],
+      ru: [
+        {
+          title: 'Электроснабжение кустовых площадок нефтегазовых месторождений в зоне вечномёрзлых грунтов (Ямал / Ханты-Мансийск)',
+          recommend: '2КТПН-1600/10/0,4-УХЛ1 с двумя герметичными трансформаторами ТМГА и тяжёлым салазочным основанием',
+          reason: 'Обеспечивает 100 % резервирование питания погружных насосов и позволяет без бетонирования фундаментов передислоцировать подстанцию по тундре.',
+        },
+        {
+          title: 'Питание экскаваторов на разрезах Кузбасса',
+          recommend: 'Передвижная КТПН-1000/6/0,4-УХЛ1 с усиленным сбросом дуги (IAC AFLR) и механическими блокировками',
+          reason: 'Выдерживает вибрации от горнотранспортной техники и взрывных работ, напрямую согласована с российскими карьерными экскаваторами 6 кВ.',
+        },
+      ],
     },
     hasCalculator: 'sld',
     ctaTitle: {
@@ -2571,12 +2613,14 @@ Feichi integrates an active dual-loop microclimate protection suite:
       zh: '下载俄罗斯标准《Опросный лист》（选型问卷）或获取 КТП/2КТПН 全套俄语工程 CAD 图纸',
       ja: 'ロシア標準「Опросный лист（選定問診票）」ダウンロードおよびKTP/2KTPN図面請求',
       es: 'Descargar Cuestionario Ruso «Опросный лист» o Solicitar Planos CAD para KTP/2KTPN',
+      ru: 'Скачать российский «Опросный лист» или запросить CAD-чертежи КТП/2КТПН',
     },
     ctaDesc: {
       en: 'Feichi CIS Technical Division (Lead: Henry) provides formal Russian-language Oprosny List templates, single-line diagrams, and turnkey commercial proposals for utility and mining EPCs within 24 hours.',
       zh: '飞驰电气独联体技术工程部（总工/外贸对接人：Henry）将在 24 小时内为您提供标准俄语版《Опросный лист》、全套单线图与俄标 КТП 技术协议草案。',
       ja: '飛馳電気CISエンジニアリング部門が24時間以内にロシア語版Опросный листおよびCAD単線結線図を提出します。',
       es: 'El departamento técnico de Feichi entregará el cuestionario técnico en ruso y planos CAD completos en 24 horas.',
+      ru: 'Технический отдел Feichi по СНГ (руководитель — Henry) предоставит типовые опросные листы на русском языке, однолинейные схемы и коммерческое предложение для энергетических и горнодобывающих EPC-компаний в течение 24 часов.',
     },
   },
   {
