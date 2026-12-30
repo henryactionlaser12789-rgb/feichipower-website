@@ -1870,7 +1870,7 @@ function Header({ locale }: { locale: Locale }) {
         <div className="wrap top-line-inner">
           <span>FEICHI ELECTRICAL EQUIPMENT / EST. 2004 / SHENYANG, CHINA</span>
           <span className="top-badge">
-            <span className="status-dot"></span>{locale === 'zh' ? '符合 IEC 62271 与 60076 的成套变电站' : 'IEC 62271 & 60076 COMPLIANT PACKAGED SUBSTATIONS'}
+            <span className="status-dot"></span>{chromeText(locale).topbar}
           </span>
         </div>
       </div>
@@ -1918,8 +1918,142 @@ function Header({ locale }: { locale: Locale }) {
   );
 }
 
+const FOOTER_TEXT: Record<string, { portfolio: string; applications: string; tags: string[]; products: string[]; industries: string[] }> = {
+  "en": {
+    "portfolio": "EQUIPMENT PORTFOLIO",
+    "applications": "APPLICATIONS",
+    "tags": [
+      "ISO 9001:2015",
+      "IEC Standards",
+      "Registered Capital: RMB 101M"
+    ],
+    "products": [
+      "Box-type Substations",
+      "MV/LV Switchgear",
+      "Prefabricated Cabins",
+      "Dry-Type Transformers",
+      "Oil Transformers",
+      "Distribution Boards",
+      "FC-N2 Nitrogen Systems"
+    ],
+    "industries": [
+      "Solar & Renewable Energy",
+      "Rail Transit Traction",
+      "Heavy Manufacturing",
+      "Commercial Infrastructure",
+      "Petrochemical & Mining",
+      "Ports & Logistics Hubs"
+    ]
+  },
+  "zh": {
+    "portfolio": "设备产品线",
+    "applications": "应用行业",
+    "tags": [
+      "ISO 9001:2015",
+      "IEC 标准",
+      "注册资本：1.01 亿元"
+    ],
+    "products": [
+      "箱式变电站",
+      "高低压开关柜",
+      "预制舱式变电站",
+      "干式变压器",
+      "油浸式变压器",
+      "配电箱",
+      "FC-N2 制氮系统"
+    ],
+    "industries": [
+      "光伏与可再生能源",
+      "轨道交通牵引",
+      "重型制造业",
+      "商业建筑基础设施",
+      "石化与矿业",
+      "港口与物流枢纽"
+    ]
+  },
+  "ru": {
+    "portfolio": "ОБОРУДОВАНИЕ",
+    "applications": "ПРИМЕНЕНИЕ",
+    "tags": [
+      "ISO 9001:2015",
+      "Стандарты IEC",
+      "Уставный капитал: 101 млн юаней"
+    ],
+    "products": [
+      "Комплектные подстанции КТП",
+      "КРУ 6–35 кВ",
+      "Блочно-модульные здания",
+      "Сухие трансформаторы",
+      "Масляные трансформаторы",
+      "Распределительные щиты",
+      "Азотные системы FC-N2"
+    ],
+    "industries": [
+      "Солнечная и возобновляемая энергетика",
+      "Тяговое электроснабжение",
+      "Тяжёлая промышленность",
+      "Коммерческая инфраструктура",
+      "Нефтехимия и горнодобыча",
+      "Порты и логистические хабы"
+    ]
+  },
+  "es": {
+    "portfolio": "PORTAFOLIO DE EQUIPOS",
+    "applications": "APLICACIONES",
+    "tags": [
+      "ISO 9001:2015",
+      "Normas IEC",
+      "Capital registrado: RMB 101 M"
+    ],
+    "products": [
+      "Subestaciones tipo paquete",
+      "Aparamenta MT/BT",
+      "Casas prefabricadas",
+      "Transformadores secos",
+      "Transformadores en aceite",
+      "Cuadros de distribución",
+      "Sistemas de nitrógeno FC-N2"
+    ],
+    "industries": [
+      "Solar y renovables",
+      "Tracción ferroviaria",
+      "Manufactura pesada",
+      "Infraestructura comercial",
+      "Petroquímica y minería",
+      "Puertos y hubs logísticos"
+    ]
+  },
+  "ja": {
+    "portfolio": "製品ラインナップ",
+    "applications": "用途",
+    "tags": [
+      "ISO 9001:2015",
+      "IEC 規格",
+      "資本金：1.01 億元"
+    ],
+    "products": [
+      "キュービクル式変電設備",
+      "高圧・低圧開閉装置",
+      "プレハブ式変電室",
+      "乾式変圧器",
+      "油入変圧器",
+      "配電箱",
+      "FC-N2 窒素発生装置"
+    ],
+    "industries": [
+      "太陽光・再生可能エネルギー",
+      "鉄道牽引電力",
+      "重工業製造",
+      "商業施設インフラ",
+      "石油化学・鉱山",
+      "港湾・物流拠点"
+    ]
+  }
+};
+
 function Footer({ locale }: { locale: Locale }) {
   const text = ui[locale];
+  const ft = FOOTER_TEXT[locale] || FOOTER_TEXT.en;
   return (
     <footer className="site-footer">
       <div className="wrap footer-grid">
@@ -1933,32 +2067,23 @@ function Footer({ locale }: { locale: Locale }) {
           </div>
           <p>{text.heroCopy}</p>
           <div className="footer-tags">
-            <span>ISO 9001:2015</span>
-            <span>IEC Standards</span>
-            <span>Registered Capital: RMB 101M</span>
+            {ft.tags.map((t) => <span key={t}>{t}</span>)}
           </div>
         </div>
         <div>
-          <span className="footer-label">EQUIPMENT PORTFOLIO</span>
-          <Link to={`/${locale}/products/box-substation`}>Box-type Substations</Link>
-          <Link to={`/${locale}/products/mv-lv-switchgear`}>MV/LV Switchgear</Link>
-          <Link to={`/${locale}/products/prefabricated-cabins`}>Prefabricated Cabins</Link>
-          <Link to={`/${locale}/products/dry-type-transformers`}>Dry-Type Transformers</Link>
-          <Link to={`/${locale}/products/oil-immersed-transformers`}>Oil Transformers</Link>
-          <Link to={`/${locale}/products/distribution-boxes`}>Distribution Boards</Link>
-          <Link to={`/${locale}/products/psa-nitrogen-generator`}>FC-N2 Nitrogen Systems</Link>
+          <span className="footer-label">{ft.portfolio}</span>
+          {['box-substation', 'mv-lv-switchgear', 'prefabricated-cabins', 'dry-type-transformers', 'oil-immersed-transformers', 'distribution-boxes', 'psa-nitrogen-generator'].map((slug, i) => (
+            <Link key={slug} to={`/${locale}/products/${slug}`}>{ft.products[i]}</Link>
+          ))}
         </div>
         <div>
-          <span className="footer-label">APPLICATIONS</span>
-          <Link to={`/${locale}/industries/renewable-energy`}>Solar & Renewable Energy</Link>
-          <Link to={`/${locale}/industries/rail-transit`}>Rail Transit Traction</Link>
-          <Link to={`/${locale}/industries/industrial-manufacturing`}>Heavy Manufacturing</Link>
-          <Link to={`/${locale}/industries/commercial-buildings`}>Commercial Infrastructure</Link>
-          <Link to={`/${locale}/industries/petrochemical`}>Petrochemical & Mining</Link>
-          <Link to={`/${locale}/industries/ports-airports`}>Ports & Logistics Hubs</Link>
+          <span className="footer-label">{ft.applications}</span>
+          {['renewable-energy', 'rail-transit', 'industrial-manufacturing', 'commercial-buildings', 'petrochemical', 'ports-airports'].map((slug, i) => (
+            <Link key={slug} to={`/${locale}/industries/${slug}`}>{ft.industries[i]}</Link>
+          ))}
         </div>
         <div>
-          <span className="footer-label">{locale === 'zh' ? '工程与销售联系' : 'ENGINEERING & SALES CONTACT'}</span>
+          <span className="footer-label">{chromeText(locale).contactLabel}</span>
           <div style={{ display: 'flex', alignItems: 'center', gap: '6px', color: 'var(--orange)', fontWeight: 800, fontSize: '13.5px', marginBottom: '8px' }}>
             <User size={15} /> Henry
           </div>
@@ -1975,7 +2100,7 @@ function Footer({ locale }: { locale: Locale }) {
             <Mail size={14} /> henry@feichipower.com
           </a>
           <span className="footer-addr">
-            <MapPin size={14} /> {locale === 'zh' ? '中国辽宁省沈阳高新技术产业开发区' : 'Shenyang High-Tech Industrial Zone, Liaoning, China'}
+            <MapPin size={14} /> {chromeText(locale).address}
           </span>
           <Link to={`/${locale}/contact`} className="button button-orange footer-btn">
             {text.contact} <ArrowUpRight size={14} />
@@ -1983,10 +2108,10 @@ function Footer({ locale }: { locale: Locale }) {
         </div>
       </div>
       <div className="wrap footer-bottom">
-        <span>{locale === 'zh' ? '© 2026 沈阳飞驰电气设备有限公司 保留所有权利。' : '© 2026 Shenyang Feichi Electrical Equipment Co., Ltd. All rights reserved.'}</span>
+        <span>{chromeText(locale).copyright}</span>
         <div className="footer-bottom-links">
-          <span>{locale === 'zh' ? '全球输配电出口门户' : 'Global Power Transmission & Distribution Export Portal'}</span>
-          <span>{locale === 'zh' ? '通过 ISO 9001:2015 认证 · 符合 IEC 62271' : 'ISO 9001:2015 & IEC 62271 Compliant'}</span>
+          <span>{chromeText(locale).portal}</span>
+          <span>{chromeText(locale).compliance}</span>
         </div>
       </div>
     </footer>
@@ -9801,6 +9926,56 @@ function productUiLabel(key: string, locale: string): string {
   if (locale === 'es') return PRODUCT_UI_ES[key] || key;
   if (locale === 'ja') return PRODUCT_UI_JA[key] || key;
   return key;
+}
+
+
+/** Footer + header chrome shared by every page; one dictionary per locale. */
+const CHROME_TEXT: Record<string, {
+  address: string; portal: string; contactLabel: string; compliance: string; copyright: string; topbar: string;
+}> = {
+  en: {
+    address: 'Shenyang High-Tech Industrial Zone, Liaoning, China',
+    portal: 'Global Power Transmission & Distribution Export Portal',
+    contactLabel: 'ENGINEERING & SALES CONTACT',
+    compliance: 'ISO 9001:2015 & IEC 62271 Compliant',
+    copyright: '© 2026 Shenyang Feichi Electrical Equipment Co., Ltd. All rights reserved.',
+    topbar: 'IEC 62271 & 60076 COMPLIANT PACKAGED SUBSTATIONS',
+  },
+  zh: {
+    address: '中国辽宁省沈阳高新技术产业开发区',
+    portal: '全球输配电出口门户',
+    contactLabel: '工程与销售联系',
+    compliance: '通过 ISO 9001:2015 认证 · 符合 IEC 62271',
+    copyright: '© 2026 沈阳飞驰电气设备有限公司 保留所有权利。',
+    topbar: '符合 IEC 62271 与 60076 的成套变电站',
+  },
+  ru: {
+    address: 'Зона высоких технологий Шэньян, провинция Ляонин, Китай',
+    portal: 'Экспортный портал по передаче и распределению электроэнергии',
+    contactLabel: 'ИНЖЕНЕРНЫЕ И КОММЕРЧЕСКИЕ КОНТАКТЫ',
+    compliance: 'Сертифицировано по ISO 9001:2015 · соответствует IEC 62271',
+    copyright: '© 2026 Shenyang Feichi Electrical Equipment Co., Ltd. Все права защищены.',
+    topbar: 'КОМПЛЕКТНЫЕ ПОДСТАНЦИИ ПО IEC 62271 И 60076',
+  },
+  es: {
+    address: 'Zona Industrial de Alta Tecnología de Shenyang, Liaoning, China',
+    portal: 'Portal mundial de exportación de transmisión y distribución de energía',
+    contactLabel: 'CONTACTO DE INGENIERÍA Y VENTAS',
+    compliance: 'Certificado ISO 9001:2015 · conforme a IEC 62271',
+    copyright: '© 2026 Shenyang Feichi Electrical Equipment Co., Ltd. Todos los derechos reservados.',
+    topbar: 'SUBESTACIONES COMPACTAS CONFORMES A IEC 62271 Y 60076',
+  },
+  ja: {
+    address: '中国遼寧省瀋陽市ハイテク産業開発区',
+    portal: '電力輸送・配電 グローバル輸出ポータル',
+    contactLabel: '技術・営業窓口',
+    compliance: 'ISO 9001:2015 認証取得 · IEC 62271 適合',
+    copyright: '© 2026 瀋陽飛馳電気設備有限公司 無断転載を禁じます。',
+    topbar: 'IEC 62271・60076 準拠のパッケージ型変電設備',
+  },
+};
+function chromeText(locale: string) {
+  return CHROME_TEXT[locale] || CHROME_TEXT.en;
 }
 
 const RELATED_LABELS: Record<string, { title: string; all: string; cta: string; tag: string }> = {
