@@ -22,7 +22,7 @@ export const RESOURCE_LOCALES: Record<string, string[]> = {
   'european-vs-american-compact-substation-sizing-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'gcs-vs-gck-vs-mns-low-voltage-drawout-switchgear-guide': ['en', 'es', 'ja', 'zh'],
   'high-voltage-statcom-svg-dynamic-reactive-power-compensation-and-harmonic-filtering-guide': ['en', 'es', 'ja', 'ru', 'zh'],
-  'iec-62271-202-vs-gb-17467-substation-type-test-certification-guide': ['en', 'es', 'ja', 'zh'],
+  'iec-62271-202-vs-gb-17467-substation-type-test-certification-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'ktp-substation-siberia-gost-selection-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'kyn28-mv-switchgear-internal-arc-and-five-anti-interlock-guide': ['en', 'es', 'ja', 'zh'],
   'metal-clad-arc-resistant-switchgear-and-ultrafast-optical-protection-guide': ['en', 'ru'],
