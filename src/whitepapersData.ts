@@ -2489,9 +2489,10 @@ $$I_{rated} = I_0 \\cdot k_t \\cdot k_p \\cdot k_s$$
     week: 12,
     slug: 'dual-power-ats-and-fast-bus-transfer-bzt-system-guide',
     category: 'switchgear',
-    categoryLabel: { en: 'MV/LV Switchgear & Protection', zh: '高低压开关柜与保护', ja: 'スイッチギア・保護継电', es: 'Celdas de MT/BT y Protección' },
+    categoryLabel: { en: 'MV/LV Switchgear & Protection', zh: '高低压开关柜与保护', ja: 'スイッチギア・保護継电', es: 'Celdas de MT/BT y Protección', ru: 'КРУ среднего и низкого напряжения и релейная защита' },
     title: {
       en: 'Dual-Power Automatic Transfer Switch (ATS) & Fast Bus Transfer System (BZT) Integration in Hospital and Data Center Power Systems',
+      ru: 'Двухвводный АВР (классы PC и CB) и быстродействующее АВР шин (БАВР) в системах электроснабжения больниц и дата-центров',
       zh: '双电源自动转换开关（ATS）与中高压备自投（BZT）在数据中心、三甲医院与半导体关键供电系统中的工程实践',
       ja: '二重化電源自動切替（ATS）と高圧自動電源切替（BZT）：データセンター・病院・半導体工場の無停電給電技術',
       es: 'Sistemas de Transferencia Automática (ATS) y Transferencia Rápida de Barras (BZT) en Centros de Datos y Hospitales',
@@ -2505,20 +2506,23 @@ $$I_{rated} = I_0 \\cdot k_t \\cdot k_p \\cdot k_s$$
     },
     author: {
       en: 'Feichi Critical Power Systems Group (Lead: Henry)',
+      ru: 'Группа критического электропитания Feichi (руководитель: Henry)',
       zh: '飞驰电气关键电源系统技术组（技术主理：Henry）',
       ja: '飛馳電気 重要電源システムグループ（担当：Henry）',
       es: 'Grupo de Energía Crítica Feichi (Lead: Henry)',
     },
     standards: 'IEC 60947-6-1 / GB/T 14048.11 / NFPA 110 / Tier IV Data Center',
-    readTime: { en: '15 Min Read', zh: '15 分钟深度阅读', ja: '所要时间：15分', es: '15 Min de Lectura' },
+    readTime: { en: '15 Min Read', zh: '15 分钟深度阅读', ja: '所要时间：15分', es: '15 Min de Lectura', ru: '15 мин чтения' },
     summary: {
       en: 'Engineering guide on Class PC vs Class CB automatic transfer switches (ATS), fast bus transfer schemes (<100ms in-phase transfer), interlocking topologies, and diesel generator synchronizing boards.',
+      ru: 'Инженерное руководство по АВР классов PC и CB, схемам быстродействующего переключения (< 100 мс, синфазное), топологиям блокировок и синхронизации дизель-генераторов.',
       zh: '深入解析 PC 级与 CB 级自动转换开关的选型原则、中压母线备自投（BZT）的无同期待相快速切换算法（<100ms）及柴油发电机组智能并机柜的闭锁保护逻辑。',
       ja: 'PC級 vs CB級 ATS切替スイッチ、100ms以内の高圧同位相高速切替（BZT）、非常用発電機並列同期制御を解説。',
       es: 'Guía técnica sobre conmutadores de transferencia automática (ATS) Clase PC vs CB, transferencia rápida de barras (<100ms) y sincronismo de generadores.',
     },
     sec1Title: {
       en: '1. Class PC vs Class CB Automatic Transfer Switches: Operating Philosophy',
+      ru: '1. АВР класса PC и класса CB: принцип работы',
       zh: '1. PC 级与 CB 级自动转换开关（ATS）的结构差异与分断特性对比',
       ja: '1. PC級 vs CB級 自動切替開閉器（ATS）の構造と動作原理',
       es: '1. Conmutadores de Transferencia Automática: Clase PC vs Clase CB',
@@ -2529,6 +2533,11 @@ $$I_{rated} = I_0 \\cdot k_t \\cdot k_p \\cdot k_s$$
 • Class CB ATS (Dual Circuit Breaker): Equipped with integrated overcurrent trip releases. If an overload occurs on one branch, the breaker might trip and leave the system de-energized unless external logic handles transfer.
 
 In Tier III / Tier IV Data Centers and Hospital ICU wards, Class PC ATS is mandatory for critical transfer nodes to eliminate accidental tripping due to motor starting inrush currents.`,
+      ru: `Согласно IEC 60947-6-1:
+• АВР класса PC (специализированный переключатель): встроенный электромагнитный или моторизованный двухпозиционный механизм, способный включать и выдерживать токи КЗ без встроенного расцепителя максимального тока. Приоритет — непрерывность питания и механическая надёжность ($100\%$ стойкость контактов к свариванию).
+• АВР класса CB (два автоматических выключателя): оснащён встроенными расцепителями максимального тока. При перегрузке в одной ветви выключатель может отключиться и оставить систему без питания, если внешняя логика не выполнит переключение.
+
+В дата-центрах уровней Tier III / Tier IV и реанимационных отделениях больниц АВР класса PC обязателен на ответственных узлах переключения, чтобы исключить случайные отключения из-за пусковых токов двигателей.`,
       zh: `依据国际标准 IEC 60947-6-1，自动转换开关主要分为两大技术门类：
 • PC 级 ATS（一体化双投隔离开关型）：采用励磁驱动或电机驱动的机械双投结构，能够接通、承载短路电流，但内部不设过载脱扣器。核心设计哲学是“保证供电连续性优先”，触头抗熔焊能力极高，机械寿命达数万次。
 • CB 级 ATS（双断路器组合型）：由两台标准塑壳或微型断路器加机械互锁组成，配备过载与短路脱扣器。当发生过载时可能发生误跳闸导致双路全停。
@@ -2539,6 +2548,7 @@ In Tier III / Tier IV Data Centers and Hospital ICU wards, Class PC ATS is manda
     },
     sec2Title: {
       en: '2. Medium Voltage Fast Bus Transfer (BZT) Logic (< 100ms In-Phase Transfer)',
+      ru: '2. Логика быстродействующего АВР шин среднего напряжения (БАВР, < 100 мс)',
       zh: '2. 中压备用电源自投（BZT）同相快速切换（< 100ms）控制逻辑',
       ja: '2. 高圧電源自動切替（BZT）100ms以内同位相高速切替ロジック',
       es: '2. Lógica de Transferencia Rápida de Barras en MT (< 100ms en Fase)',
@@ -2550,6 +2560,12 @@ Feichi BZT microcomputer relays utilize three prioritized transfer modes:
 1. Fast In-Phase Transfer ($t < 100\\text{ ms}$): Closes backup breaker while the phase angle difference between bus residual voltage and backup utility is within $\\Delta \\delta \\le 20^\\circ$.
 2. In-Phase Capture Transfer: Catches the first synchronous phase coincidence cycle.
 3. Residual Voltage Transfer: Waits until bus residual voltage drops below $20\% - 40\% U_n$ before safe closing.`,
+      ru: `При внезапном отключении ввода A от сети вращающиеся асинхронные двигатели, подключённые к шинам, создают затухающее остаточное ЭДС.
+Если включить резервный ввод B несинфазно (противофаза $180^\\circ$), возникнут огромные электромагнитные моменты, разрушающие валы двигателей и отключающие выключатели.
+Микропроцессорные терминалы БАВР Feichi используют три приоритетных режима переключения:
+1. Быстрое синфазное переключение ($t < 100\\text{ ms}$): включение резервного выключателя, пока разность фаз между остаточным напряжением шин и резервным вводом в пределах $\\Delta \\delta \\le 20^\\circ$.
+2. Переключение с захватом фазы: захват первого цикла синфазного совпадения.
+3. Переключение по остаточному напряжению: ожидание снижения остаточного напряжения шин ниже $20\% - 40\% U_n$ перед безопасным включением.`,
       zh: `当主供电源进线 A 发生意外失压跳闸时，母线上挂接的大容量电动机在惯性旋转中会产生衰减的残余反电动势。
 若盲目合上备用电源进线 B，当两者相位相反（$180^\\circ$ 反相）时，将产生巨大的电磁冲击转矩，瞬间扭断电机主轴并引发系统崩溃。
 飞驰微机备自投（BZT）装置集成先进的三级快速切换判据：
@@ -2561,12 +2577,14 @@ Feichi BZT microcomputer relays utilize three prioritized transfer modes:
     },
     sec3Title: {
       en: '3. Technical Comparison Matrix: PC-Class ATS vs CB-Class ATS vs Fast BZT',
+      ru: '3. Матрица сравнения: АВР класса PC, класса CB и быстродействующее БАВР',
       zh: '3. PC 级 ATS、CB 级 ATS 与微机 BZT 快速切换性能矩阵',
       ja: '3. ATS / BZT 性能対比表',
       es: '3. Matriz Comparativa: ATS Clase PC vs Clase CB vs BZT',
     },
     tableHeaders: {
       en: ['Performance Metric', 'Class PC ATS (Integrated Double-Throw)', 'Class CB ATS (Dual Breakers)', 'Microprocessor Fast BZT System'],
+      ru: ['Показатель', 'АВР класса PC (двухпозиционный)', 'АВР класса CB (два выключателя)', 'Микропроцессорная система БАВР'],
       zh: ['核心性能指标', 'PC 级 ATS (一体化双投专用品)', 'CB 级 ATS (双断路器组合型)', '微机快速备自投系统 (BZT)'],
       ja: ['性能指標', 'PC級 ATS', 'CB級 ATS', '高速BZTシステム'],
       es: ['Parámetro', 'ATS Clase PC', 'ATS Clase CB', 'Sistema Rápido BZT'],
@@ -2579,6 +2597,14 @@ Feichi BZT microcomputer relays utilize three prioritized transfer modes:
         ['Nuisance Trip on Motor Inrush', 'Zero Nuisance Trip (No internal trip)', 'Risk of Overcurrent Tripping', 'Zero (Protected by 2nd harmonic restraint)'],
         ['Interlocking Reliability', 'Inherent Mechanical Deadbolt Double-Throw', 'External Mechanical Tie-Rod & Electrical', 'Microprocessor Relay Logic + Hardwired'],
         ['Typical Applications', 'Data Center PDUs, Hospital Operating Rooms', 'Secondary Distribution Panels, HVAC', 'Central MV Infeed Substations, Power Plants'],
+      ],
+      ru: [
+        ['Класс напряжения', 'Низкое (0,4–0,69 кВ)', 'Низкое (0,4 кВ)', 'Среднее и высокое (6–35 кВ)'],
+        ['Время переключения ($t$)', '30–100 мс (быстрое электромагнитное)', '200–500 мс (моторизованные выключатели)', '< 100 мс (быстрое синфазное)'],
+        ['Стойкость при КЗ', 'Высокая Icw (до 100 кА / 0,1 с)', 'Определяется Icu выключателя', 'Определяется ВВ (31,5 / 40 кА / 4 с)'],
+        ['Ложное отключение от пусковых токов', 'Исключено (нет встроенного расцепителя)', 'Есть риск по перегрузке', 'Исключено (торможение по 2-й гармонике)'],
+        ['Надёжность блокировки', 'Встроенная механическая двухпозиционная', 'Внешние механические тяги + электрическая', 'Логика реле + жёсткая проводная блокировка'],
+        ['Типовые применения', 'PDU дата-центров, операционные больниц', 'Вторичное распределение, HVAC', 'Главные подстанции СН, электростанции'],
       ],
       zh: [
         ['适用电压等级', '低压 (0.4 kV ～ 0.69 kV)', '低压 (0.4 kV)', '中高压 (6 kV ～ 35 kV 成套柜)'],
@@ -2603,6 +2629,7 @@ Feichi BZT microcomputer relays utilize three prioritized transfer modes:
     },
     sec4Title: {
       en: '4. Critical Power Architecture Guidelines for Mission-Critical Facilities',
+      ru: '4. Рекомендации по архитектуре критического электропитания',
       zh: '4. 关键负荷供电架构设计与发电机智能并机决策',
       ja: '4. 非常用電源システム設計ガイドライン',
       es: '4. Directrices de Diseño para Infraestructuras Críticas',
@@ -2618,6 +2645,18 @@ Feichi BZT microcomputer relays utilize three prioritized transfer modes:
           title: 'Hospital Emergency Life-Safety Branches',
           recommend: 'Utility + Diesel Gen-set ATS with Closed-Transition (< 100ms Overlap)',
           reason: 'Enables monthly generator load testing without interrupting life support systems.',
+        },
+      ],
+      ru: [
+        {
+          title: 'Серверные дата-центра уровня Tier IV',
+          recommend: 'Двухпутевая архитектура (2N) с АВР класса PC на уровне стоечных PDU',
+          reason: 'Исключает единую точку отказа и обеспечивает изолированное резервированное питание серверов с двумя блоками питания.',
+        },
+        {
+          title: 'Жизнеобеспечивающие и операционные отделения больниц',
+          recommend: 'АВР «город + ДГУ» с закрытым переходом (< 100 мс перекрытие)',
+          reason: 'Позволяет проводить ежемесячные испытания генератора под нагрузкой без перерыва в питании систем жизнеобеспечения.',
         },
       ],
       zh: [
@@ -2659,12 +2698,14 @@ Feichi BZT microcomputer relays utilize three prioritized transfer modes:
     },
     ctaTitle: {
       en: 'Request Dual-Power ATS & Fast BZT Control Schematics',
+      ru: 'Запросить схемы управления АВР и БАВР',
       zh: '获取双电源 ATS、微机备自投（BZT）二次控制原理图与设备选型报价',
       ja: 'ATS / BZT 制御回路図面・見積のご請求',
       es: 'Solicitar Esquemas de Control ATS y Sistemas BZT',
     },
     ctaDesc: {
       en: 'Feichi Critical Power Group (led by Henry) provides complete generator synchronizing logic, ATS sizing, and formal technical proposals within 24 hours.',
+      ru: 'Группа критического электропитания Feichi (руководитель — Henry) предоставит полную логику синхронизации генераторов, расчёт АВР и официальное предложение в течение 24 часов.',
       zh: '飞驰电气关键电源技术团队将在 24 小时内为您提供发电机并机二次控制图、ATS 级差校验报告与成套报价单。',
       ja: '飛馳電気技術チームが24時間以内に制御系統図面および詳細提案書を提出します。',
       es: 'El equipo de Feichi entregará esquemas de control y cotización en 24 horas.',

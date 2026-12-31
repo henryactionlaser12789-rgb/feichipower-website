@@ -16,7 +16,7 @@ export const RESOURCE_LOCALES: Record<string, string[]> = {
   '35kv-220kv-substation-insulated-busbar-tubular-busway-sizing-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   '35kv-photovoltaic-step-up-substation-harmonic-and-inrush-design': ['en', 'es', 'ja', 'ru', 'zh'],
   'ccteg-psa-nitrogen-generation-and-coal-mine-safety-sizing-guide': ['en', 'es', 'ja', 'zh'],
-  'dual-power-ats-and-fast-bus-transfer-bzt-system-guide': ['en', 'es', 'ja', 'zh'],
+  'dual-power-ats-and-fast-bus-transfer-bzt-system-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'ehouse-prefabricated-modular-substation-engineering-guide': ['en', 'es', 'ja', 'zh'],
   'epc-single-line-diagram-sld-engineering-design-checklist': ['en', 'es', 'ja', 'ru', 'zh'],
   'european-vs-american-compact-substation-sizing-guide': ['en', 'es', 'ja', 'ru', 'zh'],

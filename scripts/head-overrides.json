@@ -2262,5 +2262,9 @@
   "/ru/resources/epc-single-line-diagram-sld-engineering-design-checklist": {
     "title": "SLD для EPC: чек-лист из 8 пунктов и классы ТТ | Feichi",
     "description": "Проверка однолинейной схемы: классы ТТ 0.2S/5P20, расчёт шин с skin-эффектом, координация ACB/MCCB, IAC AFLR, компенсация гармоник и SPD."
+  },
+  "/ru/resources/dual-power-ats-and-fast-bus-transfer-bzt-system-guide": {
+    "title": "АВР класса PC/CB и быстродействующее БАВР для ЦОД | Feichi",
+    "description": "АВР PC и CB по IEC 60947-6-1, быстродействующее АВР шин < 100 мс (синфазное, захват фазы, по остаточному напряжению) и архитектура 2N для ЦОД и больниц."
   }
 }
