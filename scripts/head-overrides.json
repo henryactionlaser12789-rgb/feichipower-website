@@ -2282,5 +2282,9 @@
   "/ru/resources/ehouse-prefabricated-modular-substation-engineering-guide": {
     "title": "E-House 35–110 кВ: модульная подстанция БМЗ | Feichi",
     "description": "Модульная подстанция E-House (БМЗ) 35/110 кВ: салазки Q355B/09G2S, EI 120, IAC-AFLR 31,5 кА, УХЛ1 -60 °C, IEC 61850 и ГОСТ 104, монтаж 7–15 дней."
+  },
+  "/ru/resources/sf6-free-solid-air-insulated-ring-main-unit-rmu-guide": {
+    "title": "RMU без SF6: твёрдая изоляция SIS и сухой воздух | Feichi",
+    "description": "Кольцевые пункты без элегаза: GWP=0, IAC AFLR 20 кА/1 с, −50…−60 °C по ГОСТ УХЛ1, IP67, 12–40,5 кВ, соответствие EU F-Gas 2024/573."
   }
 }

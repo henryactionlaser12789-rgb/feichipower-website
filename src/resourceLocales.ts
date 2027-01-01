@@ -36,7 +36,7 @@ export const RESOURCE_LOCALES: Record<string, string[]> = {
   'outdoor-solid-dielectric-smart-recloser-and-pole-mounted-sectionalizer-flisr-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'scb14-dry-type-vs-s20-oil-transformer-tco-and-loss-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'sf6-free-clean-air-and-solid-insulated-switchgear-engineering-guide': ['en', 'ru'],
-  'sf6-free-solid-air-insulated-ring-main-unit-rmu-guide': ['en', 'es', 'ja', 'zh'],
+  'sf6-free-solid-air-insulated-ring-main-unit-rmu-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'smart-vacuum-recloser-and-overhead-distribution-automation-guide': ['en', 'ru'],
   'svg-statcom-high-voltage-reactive-power-compensation-guide': ['en', 'es', 'ja', 'zh'],
   'transformer-dissolved-gas-analysis-dga-and-dielectric-health-guide': ['en', 'es', 'ja', 'ru', 'zh'],

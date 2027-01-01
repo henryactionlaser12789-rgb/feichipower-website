@@ -3371,12 +3371,14 @@ Key engineering highlights of Feichi E-House systems:
     category: 'switchgear',
     categoryLabel: {
       en: 'MV Switchgear & Ring Main Units (RMU / КРУ / КСО)',
+      ru: 'КРУ среднего напряжения и кольцевые сети (RMU / КРУ / КСО)',
       zh: '中压环网柜与环保开关设备 (RMU / КРУ / КСО)',
       ja: '中圧スイッチギア・環境対応型RMU',
       es: 'Celdas de Media Tensión y Unidades Principales en Anillo (RMU)',
     },
     title: {
       en: 'SF6-Free Eco-Friendly Solid & Air-Insulated Ring Main Units (RMU / КРУЭ / КСО): Zero-GWP Vacuum Interrupter Tech, Sub-Zero (-50°C) Dielectric Reliability & Ormazabal / Lucy / TGOOD Benchmark for Global Grid Decarbonization',
+      ru: 'Экологичные кольцевые распредпункты (RMU / КСО) без SF6 — твёрдая и воздушная изоляция: вакуумные выключатели GWP=0, надёжность при −50 °C и сравнение с Ormazabal, Lucy Electric и TGOOD',
       zh: '无六氟化硫（SF6-Free）绿色环保固体/干燥空气绝缘环网柜（RMU / КРУ / КСО）：真空灭弧技术、极寒 (-50°C) 介质可靠性与欧标/俄标电网去碳化工程指南',
       ja: 'SF6フリー環境配慮型 固体・乾燥空気絶縁リングメインユニット（RMU / КРУЭ）：真空遮断器技術・極寒（-50℃）絶縁信頼性および海外送配電網脱炭素化設計ガイド',
       es: 'Celdas en Anillo (RMU / GIS) Libres de SF6 con Aislamiento Sólido y Aire Seco: Tecnología de Corte en Vacío, Confiabilidad Bajo Cero (-50°C) y Guía de Descarbonización de Redes',
@@ -3390,6 +3392,7 @@ Key engineering highlights of Feichi E-House systems:
     },
     author: {
       en: 'Feichi MV Switchgear & Eco-Grid Engineering Dept (Lead: Henry)',
+      ru: 'Отдел КРУ среднего напряжения и экологических сетей Feichi (руководитель: Henry)',
       zh: '飞驰电气中压成套与绿色电网工程部（总工/外贸对接人：Henry）',
       ja: '飛馳電気 中圧成套・環境グリッド技術部門（担当：Henry）',
       es: 'Departamento Técnico de Celdas MT y Redes Ecológicas Feichi (Lead: Henry)',
@@ -3403,12 +3406,14 @@ Key engineering highlights of Feichi E-House systems:
     },
     summary: {
       en: 'Comprehensive technical blueprint for 12kV, 24kV, and 40.5kV SF6-Free Eco-Friendly Ring Main Units (Solid Insulated Switchgear SIS and Technical Air GIS). Detailed analysis of epoxy resin phase encapsulation, zero greenhouse gas emissions (GWP=0), complete prevention of sub-zero SF6 gas liquefaction at -50°C in Siberian/Arctic grids, IAC-AFLR 20kA/1s internal arc containment, and seamless integration with IEC 61850 / GOST MEK 104 distribution automation.',
+      ru: 'Технический анализ кольцевых распредпунктов (RMU) 12, 24 и 40,5 кВ без SF6: твёрдая изоляция SIS и сухой технический воздух. Фазовая заливка эпоксидной смолой, GWP=0, отсутствие сжижения газа при −50 °C в сибирских и арктических сетях, дуговая стойкость IAC-AFLR 20 кА/1 с и интеграция с IEC 61850 и ГОСТ Р МЭК 60870-5-104.',
       zh: '系统解析面向全球去碳化电网、欧盟新F-Gas环保法规及俄罗斯/独联体高寒电网（УХЛ1 / -50°C）的 12kV/24kV/40.5kV 无SF6环保环网柜（固体绝缘环网柜 SIS 与干燥空气绝缘 GIS）技术体系。深入拆解环氧树脂单相全屏蔽固封极柱、真空灭弧室、完全杜绝极低温气体液化与漏气击穿、IAC-AFLR 20kA/1s 燃弧安全防护，以及 IEC 61850 / ГОСТ МЭК 104 配网自动化集成方案。',
       ja: '12kV/24kV/40.5kV対応のSF6フリー環境配慮型RMU（固体絶縁スイッチギアSIS・乾燥空気GIS）技術設計書。エポキシ樹脂完全モールド構造、GWP=0のゼロ温室効果ガス排出、シベリア極寒（-50℃）におけるガス液化破壊の完全排除、アーク耐性IAC-AFLR、IEC 61850スマートグリッド連携を網羅。',
       es: 'Guía técnica integral para Celdas en Anillo (RMU) de 12kV, 24kV y 40.5kV libres de gas SF6. Aislamiento sólido encapsulado en resina epoxi y aire seco, cero emisiones de gases invernadero (GWP=0), eliminación total del riesgo de licuefacción a -50°C en climas nórdicos y certificación de arco interno IAC-AFLR.',
     },
     sec1Title: {
       en: '1. Technological Transition: Why Global Grids and Sub-Zero CIS Projects Are Phasing Out SF6 Gas',
+      ru: '1. Технологический переход: почему мировые сети и проекты СНГ с экстремальным холодом отказываются от SF6',
       zh: '1. 环保与极寒驱动的革命：全球电网与独联体高寒工程为何全面淘汰 SF6 气体',
       ja: '1. 技術転換の背景：世界的な脱炭素規制と極寒地域でのSF6全廃の必然性',
       es: '1. Transición Tecnológica: Por qué las Redes Globales y Proyectos Nórdicos Están Eliminando el SF6',
@@ -3421,6 +3426,13 @@ Key engineering highlights of Feichi E-House systems:
 Feichi Eco-Friendly Switchgear delivers two proven, Zero-SF6 solutions:
 • Solid Insulated Switchgear (SIS / Твердая изоляция): Each phase’s vacuum interrupter, disconnector, and busbar are fully embedded in solid cycloaliphatic epoxy resin, coated with conductive semiconductive grounding paint. Phase-to-phase separation is 100% solid, eliminating all internal gas pressure monitoring and leak detection systems.
 • Dry Air / Technical Air GIS (Осушенный воздух): Uses pure synthetic air (80% N2 + 20% O2, dew point $\\le -60^\\circ\\text{C}$) combined with vacuum circuit breakers. Natural atmospheric air does not liquefy even at -60°C, providing unconditional dielectric stability across harsh climates.`,
+      ru: `Шестифтористая сера (SF6) более сорока лет доминировала в средневольтовых кольцевых распределительных пунктах благодаря высокой электрической прочности. Однако у неё два критических инженерных и экологических недостатка:
+1. Экстремальный потенциал глобального потепления (GWP): у SF6 GWP 24 300 за 100 лет, срок жизни в атмосфере превышает 3 200 лет. Регламент ЕС по фторсодержащим газам (EU 2024/573) требует полного запрета нового КРУ среднего напряжения с фторированными парниковыми газами до 24 кВ с 2026 года и до 145 кВ с 2030 года.
+2. Сжижение и пробой изоляции при −50 °C: в России, Сибири, Казахстане и арктических горнодобывающих сетях (ГОСТ 15150-69, категория УХЛ1) температура опускается ниже −40…−55 °C. При таких температурах SF6 сжижается внутри герметичных баллонов: давление падает ниже допустимого предела и возникает смертельный внутренний дуговой пробой.
+
+Feichi предлагает два проверенных решения без SF6:
+• Твёрдотельная изоляция (SIS / Твердая изоляция): вакуумный выключатель, разъединитель и шина каждой фазы полностью залиты циклоалифатической эпоксидной смолой с проводящим полупроводящим заземляющим покрытием. Межфазная изоляция на 100 % твёрдая — не нужны контроль давления газа и система поиска утечек.
+• Сухой воздух GIS (Осушенный воздух): чистый синтетический воздух (80 % N2 + 20 % O2, точка росы $\\le -60^\\circ\\text{C}$) в сочетании с вакуумными выключателями. Обычный атмосферный воздух не сжижается даже при −60 °C, обеспечивая стабильную изоляцию в любом климате.`,
       zh: `六氟化硫（SF6）气体凭借优异的绝缘和灭弧性能，在过去四十年统治了中压环网柜市场。然而在当前国际电力市场中，传统 SF6 开关设备面临两大不可逾越的技术与合规瓶颈：
 1. 极高的温室效应（GWP）与全球环保法规禁令：SF6 的温室效应潜能值是二氧化碳的 24,300 倍，且在大气中寿命长达 3,200 年。欧盟最新 F-Gas 法规（EU 2024/573）明确规定：2026 年起全面禁止 24kV 及以下中压配电开关使用含氟温室气体，2030 年全面覆盖至 145kV；全球主要电力公用事业公司（Enel, Iberdrola, E.ON, State Grid）均已制定 SF6-Free 采购路线图。
 2. 极寒工况（-40°C ~ -55°C）下的气体液化与绝缘击穿：在俄罗斯西伯利亚、远东、哈萨克斯坦等独联体高寒矿区（ГОСТ 15150-69 УХЛ1 极寒气候标准），冬季气温骤降至 -50°C。SF6 气体在密闭气箱内发生冷凝液化，气压骤降至临界绝缘阈值以下，极易引发恶性相间燃弧与爆炸事故。
@@ -3433,6 +3445,7 @@ Feichi Eco-Friendly Switchgear delivers two proven, Zero-SF6 solutions:
     },
     sec2Title: {
       en: '2. International Benchmarking (Ormazabal, Lucy Electric, TGOOD): Shielded Solid Phase Encapsulation & Vacuum Interrupter Innovation',
+      ru: '2. Международный бенчмаркинг (Ormazabal, Lucy Electric, TGOOD): экранированная твёрдая изоляция и вакуумные выключатели',
       zh: '2. 对标国际巨头（Ormazabal、Lucy Electric 与特锐德 TGOOD）：单相全屏蔽固封与真空灭弧创新',
       ja: '2. 先進グローバルブランド対比：単相完全シールド封入と高信頼度真空遮断構造',
       es: '2. Comparativa con Líderes Globales (Ormazabal, Lucy, TGOOD): Encapsulamiento Sólido Blindado y Corte en Vacío',
@@ -3450,6 +3463,18 @@ Key Feichi Solid Insulated RMU (SIS) Mechanical & Electrical Specifications:
 4. Protection Degree: High-voltage solid-sealed module IP67 (Fully Submersible), Enclosure IP4X / IP54 (Outdoor kiosk)
 5. Mechanical Endurance: Circuit Breaker M2 Class (10,000 operations), Disconnector E3/M1 Class (2,000 operations)
 6. Sub-Zero Operating Range: -50°C to +55°C (GOST 15150-69 УХЛ1 verified)`,
+      ru: `Сравнение с международными лидерами распределительного оборудования среднего напряжения:
+• Ormazabal (Испания): пионер в области вторичного распределения RMU, более 1,5 млн установленных блоков. Новая линейка cgm.zero24 использует технический чистый воздух и вакуумную коммутацию. Feichi применяет сходную модульную конструкцию с фазными штекерами и дугостойкими разгрузочными каналами по IEC 62271-200.
+• Lucy Electric (Великобритания): известна сериями Aegis и Sabre. Сильные стороны — наружные корпуса IP65 и моторизованные приводы. В КРУ Feichi — закалённые нержавеющие тяги, двойные магнитные защёлки и моторизованные пружинные приводы, работоспособные до −50 °C.
+• TGOOD (TELD): лидер в модульных подстанциях и твёрдотельной изоляции. Feichi использует модульные выдвижные твёрдотельные кассеты с индикаторами наличия напряжения, встроенными комбинированными датчиками тока и напряжения (LPIT по IEC 61869-10/11) и самовосстанавливающимися силиконовыми соединителями шин.
+
+Основные параметры твёрдотельного RMU (SIS) Feichi:
+1. Номинальное напряжение: 12 / 24 / 40,5 кВ (номинальный ток 630 / 1250 A).
+2. Ток кратковременной стойкости (Icw): 20 кА/4 с, 25 кА/4 с (пиковый: 50 / 63 кА).
+3. Класс внутренней дуги: IAC AFLR 20 кА / 1,0 с (с трёх и четырёх сторон).
+4. Степень защиты: твёрдозалитый высоковольтный модуль IP67 (полное погружение), корпус IP4X / уличный шкаф IP54.
+5. Механическая износостойкость: вакуумный выключатель класс M2 (10 000 циклов), разъединитель E3/M1 (2 000 циклов).
+6. Диапазон рабочих температур: −50…+55 °C (подтверждено по ГОСТ 15150-69 УХЛ1).`,
       zh: `对标国际中压开关行业三大标杆：
 • 西班牙 Ormazabal（奥马扎宝）：全球中压二次配电环网柜巨头，其推出的 cgm.zero24 系列采用工业纯净干燥空气与真空灭弧技术。飞驰电气吸收其顶置母线快速快插式扩展架构与底部独立燃弧泄压通道设计，确保柜体达到严苛的 IAC AFLR 20kA/1s 内部燃弧等级。
 • 英国 Lucy Electric：在户外重载 RMU（Aegis / Sabre 系列）及恶劣环境电动操作机构领域享誉全球。飞驰电气全系环保环网柜采用不锈钢传动连杆、双稳态永磁/弹簧操动机构，并配置耐 -50°C 专用特种润滑脂与 PTC 智能加热除湿模块。
@@ -3467,12 +3492,14 @@ Key Feichi Solid Insulated RMU (SIS) Mechanical & Electrical Specifications:
     },
     sec3Title: {
       en: '3. Technical Comparison Matrix: SF6 Gas RMU vs Solid Shielded RMU (SIS) vs Dry Air Eco GIS',
+      ru: '3. Матрица сравнения: элегазовый RMU, твёрдотельный SIS и сухой воздух Clean Air',
       zh: '3. 技术参数与工程特性对比：传统 SF6 充气柜 vs 固体绝缘环网柜 (SIS) vs 干燥空气环保柜',
       ja: '3. 技術仕様比較：SF6ガス絶縁RMU vs 固体絶縁RMU (SIS) vs 乾燥空気絶縁GIS',
       es: '3. Matriz Comparativa Técnica: Celdas SF6 vs Aislamiento Sólido (SIS) vs Aire Seco',
     },
     tableHeaders: {
       en: ['Engineering Parameter', 'Traditional SF6 Gas Insulated RMU', 'Feichi Solid Insulated RMU (SIS Series)', 'Feichi Dry Air Insulated RMU (Clean Air)'],
+      ru: ['Инженерный параметр', 'Традиционный элегазовый RMU (SF6)', 'Твёрдотельный RMU Feichi (серия SIS)', 'Воздушный RMU Feichi (Clean Air)'],
       zh: ['工程核心指标', '传统 SF6 充气式环网柜', '飞驰电气 固体绝缘环网柜 (SIS 系列)', '飞驰电气 干燥空气绝缘环网柜 (Clean Air)'],
       ja: ['主要エンジニアリング指標', '従来型 SF6 ガス絶縁RMU', '飛馳電気 固体絶縁RMU (SISシリーズ)', '飛馳電気 乾燥空気絶縁RMU (Clean Air)'],
       es: ['Parámetro de Ingeniería', 'Celda Tradicional Aislada en SF6', 'Celda de Aislamiento Sólido Feichi (SIS)', 'Celda de Aire Seco Feichi (Clean Air)'],
@@ -3487,6 +3514,16 @@ Key Feichi Solid Insulated RMU (SIS) Mechanical & Electrical Specifications:
         ['Internal Arc Containment (IAC)', 'IAC AFL 20kA/1s (Gas tank explosion risk)', 'IAC AFLR 20kA/1s, 25kA/1s (Directional vent channel)', 'IAC AFLR 20kA/1s (Zero toxic byproduct release)'],
         ['Pressure Monitoring & Gas Refill', 'Requires manometer, density relay & periodic SF6 top-up', 'Zero gas pressure monitoring; completely dry & maintenance-free', 'Low-pressure sealed dry air; no toxic decomposition products'],
         ['Submersible & Flood Resistance', 'IP65 tank (External cables prone to moisture)', 'IP67 fully shielded vacuum module (Operable after flood)', 'IP65 stainless steel sealed tank with IP67 cable bushings'],
+      ],
+      ru: [
+        ['Изолирующая среда', 'Шестифтористая сера (SF6, 0,04–0,05 МПа изб.)', 'Твёрдая заливка эпоксидной смолой APG', 'Технический сухой воздух (80 % N2 + 20 % O2, точка росы ≤ −60 °C)'],
+        ['Потенциал глобального потепления (GWP)', '24 300 (сильный парниковый газ)', '0 (нулевые выбросы, GWP=0)', '0 (нулевые выбросы, GWP=0)'],
+        ['Соответствие регламенту ЕС F-Gas', 'Не соответствует (запрет с 2026/2030)', '100 % соответствует (освобождён от запретов)', '100 % соответствует (освобождён от запретов)'],
+        ['Минимальная рабочая температура', '−25 °C (риск сжижения ниже −30 °C)', '−50…−60 °C (полная стабильность)', '−60 °C (чистый воздух не сжижается)'],
+        ['Межфазная изоляция', 'Общий газовый бак (дуга может перейти на другие фазы)', 'Однофазный экранированный монолит (нет межфазного пробоя)', 'Отдельные вакуумные камеры в баке с сухим воздухом'],
+        ['Внутренняя дуга (IAC)', 'IAC AFL 20 кА/1 с (риск разрыва бака)', 'IAC AFLR 20 кА/1 с, 25 кА/1 с (направленные каналы)', 'IAC AFLR 20 кА/1 с (без токсичных продуктов)'],
+        ['Контроль давления и дозаправка', 'Нужны манометр, реле плотности и периодическая дозаправка', 'Контроль давления газа не требуется, обслуживание не нужно', 'Герметичный сухой воздух низкого давления, без токсичных продуктов разложения'],
+        ['Защита от затопления', 'Бак IP65 (наружные кабельные вводы уязвимы)', 'Модуль IP67 (работоспособен после затопления)', 'Бак IP65 из нержавеющей стали с вводами IP67'],
       ],
       zh: [
         ['主绝缘与灭弧介质', '六氟化硫气体 (SF6, 相对压力 0.04~0.05 MPa)', '环氧树脂 APG 固封极柱 + 导电屏蔽接地层', '工业合成干燥空气 (80% N2 + 20% O2, 露点 ≤ -60°C)'],
@@ -3521,6 +3558,7 @@ Key Feichi Solid Insulated RMU (SIS) Mechanical & Electrical Specifications:
     },
     sec4Title: {
       en: '4. Engineering Specification Scenarios & Selection Blueprint',
+      ru: '4. Инженерные сценарии и методика выбора',
       zh: '4. 海外工程典型应用场景与设备选型决策蓝图',
       ja: '4. 適用産業シナリオと最適機種選定ガイドライン',
       es: '4. Escenarios de Aplicación y Guía de Selección para Ingeniería',
@@ -3546,6 +3584,28 @@ Key Feichi Solid Insulated RMU (SIS) Mechanical & Electrical Specifications:
           title: 'Urban Underground Vault Substations & High-Rise Buildings',
           recommend: 'Compact Solid Insulated RMU with Directional IAC-AFLR 20kA/1s Venting',
           reason: 'Zero toxic gas decomposition byproducts (no SOF2 or HF toxic gases upon arcing) ensures maximum human safety in enclosed civilian basements.',
+        },
+      ],
+      ru: [
+        {
+          title: 'Сибирские и северные сети с экстремальным холодом (−50 °C, ГОСТ УХЛ1)',
+          recommend: 'Твёрдотельный RMU (серия SIS, 10 / 20 / 35 кВ)',
+          reason: 'Отсутствие давления газа исключает пробой из-за сжижения SF6; силиконовые соединители шин сохраняют эластичность при морозах.',
+        },
+        {
+          title: 'Проекты декарбонизации сетей ЕС и Северной Америки (F-Gas)',
+          recommend: 'Воздушный RMU (серия Clean Air, 12 / 24 кВ)',
+          reason: 'Полное соответствие EU 2024/573, без фторсодержащих газов, габариты как у старых SF6-шкафов — прямая замена.',
+        },
+        {
+          title: 'Прибрежные порты, морской ветер и химические производства (C5-M)',
+          recommend: 'Твёрдотельный RMU с погружаемыми блоками IP67',
+          reason: 'Полная заливка эпоксидной смолой защищает токоведущие части от солевого тумана, SO2 и конденсата.',
+        },
+        {
+          title: 'Городские подземные подстанции и высотные здания',
+          recommend: 'Компактный твёрдотельный RMU с направленным сбросом IAC-AFLR 20 кА/1 с',
+          reason: 'Не образует токсичных продуктов разложения (SOF2, HF), обеспечивая безопасность персонала в закрытых помещениях.',
         },
       ],
       zh: [
@@ -3618,12 +3678,14 @@ Key Feichi Solid Insulated RMU (SIS) Mechanical & Electrical Specifications:
     hasCalculator: 'sld',
     ctaTitle: {
       en: 'Download SF6-Free RMU Technical Specification & Request Single-Line Diagram (SLD / CAD)',
+      ru: 'Скачать технические характеристики RMU без SF6 и запросить однолинейную схему (SLD / CAD)',
       zh: '获取无SF6环保环网柜全套技术协议、CAD电气单线图与选型方案',
       ja: 'SF6フリーRMU技術仕様書および単線結線図（SLD / CAD）のダウンロード',
       es: 'Descargar Especificación Técnica de Celdas Sin SF6 y Solicitar Diagrama Unifilar (CAD)',
     },
     ctaDesc: {
       en: 'Feichi MV Switchgear Engineering Team (Lead: Henry) provides full CAD drawings, GOST/IEC type-test dossiers, and tailored project proposals within 24 hours.',
+      ru: 'Отдел КРУ среднего напряжения Feichi (руководитель — Henry) предоставит CAD-чертежи, досье типовых испытаний ГОСТ/IEC и технико-коммерческое предложение в течение 24 часов.',
       zh: '飞驰电气中压开关成套技术工程部（总工/外贸对接人：Henry）将在 24 小时内为您提供完整的开关柜 CAD 外形图、一次单线图、GOST/IEC 型式试验报告与定制报价。',
       ja: '飛馳電気中圧スイッチギア部門が24時間以内にCAD図面、型式試験レポート、プロジェクト提案書を提出します。',
       es: 'El departamento técnico de Feichi entregará planos CAD, reportes de ensayos de tipo GOST/IEC y propuesta comercial personalizada en 24 horas.',
