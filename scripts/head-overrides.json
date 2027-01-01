@@ -2274,5 +2274,9 @@
   "/ru/resources/underground-coal-mine-flameproof-substation-kbsgzy-guide": {
     "title": "Взрывозащищённая подстанция KBSGZY для шахт | Feichi",
     "description": "Рудничная подстанция KBSGZY Ex d I Mb: оболочка >1 МПа, зазоры 0,4 мм, отключение утечки <30 мс, 315–4000 кВА, класс H/C, рельсовая тележка."
+  },
+  "/ru/resources/ccteg-psa-nitrogen-generation-and-coal-mine-safety-sizing-guide": {
+    "title": "Азотная станция PSA FC-N2 для шахт: расчёт и цикл | Feichi",
+    "description": "Расчёт подачи азота для выработанного пространства по MT/T 750, мощность 300–1500 Нм³/ч, чистота 97–99,5 %, цикл PSA и датчик O2 с Modbus для SCADA шахты."
   }
 }
