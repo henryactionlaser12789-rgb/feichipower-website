@@ -1879,9 +1879,10 @@ Protection engineering solutions implemented by Feichi include:
     week: 9,
     slug: 'underground-coal-mine-flameproof-substation-kbsgzy-guide',
     category: 'mining',
-    categoryLabel: { en: 'Mining Safety & Hazardous Systems', zh: '工矿特种安全与制氮系统', ja: '鉱山安全・ガス防災', es: 'Sistemas Mineros y Seguridad' },
+    categoryLabel: { en: 'Mining Safety & Hazardous Systems', zh: '工矿特种安全与制氮系统', ja: '鉱山安全・ガス防災', es: 'Sistemas Mineros y Seguridad', ru: 'Горно-шахтное оборудование и безопасность' },
     title: {
       en: 'Underground Coal Mine Flameproof Substation (KBSGZY Series) vs Surface Industrial Substations: Hazardous Area Engineering',
+      ru: 'Рудничная взрывозащищённая подстанция KBSGZY для угольных шахт и наземные промышленные подстанции: проектирование для опасных зон',
       zh: '矿用隔爆型移动变电站（KBSGZY 系列）与地面工业箱变对比：高瓦斯爆炸性危险环境电气工程设计',
       ja: '炭鉱坑内用防爆移動変電所（KBSGZYシリーズ）：高濃度メタン危険場所における防爆電気エンジニアリング',
       es: 'Subestaciones Móviles Antiexplosivas para Minería Subterránea (Serie KBSGZY) vs Superficiales',
@@ -1895,20 +1896,23 @@ Protection engineering solutions implemented by Feichi include:
     },
     author: {
       en: 'Feichi Mining Equipment & Flameproof Substation Dept',
+      ru: 'Отдел горно-шахтного оборудования и взрывозащищённых подстанций Feichi',
       zh: '飞驰电气矿用装备与隔爆变配电技术部',
       ja: '飛馳電気 鉱山・防爆変電技術部門',
       es: 'Dpto. de Equipos Mineros y Subestaciones Antiexplosivas Feichi',
     },
     standards: 'IEC 60079-0/1 (Ex d I Mb) / GB 3836 / MT/T 827 / MA Mark',
-    readTime: { en: '15 Min Read', zh: '15 分钟深度阅读', ja: '所要时间：15分', es: '15 Min de Lectura' },
+    readTime: { en: '15 Min Read', zh: '15 分钟深度阅读', ja: '所要时间：15分', es: '15 Min de Lectura', ru: '15 мин чтения' },
     summary: {
       en: 'Technical comparison of underground flameproof mobile substations (KBSGZY, Ex d I Mb) featuring cylindrical corrugated explosion-proof casings, high-voltage vacuum switches, and ultra-fast (<30ms) selective earth-leakage tripping.',
+      ru: 'Техническое сравнение рудничных взрывозащищённых мобильных подстанций (KBSGZY, Ex d I Mb) с цилиндрическими гофрированными взрывонепроницаемыми оболочками, вакуумными выключателями и сверхбыстрой (< 30 мс) селективной защитой от утечек на землю.',
       zh: '深入解析矿用隔爆型移动变电站（KBSGZY）与地面普通箱变的根本差异：圆筒形波纹隔爆外壳机械抗爆强度、高压真空负荷开关防爆结构以及低压微机超快（<30ms）选择性漏电保护机制。',
       ja: '坑内用防爆移動変電所（KBSGZY）の耐圧防爆構造（Ex d I Mb）、円筒波形シェル強度、30ms以下の超高速地絡漏電遮断技術を解説。',
       es: 'Análisis de subestaciones subterráneas antiexplosivas KBSGZY (Ex d I Mb): envolvente corrugada resistente a detonaciones y disparo por fuga a tierra en <30ms.',
     },
     sec1Title: {
       en: '1. Flameproof Explosion Containment Physics (Ex d I Mb Certification)',
+      ru: '1. Физика взрывозащитной оболочки (сертификация Ex d I Mb)',
       zh: '1. 矿用隔爆结构机理（Ex d I Mb 煤安认证）与机械抗爆强度计算',
       ja: '1. 耐圧防爆構造原理（Ex d I Mb認証）と爆発圧力封じ込め設計',
       es: '1. Principios de Contención Antiexplosiva (Certificación Ex d I Mb)',
@@ -1917,6 +1921,9 @@ Protection engineering solutions implemented by Feichi include:
       en: `Underground coal mines contain explosive mixtures of methane ($CH_4$) and coal dust. Unlike surface substations that rely on sheet metal enclosures, the KBSGZY underground mobile substation utilizes a heavy cylindrical corrugated steel shell engineered per IEC 60079-1 (Ex d I Mb):
 1. Containment of Internal Explosion: If an internal electric arc ignites methane inside the transformer shell, the casing withstands dynamic blast pressures exceeding 1.0 MPa without structural rupture or permanent plastic deformation.
 2. Flameproof Joint Flanges: Mating joint gaps are strictly machined ($W \\le 0.4\\text{ mm}$, length $L \\ge 25\\text{ mm}$). When hot gases escape through the gap, they are rapidly cooled below the ignition temperature of surrounding mine atmosphere ($T < 450^\\circ\\text{C}$).`,
+      ru: `В угольных шахтах присутствуют взрывоопасные смеси метана ($CH_4$) и угольной пыли. В отличие от наземных подстанций с листовыми металлическими оболочками, рудничная мобильная подстанция KBSGZY использует тяжёлый цилиндрический гофрированный стальной корпус, спроектированный по IEC 60079-1 (Ex d I Mb):
+1. Удержание внутреннего взрыва: если внутренняя электрическая дуга воспламеняет метан внутри оболочки трансформатора, корпус выдерживает динамическое давление взрыва свыше 1,0 МПа без разрушения и остаточной пластической деформации.
+2. Взрывонепроницаемые фланцевые соединения: зазоры сопрягаемых поверхностей строго обработаны ($W \\le 0.4\\text{ mm}$, длина $L \\ge 25\\text{ mm}$). Выходящие через зазор горячие газы быстро охлаждаются ниже температуры воспламенения окружающей шахтной атмосферы ($T < 450^\\circ\\text{C}$).`,
       zh: `煤矿井下采掘工作面充满易燃易爆的瓦斯气体（甲烷 $CH_4$）和悬浮煤尘。与地面箱变采用薄钢板不同，KBSGZY 矿用隔爆型移动变电站采用特厚圆筒形波纹钢制隔爆外壳，严格符合 IEC 60079-1 与 GB 3836（Ex d I Mb 矿用最高防爆等级）：
 1. 内部爆炸压力遏制：当变压器内部发生局部放电或电弧点燃渗入的瓦斯时，隔爆外壳可承受高达 1.0 MPa 以上的瞬时动态爆炸冲击波而不发生破裂或永久性形变。
 2. 隔爆接合面精加工：法兰接合面间隙严格控制在极限公差内（间隙 $W \\le 0.4\\text{ mm}$，有效宽度 $L \\ge 25\\text{ mm}$）。高温燃烧气体逸出法兰缝隙时被迅速冷却至外部瓦斯自燃点（$T < 450^\\circ\\text{C}$）以下，杜绝引爆矿井外部环境。`,
@@ -1925,6 +1932,7 @@ Protection engineering solutions implemented by Feichi include:
     },
     sec2Title: {
       en: '2. Ultra-Fast Selective Earth-Leakage Protection (< 30ms)',
+      ru: '2. Сверхбыстрая селективная защита от утечек на землю (< 30 мс)',
       zh: '2. 低压侧智能微机选择性漏电保护与超快（< 30ms）跳闸断电机制',
       ja: '2. 30ms以下 超高速選択性地絡漏電遮断技術',
       es: '2. Protección Selectiva contra Fugas a Tierra de Ultra Alta Velocidad (<30ms)',
@@ -1935,6 +1943,11 @@ The low-voltage protection unit of the KBSGZY substation features:
 • Zero-Sequence Power Direction Algorithm: Accurately identifies the faulted outgoing feeder cable without false tripping healthy branch circuits.
 • High-Speed Vacuum Contactor Interrupter: Clears short circuits and earth leaks in less than 20–30ms.
 • 1200V / 3300V High-Power Output: Supplies continuous power to heavy shearers, roadheaders, and high-capacity armored face conveyors (AFC).`,
+      ru: `Правила электробезопасности угольных шахт требуют, чтобы любое замыкание на землю или поражение человека током отключалось за 30 миллисекунд, прежде чем искра вызовет взрыв газа.
+Блок низковольтной защиты подстанции KBSGZY включает:
+• Алгоритм направленной мощности нулевой последовательности: точно определяет аварийный отходящий кабель без ложного отключения здоровых линий.
+• Быстродействующий вакуумный контактор: отключает КЗ и утечки на землю менее чем за 20–30 мс.
+• Выход большой мощности 1200 В / 3300 В: непрерывное питание мощных комбайнов, проходческих машин и забойных конвейеров (AFC).`,
       zh: `煤矿井下供电规程强制要求：当低压供电电缆发生单相接地或人身触电时，系统必须在 30 毫秒（0.03秒）内瞬间切断电源，杜绝产生引爆瓦斯的危险电火花。
 飞驰与煤科院联合研发的 KBSGZY 低压保护箱配备：
 • 零序功率方向型选择性漏电保护：精确锁定发生漏电的支路电缆，只跳故障回路，非故障支路不停电。
@@ -1945,12 +1958,14 @@ The low-voltage protection unit of the KBSGZY substation features:
     },
     sec3Title: {
       en: '3. Technical Comparison: KBSGZY Underground Mobile vs Standard Surface Substation',
+      ru: '3. Сравнение: рудничная мобильная KBSGZY и наземная подстанция',
       zh: '3. 矿用隔爆移动变电站与地面工业箱变技术对照表',
       ja: '3. 坑内防爆変電所 vs 地上箱型変電所 仕様比較',
       es: '3. Comparativa Subestación Minera KBSGZY vs Subestación Superficial',
     },
     tableHeaders: {
       en: ['Technical Specification', 'KBSGZY Series (Underground Flameproof)', 'Standard YB Series (Surface Compact Substation)'],
+      ru: ['Технический параметр', 'Серия KBSGZY (рудничная взрывозащищённая)', 'Серия YB (наземная комплектная подстанция)'],
       zh: ['核心技术参数', 'KBSGZY 系列 (矿用隔爆移动变电站)', '标准 YB 系列 (地面预装式箱式变电站)'],
       ja: ['設計パラメータ', 'KBSGZY 坑内防爆移動変電所', 'YB 地上プレハブ変電所'],
       es: ['Parámetro Técnico', 'Serie KBSGZY (Mina Subterránea)', 'Serie YB (Superficie Estándar)'],
@@ -1964,6 +1979,15 @@ The low-voltage protection unit of the KBSGZY substation features:
         ['Insulation Temperature Class', 'Class H (180°C) or Class C (220°C) Nomex Paper', 'Class F (155°C) Dry or Class A Oil'],
         ['Mobility & Running Gear', 'Mine Track Rail Wheels (600mm/900mm Gauge) or Skid', 'Stationary Concrete Foundation Mounting'],
         ['Earth Leakage Clearance Time', '< 30 ms (Ultra-Fast Selective Cutoff)', '100 ms – 300 ms (Standard Grid Coordination)'],
+      ],
+      ru: [
+        ['Класс взрывозащиты', 'Ex d I Mb (обязательная сертификация безопасности шахт MA)', 'Невзрывозащищённое (стандартное IP54)'],
+        ['Механическая конструкция оболочки', 'Тяжёлый цилиндрический гофрированный стальной корпус (взрывостойкость > 1 МПа)', 'Листовая сталь / гальванизированный профильный корпус'],
+        ['Классы напряжения', '6 кВ, 10 кВ / 1,2 кВ, 3,45 кВ', '10 кВ, 24 кВ, 35 кВ / 0,4 кВ'],
+        ['Диапазон мощности', '315 кВА – 4 000 кВА', '100 кВА – 3 150 кВА'],
+        ['Класс нагревостойкости изоляции', 'Класс H (180 °C) или класс C (220 °C), бумага Nomex', 'Класс F (155 °C) сухой или класс A масляный'],
+        ['Ходовая часть', 'Шахтные рельсовые колёсные тележки (колея 600/900 мм) или салазки', 'Стационарное крепление на бетонном фундаменте'],
+        ['Время отключения при утечке на землю', '< 30 мс (сверхбыстрое селективное отключение)', '100–300 мс (стандартная координация сети)'],
       ],
       zh: [
         ['防爆认证等级', 'Ex d I Mb (国家强制性煤安 MA 认证)', '非防爆 (标准户外 IP54 防风雨等级)'],
@@ -1989,6 +2013,7 @@ The low-voltage protection unit of the KBSGZY substation features:
     },
     sec4Title: {
       en: '4. Critical Installation and Deployment Guidelines for Underground Substations',
+      ru: '4. Ключевые рекомендации по установке и развёртыванию рудничных подстанций',
       zh: '4. 矿用变电站井下硐室布置与综采工作面跟机推进选型',
       ja: '4. 坑内変電室配置および採掘切羽追従計画',
       es: '4. Pautas de Instalación en Galerías Mineras y Frentes de Explotación',
@@ -2004,6 +2029,18 @@ The low-voltage protection unit of the KBSGZY substation features:
           title: 'Central Underground Mine Chamber (Pumping & Ventilation Substation)',
           recommend: 'Pick: High-Capacity Stationary Flameproof Skid Substation',
           reason: 'Provides continuous 1140V/660V power to essential drainage pumps and auxiliary ventilation fans with dual-source ATS.',
+        },
+      ],
+      ru: [
+        {
+          title: 'Полностью механизированный очистной забой (передвижное питание)',
+          recommend: 'Выбор: мобильная KBSGZY на рельсовой тележке',
+          reason: 'Плавно перемещается вслед за подвиганием забоя, питая мощные комбайны и забойные конвейеры.',
+        },
+        {
+          title: 'Центральная камера шахты (водоотлив и вентиляция)',
+          recommend: 'Выбор: стационарная взрывозащищённая подстанция на салазках большой мощности',
+          reason: 'Обеспечивает непрерывное питание 1140/660 В для главных водоотливных насосов и вспомогательных вентиляторов с АВР двух источников.',
         },
       ],
       zh: [
@@ -2045,12 +2082,14 @@ The low-voltage protection unit of the KBSGZY substation features:
     },
     ctaTitle: {
       en: 'Request KBSGZY Flameproof Substation CAD Drawings & MA Certifications',
+      ru: 'Запросить CAD-чертежи взрывозащищённой подстанции KBSGZY и сертификаты MA',
       zh: '获取矿用隔爆移动变电站（KBSGZY）图纸、煤安（MA）认证证书与技术报价',
       ja: 'KBSGZY 坑内防爆変電所 図面・MA認証証明書・見積のご請求',
       es: 'Solicitar Planos y Certificaciones Mineras de la Subestación KBSGZY',
     },
     ctaDesc: {
       en: 'Contact Technical Director Henry at Feichi for complete electrical schematics, short-circuit protection calculations, and formal proposals.',
+      ru: 'Свяжитесь с техническим директором Henry в Feichi для получения полных электрических схем, расчётов токов КЗ и официальных предложений.',
       zh: '联系飞驰电气项目负责人 Henry，获取完整的隔爆开关保护配置、顺槽供电计算书与成套技术报价单。',
       ja: '担当のHenryまでご連絡ください。防爆図面および技術提案書を24時間以内に提供します。',
       es: 'Contacte al Ing. Henry para obtener diagramas unifilares y certificación minera.',
