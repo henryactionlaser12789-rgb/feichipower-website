@@ -2270,5 +2270,9 @@
   "/ru/resources/transformer-dissolved-gas-analysis-dga-and-dielectric-health-guide": {
     "title": "DGA трансформатора: газы, треугольник Дюваля | Feichi",
     "description": "Как читать DGA масляного трансформатора: H2, CH4, C2H2, C2H4, CO, треугольник Дюваля PD/T1/T2/T3/D1/D2/DT и пределы IEEE C57.104 в ppm."
+  },
+  "/ru/resources/underground-coal-mine-flameproof-substation-kbsgzy-guide": {
+    "title": "Взрывозащищённая подстанция KBSGZY для шахт | Feichi",
+    "description": "Рудничная подстанция KBSGZY Ex d I Mb: оболочка >1 МПа, зазоры 0,4 мм, отключение утечки <30 мс, 315–4000 кВА, класс H/C, рельсовая тележка."
   }
 }

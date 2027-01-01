@@ -40,7 +40,7 @@ export const RESOURCE_LOCALES: Record<string, string[]> = {
   'smart-vacuum-recloser-and-overhead-distribution-automation-guide': ['en', 'ru'],
   'svg-statcom-high-voltage-reactive-power-compensation-guide': ['en', 'es', 'ja', 'zh'],
   'transformer-dissolved-gas-analysis-dga-and-dielectric-health-guide': ['en', 'es', 'ja', 'ru', 'zh'],
-  'underground-coal-mine-flameproof-substation-kbsgzy-guide': ['en', 'es', 'ja', 'zh'],
+  'underground-coal-mine-flameproof-substation-kbsgzy-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'utility-scale-solar-pv-and-bess-1500v-mv-skid-substation-guide': ['en', 'ru'],
 };
 
