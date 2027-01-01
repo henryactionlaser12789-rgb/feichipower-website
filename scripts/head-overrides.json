@@ -2278,5 +2278,9 @@
   "/ru/resources/ccteg-psa-nitrogen-generation-and-coal-mine-safety-sizing-guide": {
     "title": "Азотная станция PSA FC-N2 для шахт: расчёт и цикл | Feichi",
     "description": "Расчёт подачи азота для выработанного пространства по MT/T 750, мощность 300–1500 Нм³/ч, чистота 97–99,5 %, цикл PSA и датчик O2 с Modbus для SCADA шахты."
+  },
+  "/ru/resources/ehouse-prefabricated-modular-substation-engineering-guide": {
+    "title": "E-House 35–110 кВ: модульная подстанция БМЗ | Feichi",
+    "description": "Модульная подстанция E-House (БМЗ) 35/110 кВ: салазки Q355B/09G2S, EI 120, IAC-AFLR 31,5 кА, УХЛ1 -60 °C, IEC 61850 и ГОСТ 104, монтаж 7–15 дней."
   }
 }

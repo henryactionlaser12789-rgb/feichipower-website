@@ -3093,12 +3093,14 @@ Feichi применяет активный двухконтурный компл
     category: 'substation',
     categoryLabel: {
       en: 'E-House & Modular Substation Systems',
+      ru: 'Модульные E-House и блочные подстанции',
       zh: '预制舱式模块化变电站 (E-House / БМЗ)',
       ja: 'E-House・モジュール式変電所',
       es: 'Sistemas E-House y Subestaciones Modulares',
     },
     title: {
       en: '35kV & 110kV Prefabricated Modular Substation (E-House / БМЗ): Turnkey Architecture, Internal Arc IAC-AFLR Safety & Dual IEC/GOST Compliance for Global Mining & Renewable EPC Projects',
+      ru: 'Быстровозводимые модульные подстанции (E-House / БМЗ) 35 и 110 кВ: комплектная архитектура, дуга IAC-AFLR и соответствие IEC/ГОСТ для горных и ВИЭ-проектов EPC',
       zh: '35kV/110kV 预制舱式模块化变电站（E-House / БМЗ）：交钥匙集成架构、IAC-AFLR 内部燃弧安全与 IEC/ГОСТ 双标认证工程落地指南',
       ja: '35kV/110kV プレハブ型モジュール変電所（E-House / БМЗ）：ターンキー統合構造・アーク安全IAC-AFLR・IEC/GOST両規格適合設計ガイド',
       es: 'Subestaciones Modulares Prefabricadas E-House / БМЗ de 35kV/110kV: Arquitectura Llave en Mano, Seguridad de Arco IAC-AFLR y Cumplimiento Dual IEC/GOST',
@@ -3112,6 +3114,7 @@ Feichi применяет активный двухконтурный компл
     },
     author: {
       en: 'Feichi Modular EPC & Heavy Industry Engineering Dept (Lead: Henry)',
+      ru: 'Отдел модульных EPC-решений и тяжёлой промышленности Feichi (руководитель: Henry)',
       zh: '飞驰电气模块化 EPC 与重工工程部（总工/外贸对接人：Henry）',
       ja: '飛馳電気 モジュールEPC・重工業技術部門（担当：Henry）',
       es: 'Departamento Técnico de EPC Modular Feichi (Lead: Henry)',
@@ -3125,12 +3128,14 @@ Feichi применяет активный двухконтурный компл
     },
     summary: {
       en: 'Comprehensive technical blueprint for 35kV/110kV Prefabricated Electrical Houses (E-House / БМЗ). Covers structural skid engineering, 2-hour fire-rated composite cladding, integrated medium/low voltage GIS/AIS switchgear, active microclimate HVAC, IEC 61850 & GOST R MEK 60870-5-104 SCADA telemetry, and rapid site commissioning reducing on-site civil works by over 75%.',
+      ru: 'Комплексный технический обзор быстровозводимых электротехнических зданий (E-House / БМЗ) 35 и 110 кВ: несущие рамы-салазки, огнестойкие EI 120 панели, встроенные КРУ среднего и низкого напряжения, микроклимат HVAC, телемеханика IEC 61850 и ГОСТ Р МЭК 60870-5-104, а также сокращение работ на площадке более чем на 75 %.',
       zh: '系统拆解面向全球新能源升压站、跨国矿山及极寒油气田的 35kV/110kV 预制舱式变电站（E-House / БМЗ）工程体系。深度涵盖重载一体化钢结构底座、2小时耐火等级复合保温板、中高压成套 GIS/AIS 开关柜集成、恒温除湿主动微气候系统及 IEC 61850 / 俄标 MEK 104 远动监控，帮助 EPC 缩减 75% 以上现场土建周期。',
       ja: '35kV/110kV プレハブ型E-House（BMZ）の技術設計書。重構造スキッド、2時間耐火パネル、GIS/AISスイッチギア統合、IEC 61850遠隔監視システムを解説し、現地工期を75%短縮するターンキーソリューションを提示。',
       es: 'Guía técnica integral para subestaciones modulares E-House (БМЗ) de 35kV/110kV. Aislamiento ignífugo de 2 horas, integración de celdas MT/BT, control microclimático y reducción del 75% en obra civil.',
     },
     sec1Title: {
       en: '1. Turnkey Modular Structural Architecture & Fast-Track Foundation Engineering',
+      ru: '1. Комплектная модульная конструкция и быстровозводимые фундаменты',
       zh: '1. 交钥匙模块化结构架构与极速免深坑基础工程',
       ja: '1. ターンキーモジュール構造と省力化基礎設計',
       es: '1. Arquitectura Modular Llave en Mano e Ingeniería de Cimentación Rápida',
@@ -3142,6 +3147,12 @@ Key engineering highlights of Feichi E-House systems:
 • Heavy-Duty Structural Skid Base: Welded from high-yield structural steel beams (Q355B / 09G2S for Siberian cold climates) capable of single-point crane lifting or multi-point hydraulic jacking. The base includes integrated bottom cable raceways, copper grounding grids ($\\ge 50\\times 5\,\\text{mm}$), and vibration-damped transformer mounting pads.
 • Multi-Layer Insulated Enclosure: External 2.0mm–3.0mm Cor-Ten or hot-dip galvanized steel sheet with an internal core of 100mm–150mm non-combustible rockwool or rigid PIR sandwich panels ($K \\le 0.32\,\\text{W}/(\\text{m}^2\\cdot\\text{K})$). Provides EI 120 (2-hour fire endurance) and IP55 weather sealing against extreme sandstorms, heavy blizzards, and chemical fumes.
 • Skid-Mount / Screw-Pile Foundation Compatibility: Eliminates massive concrete basements; E-Houses can be installed directly onto engineered screw piles, precast concrete sleeper pads, or level gravel beds, slashing on-site installation schedules from 6 months to under 15 days.`,
+      ru: `Традиционные подстанции с монолитным ж/б зданием требуют месяцев сложных строительных работ, кладки и длительной прокладки кабелей в тяжёлых погодных условиях. Быстровозводимый электротехнический корпус (E-House / БМЗ — блочно-модульное здание) меняет подход: модули собираются, испытываются и предварительно налаживаются на заводе и поставляются на площадку в готовом виде.
+
+Ключевые инженерные особенности E-House Feichi:
+• Тяжёлая несущая рама-салазки: сварная из высокопрочных двутавров (Q355B / 09G2S для сибирского холода), допускает подъём краном за одну точку или гидравлическими домкратами в нескольких точках. В основании — интегрированные кабельные каналы, медный контур заземления ($\\ge 50\\times 5\\,\\text{mm}$) и виброизолирующие опоры трансформатора.
+• Многослойная ограждающая оболочка: наружные листы 2,0–3,0 мм из кортеновской стали или горячего цинкования, внутри 100–150 мм негорючей каменной ваты или жёсткие PIR-сэндвич-панели ($K \\le 0.32\\,\\text{W}/(\\text{m}^2\\cdot\\text{K})$). Обеспечивает EI 120 (2 часа огнестойкости) и IP55 — защита от песчаных бурь, снегопадов и химически активных паров.
+• Совместимость с салазками и винтовыми сваями: не требует тяжёлых бетонных подвалов; E-House устанавливается на винтовые сваи, железобетонные лежни или щебёночную подушку, сокращая срок монтажа с 6 месяцев до 15 дней.`,
       zh: `传统的现场土建现浇变电站面临工期冗长（通常需 6~9 个月）、受恶劣雨雪冰冻天气影响大、现场二次接线工作量繁复等痛点。预制舱式模块化变电站（E-House / 俄语区称 БМЗ - Блочно-модульное здание）将所有高低压成套开关柜、变压器、继电保护屏、直流屏、UPS 及自动化监控系统在工厂内完成 100% 组装、联调与预出厂测试，实现“整舱吊装、即插即用”。
 
 飞驰电气 E-House 核心结构优势：
@@ -3153,6 +3164,7 @@ Key engineering highlights of Feichi E-House systems:
     },
     sec2Title: {
       en: '2. Ormazabal & Lucy Electric Benchmark: Internal Arc Safety (IAC-AFLR) & SCADA Telemetry Integration',
+      ru: '2. Ориентир на Ormazabal и Lucy Electric: внутренняя дуга IAC-AFLR и телемеханика SCADA',
       zh: '2. 对标国际标杆（Ormazabal & Lucy Electric）：IAC-AFLR 内部燃弧安全与 IEC 61850 自动化监控',
       ja: '2. 欧州先進基準ベンチマーク：アーク安全性（IAC-AFLR）およびIEC 61850遠隔監視統合',
       es: '2. Benchmark Ormazabal y Lucy Electric: Seguridad de Arco IAC-AFLR y Telemetría SCADA',
@@ -3163,6 +3175,11 @@ Key engineering highlights of Feichi E-House systems:
 • Internal Arc Classification IAC-AFLR (31.5kA / 1s): In the rare event of an internal short-circuit arc, integrated top-venting arc ducts and pressure relief flaps channel superheated ionized gases vertically upwards through dedicated exhaust stacks, protecting maintenance personnel stationed around all four sides (Front, Lateral, Rear).
 • Complete Primary & Secondary Compartmentalization: Form 4b / Class LSC2B-PM metal-clad partitioning guarantees physical isolation between busbar compartments, circuit breaker drawout carriages, and cable termination vaults.
 • Dual-Protocol SCADA Gateway: Microprocessor relays connect via redundant optical Ethernet rings supporting native IEC 61850 (GOOSE / MMS), DNP3, and Russian GOST R MEK 60870-5-104 telemetry, providing real-time harmonic analysis, breaker mechanical life counters, and predictive partial discharge (PD) acoustic monitoring.`,
+      ru: `Сравнивая решения ведущих европейских производителей — Ormazabal (модульная GIS-архитектура) и Lucy Electric (автоматика и распределительное управление), подстанции E-House Feichi объединяют передовые системы безопасности персонала и интеллектуальной телеметрии:
+
+• Класс внутренней дуги IAC-AFLR (31,5 кА / 1 с): при внутреннем дуговом КЗ встроенные верхние газоходы и разгрузочные клапаны направляют перегретые ионизированные газы вертикально вверх через специальные вытяжные стояки, защищая персонал со всех четырёх сторон (спереди, с боков, сзади).
+• Полное разделение первичных и вторичных отсеков: металлическое исполнение Form 4b / Class LSC2B-PM обеспечивает физическую изоляцию отсека сборных шин, отсека выкатного выключателя и кабельного отсека.
+• Двухпротокольный шлюз SCADA: микропроцессорные терминалы подключаются по резервированному оптическому кольцу Ethernet с поддержкой IEC 61850 (GOOSE / MMS), DNP3 и ГОСТ Р МЭК 60870-5-104, обеспечивая онлайн-анализ гармоник, счётчики механического ресурса выключателей и акустический контроль частичных разрядов (ЧР).`,
       zh: `全面对标西欧顶级配电巨头 Ormazabal（模块化气体绝缘气体柜 GIS）与 Lucy Electric（自动化开关与环网供电技术），飞驰电气预制舱在人身电气安全与智能化监控领域确立了行业领先标准：
 
 • 最高安全等级 IAC-AFLR 内部燃弧泄压（31.5kA / 1s）：在极端柜内短路燃弧工况下，舱体顶部配置专用泄压风道与定向防爆膜，将超高温电弧气体垂直向上导引排出，全方位保护舱内外运维人员（AFLR：前、侧、后全方位防电弧）。
@@ -3173,12 +3190,14 @@ Key engineering highlights of Feichi E-House systems:
     },
     sec3Title: {
       en: '3. Technical Specification Matrix: E-House vs Traditional Civil Substation vs Standard Container',
+      ru: '3. Матрица технических характеристик: E-House, традиционная подстанция и типовой контейнер',
       zh: '3. 核心技术参数对比：预制舱 E-House vs 传统土建变电站 vs 普通集装箱改装',
       ja: '3. 仕様比較：E-House vs 従来土建変電所 vs 汎用コンテナ改造品',
       es: '3. Matriz de Especificaciones Técnicas: E-House vs Subestación de Obra Civil vs Contenedor Estándar',
     },
     tableHeaders: {
       en: ['Engineering Parameter', 'Feichi Heavy-Duty E-House (БМЗ)', 'Standard Shipping Container Conversion', 'Traditional On-Site Civil Substation'],
+      ru: ['Инженерный параметр', 'Тяжёлый E-House Feichi (БМЗ)', 'Переоборудованный морской контейнер', 'Традиционная подстанция с монолитным зданием'],
       zh: ['工程技术指标', '飞驰重工预制舱式变电站 (E-House / БМЗ)', '普通海运集装箱简易改装', '传统现场土建现浇变电站'],
       ja: ['技術項目', '飛馳重工業仕様 E-House (BMZ)', '汎用海上コンテナ改造', '従来型現地土建変電所'],
       es: ['Parámetro Técnico', 'Feichi E-House Industrial Reforzada (БМЗ)', 'Contenedor Marítimo Modificado', 'Subestación Tradicional de Obra Civil'],
@@ -3193,6 +3212,16 @@ Key engineering highlights of Feichi E-House systems:
         ['Factory Testing Coverage', '100% Pre-Commissioned & High-Pot Tested', 'Partial mechanical assembly only', '0% (All testing on raw construction site)'],
         ['Seismic & Foundation', '9 Points MSK-64 / Screw-Pile Ready', '6 Points (Requires full flat pad)', 'Requires deep pile excavation & slab'],
         ['Certifications & Approvals', 'IEC 62271, CE, EAC (ТР ТС 004/012/020), ISO', 'Often lack formal type-test reports', 'Local civil permits only'],
+      ],
+      ru: [
+        ['Класс напряжения', '6 кВ – 35 кВ / модульный интерфейс 110 кВ', 'Не выше 24 кВ (ограничен объём)', '10 кВ – 220 кВ'],
+        ['Класс внутренней дуги', 'IAC-AFLR 31,5 кА / 1 с (IEC 62271-200)', 'Отсутствует / только IAC-A (высокий риск)', 'Зависит от проекта здания'],
+        ['Огнестойкость оболочки', 'EI 120 (2 часа, негорючая каменная вата)', 'Без класса / ППУ (горючий риск)', '2–3 часа (бетон/кирпич)'],
+        ['Диапазон температур', '-60 °C … +55 °C (ГОСТ 15150-69 УХЛ1)', '-20 °C … +40 °C (склонность к конденсату)', '-30 °C … +40 °C (нужен мощный HVAC)'],
+        ['Срок монтажа на площадке', '7–15 дней (подъём краном и подключение)', '10–20 дней', '180–270 дней (6–9 месяцев)'],
+        ['Объём заводских испытаний', '100 % предварительная наладка и высоковольтные исп.', 'Только частичная механическая сборка', '0 % (всё на стройплощадке)'],
+        ['Сейсмика и фундамент', '9 баллов MSK-64 / под винтовые сваи', '6 баллов (нужна ровная плита)', 'Глубокие котлованы и монолитная плита'],
+        ['Сертификация', 'IEC 62271, CE, EAC (ТР ТС 004/012/020), ISO', 'Часто без протоколов типовых испытаний', 'Только местные строительные допуски'],
       ],
       zh: [
         ['额定电压等级', '6 kV ~ 35 kV / 110 kV 模块化接口', '仅限 24 kV 以下（内部净空与绝缘间隙受限）', '10 kV ~ 220 kV'],
@@ -3227,6 +3256,7 @@ Key engineering highlights of Feichi E-House systems:
     },
     sec4Title: {
       en: '4. High-Value EPC Industrial Scenarios & Real-World Configuration Archetypes',
+      ru: '4. Типовые EPC-сценарии и практические конфигурации',
       zh: '4. 海外高客单价 EPC 典型工业场景选型与实装配置方案',
       ja: '4. 海外高付加価値EPC産業別代表的システム構成',
       es: '4. Escenarios Industriales EPC de Alto Valor y Arquetipos de Configuración',
@@ -3247,6 +3277,23 @@ Key engineering highlights of Feichi E-House systems:
           title: 'Heavy Chemical / Petrochemical Refining Plant Secondary Distribution',
           recommend: 'Corrosion-Proof Cor-Ten E-House with C5-M Marine Coating & Gas-Insulated Switchgear (GIS)',
           reason: 'Hermetically sealed SF6/Solid insulated RMU blocks aggressive sulfur dioxide and hydrogen sulfide atmospheric corrosion.',
+        },
+      ],
+      ru: [
+        {
+          title: 'Подстанция разреза на многолетнемерзлых грунтах (Сибирь, Норильск, Якутия)',
+          recommend: 'Арктический E-House 35/6 кВ Feichi (2×2500 кВА) с 150 мм PIR и выключателями на -60 °C',
+          reason: 'Устанавливается на тяжёлые стальные салазки поверх винтовых свай, противостоит пучению мерзлоты; два контура PTC-подогрева и телемеханика ГОСТ Р МЭК 60870-5-104.',
+        },
+        {
+          title: 'Солнечная электростанция 200 МВт в пустыне (Ближний Восток, Центральная Азия)',
+          recommend: 'Комплектный E-House 33 кВ с резервируемым HVAC и подпором воздуха',
+          reason: 'Лабиринтные фильтры IP55 не пропускают мелкую пыль, поддерживая внутри до 30 °C при 55 °C и сильном солнце.',
+        },
+        {
+          title: 'Вторичное распределение на крупном нефтехимическом комбинате',
+          recommend: 'Коррозионностойкий E-House из кортеновской стали с покрытием C5-M и КРУЭ (GIS)',
+          reason: 'Герметичное элегазовое/твёрдотельное исполнение защищает от сернистого газа и сероводорода, обеспечивая 30 лет без обслуживания.',
         },
       ],
       zh: [
@@ -3304,12 +3351,14 @@ Key engineering highlights of Feichi E-House systems:
     hasCalculator: 'sld',
     ctaTitle: {
       en: 'Download E-House Architectural CAD Layout & Request Custom Turnkey Proposal',
+      ru: 'Скачать CAD-планировки E-House и запросить индивидуальное предложение',
       zh: '获取 35kV/110kV E-House 预制舱全套建筑 CAD 平面图与交钥匙工程方案',
       ja: '35kV/110kV E-House CAD図面ダウンロードおよびターンキー提案請求',
       es: 'Descargar Planos CAD de Subestaciones Modulares E-House y Solicitar Propuesta Llave en Mano',
     },
     ctaDesc: {
       en: 'Feichi Modular EPC Engineering Division (Lead: Henry) provides full general arrangement drawings, single-line diagrams, foundation loading data, and customized technical specifications within 24 hours.',
+      ru: 'Отдел модульных EPC-решений Feichi (руководитель — Henry) предоставит общие виды, однолинейные схемы, нагрузки на фундамент и технические условия в течение 24 часов.',
       zh: '飞驰电气模块化 EPC 技术工程部（总工/外贸对接人：Henry）将在 24 小时内为您提供完整的舱体总布置图、电气单线图、基础荷载计算书与交钥匙报价方案。',
       ja: '飛馳電気モジュールEPCエンジニアリング部門が24時間以内に外形図、単線結線図、基礎荷重計算書を提出します。',
       es: 'El departamento técnico de EPC de Feichi entregará planos generales, diagramas unifilares y propuesta técnica y comercial en 24 horas.',
