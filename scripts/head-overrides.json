@@ -2266,5 +2266,9 @@
   "/ru/resources/dual-power-ats-and-fast-bus-transfer-bzt-system-guide": {
     "title": "АВР класса PC/CB и быстродействующее БАВР для ЦОД | Feichi",
     "description": "АВР PC и CB по IEC 60947-6-1, быстродействующее АВР шин < 100 мс (синфазное, захват фазы, по остаточному напряжению) и архитектура 2N для ЦОД и больниц."
+  },
+  "/ru/resources/transformer-dissolved-gas-analysis-dga-and-dielectric-health-guide": {
+    "title": "DGA трансформатора: газы, треугольник Дюваля | Feichi",
+    "description": "Как читать DGA масляного трансформатора: H2, CH4, C2H2, C2H4, CO, треугольник Дюваля PD/T1/T2/T3/D1/D2/DT и пределы IEEE C57.104 в ppm."
   }
 }
