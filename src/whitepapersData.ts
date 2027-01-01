@@ -544,9 +544,10 @@ Crucially, each high-voltage chamber is equipped with an independent pressure-re
     week: 3,
     slug: 'ccteg-psa-nitrogen-generation-and-coal-mine-safety-sizing-guide',
     category: 'mining',
-    categoryLabel: { en: 'Mining Safety & Hazardous Systems', zh: '工矿特种安全与制氮系统', ja: '鉱山安全・ガス防災', es: 'Sistemas Mineros y Seguridad' },
+    categoryLabel: { en: 'Mining Safety & Hazardous Systems', zh: '工矿特种安全与制氮系统', ja: '鉱山安全・ガス防災', es: 'Sistemas Mineros y Seguridad', ru: 'Горно-шахтное оборудование и безопасность' },
     title: {
       en: 'Feichi FC-N2 Mining Safety: PSA Nitrogen Generation Adsorption Cycle & Underground Oxygen Suppression Sizing Methodology',
+      ru: 'Система азотной безопасности Feichi FC-N2 для шахт: цикл адсорбции PSA и методика расчёта подачи азота для подавления горения в выработанном пространстве',
       zh: '飞驰电气 FC-N2 矿用安全技术：变压吸附（PSA）制氮循环与井下采空区注氮防灭火计算',
       ja: '飛馳電気 FC-N2 鉱山安全技術：PSA窒素発生装置の吸着サイクルと坑内採空区酸素抑制設計',
       es: 'Seguridad Minera Feichi FC-N2: Generación de Nitrógeno PSA y Metodología de Supresión de Oxígeno',
@@ -560,20 +561,23 @@ Crucially, each high-voltage chamber is equipped with an independent pressure-re
     },
     author: {
       en: 'Feichi Special Safety & Gas Separation Equipment Dept',
+      ru: 'Отдел специального защитного оборудования и газоразделения Feichi',
       zh: '飞驰电气特种安全与气体分离装备技术部',
       ja: '飛馳電気 特殊安全・ガス分離装置部門',
       es: 'Dpto. de Sistemas Especiales y Separación de Gases Feichi',
     },
     standards: 'MT/T 750 / AQ 1028 / GB 50215 / MA Certification',
-    readTime: { en: '15 Min Read', zh: '15 分钟深度阅读', ja: '所要時間：15分', es: '15 Min de Lectura' },
+    readTime: { en: '15 Min Read', zh: '15 分钟深度阅读', ja: '所要時間：15分', es: '15 Min de Lectura', ru: '15 мин чтения' },
     summary: {
       en: 'Mathematical derivation of goaf nitrogen inertization flow rates, Carbon Molecular Sieve (CMS) adsorption pressure kinetics, and underground explosion-proof skid-mounted integration.',
+      ru: 'Расчёт подачи азота для инертизации выработанного пространства, кинетика адсорбции на углеродном молекулярном сите (CMS) и рудничное взрывозащищённое исполнение на салазках.',
       zh: '系统解析煤矿采空区遗煤自燃的窒息防灭火注氮流量数学计算模型、碳分子筛（CMS）变压吸附动力学，以及井下防爆撬装制氮机组的集成配置。',
       ja: '炭鉱採空区における自然発火防止のための窒素注入計算モデル、カーボンモレキュラーシーブ（CMS）の吸着動特性、坑内防爆パッケージを解説。',
       es: 'Derivación matemática del flujo de inertización por nitrógeno en minería de carbón, cinética de tamiz molecular de carbono (CMS) y skid antiexplosión.',
     },
     sec1Title: {
       en: '1. Fundamentals of Underground Coal Fire Suppression by Nitrogen Inertization',
+      ru: '1. Основы подавления подземных пожаров в угольных шахтах азотной инертизацией',
       zh: '1. 采空区遗煤自燃的注氮惰化机理与临界氧气浓度控制',
       ja: '1. 窒素不活性化による坑内自然発火抑制メカニズム',
       es: '1. Fundamentos de Supresión de Fuego Subterráneo mediante Nitrógeno',
@@ -585,6 +589,12 @@ Injecting high-purity nitrogen (N2 purity ≥ 97%–99.5%) into the oxidization 
 1. Oxygen Dilution: Reduces the ambient oxygen volume fraction in the goaf below the spontaneous combustion critical threshold (typically < 7.0%–10.0%), cutting off the chemical oxidation chain.
 2. Gas Pressure Suppression: Pressurizes the goaf atmosphere, preventing fresh air leakage from the active working face.
 3. Convective Cooling: Continuous cryogenic gas expansion absorbs reaction heat, quenching thermal hotspots.`,
+      ru: `Самовозгорание угольных пластов в шахтах представляет серьёзную катастрофическую опасность. Когда разрушенный уголь в выработанном пространстве контактирует с воздухом, начинается низкотемпературное окисление. Если тепло реакции не отводится, температура превышает критический порог (60–80 °C) и возникает открытый пожар.
+
+Подача высокочистого азота (чистота N2 ≥ 97–99,5 %) в зону окисления выполняет три ключевые термодинамические функции:
+1. Разбавление кислорода: снижает объёмную долю кислорода в выработанном пространстве ниже критического порога самовозгорания (обычно < 7,0–10,0 %), разрывая цепную реакцию окисления.
+2. Подавление по давлению: повышает давление в выработанном пространстве, предотвращая подсос свежего воздуха с действующего забоя.
+3. Конвективное охлаждение: непрерывное расширение холодного газа поглощает тепло реакции и гасит тепловые очаги.`,
       zh: `煤矿采空区遗煤自燃是井下最重大的安全隐患之一。采空区碎煤在漏风供氧条件下发生低温氧化，热量积聚引发温度升高，一旦超过临界温度（60℃~80℃）便会诱发大面积自燃火灾并引发瓦斯爆炸。
 
 向采空区氧化带持续注入高纯度氮气（纯度 ≥ 97%~99.5%）具有三重防灭火机理：
@@ -596,6 +606,7 @@ Injecting high-purity nitrogen (N2 purity ≥ 97%–99.5%) into the oxidization 
     },
     sec2Title: {
       en: '2. Engineering Flow Rate Calculation Formula for Goaf Nitrogen Injection',
+      ru: '2. Инженерная формула расчёта расхода азота при инертизации выработанного пространства',
       zh: '2. 采空区防灭火注氮流量工程计算模型',
       ja: '2. 窒素注入流量の工学的計算式',
       es: '2. Fórmula de Cálculo de Flujo de Nitrógeno en Obra',
@@ -611,6 +622,16 @@ Where:
 • $C_1$: Target critical safety oxygen concentration in the goaf (specified as 7.0% for anthracite, 10.0% for bituminous coal, i.e., 0.07–0.10).
 • $C_N$: Nitrogen gas product purity delivered by the PSA generator (97.0% to 99.5% N2, which contains $1 - C_N$ residual oxygen, e.g., 2% O2 for 98% N2).
 • $K$: Reserve leakage coefficient to account for pipeline resistance and fissure dissipation ($K = 1.20 - 1.40$).`,
+      ru: `Согласно китайскому отраслевому стандарту MT/T 750 и Правилам безопасности угольных шахт, расчётный расход подачи азота $Q_N$ (м³/ч) определяется из баланса объёмов кислорода:
+
+$$Q_N = \\frac{Q_0 \\cdot (C_0 - C_1)}{C_1 - C_N} \\cdot K$$
+
+где:
+• $Q_0$: расход воздуха, проникающего в зону окисления выработанного пространства (м³/ч, обычно измеряется трассерным газом или по перепаду вентиляции, диапазон 100–800 м³/ч).
+• $C_0$: концентрация кислорода в поступающем воздухе (стандартный воздух 20,9 % или 0,209).
+• $C_1$: целевая предельная концентрация кислорода в выработанном пространстве (7,0 % для антрацита, 10,0 % для битуминозного угля, то есть 0,07–0,10).
+• $C_N$: чистота азота от генератора PSA (97,0–99,5 % N2, содержит $1 - C_N$ остаточного кислорода, например 2 % O2 при 98 % N2).
+• $K$: коэффициент запаса на утечки в трубопроводе и трещины ($K = 1.20 - 1.40$).`,
       zh: `依据国家标准《煤矿注氮防灭火技术规范》（MT/T 750）与《煤矿安全规程》，采空区设计注氮流量 $Q_N$（m³/h）采用氧气体积平衡方程精确计算：
 
 $$Q_N = \\frac{Q_0 \\cdot (C_0 - C_1)}{C_1 - C_N} \\cdot K$$
@@ -626,12 +647,14 @@ $$Q_N = \\frac{Q_0 \\cdot (C_0 - C_1)}{C_1 - C_N} \\cdot K$$
     },
     sec3Title: {
       en: '3. Technical Parameter Matrix: Feichi FC-N2 PSA Nitrogen Systems',
+      ru: '3. Матрица технических параметров: азотные системы Feichi FC-N2 PSA',
       zh: '3. 飞驰电气 FC-N2 系列变压吸附制氮装备技术规格矩阵',
       ja: '3. 飛馳電気 FC-N2 PSA窒素発生装置の主要技術仕様',
       es: '3. Matriz de Especificaciones Técnicas Feichi FC-N2 PSA',
     },
     tableHeaders: {
       en: ['System Model', 'Rated N2 Flow (Nm³/h)', 'N2 Purity (%)', 'Discharge Pressure (MPa)', 'Air Compressor Power (kW)', 'Installation Mode'],
+      ru: ['Модель', 'Расход N2 (Нм³/ч)', 'Чистота N2 (%)', 'Давление на выходе (МПа)', 'Мощность компрессора (кВт)', 'Способ установки'],
       zh: ['设备型号代号', '额定产氮量 (Nm³/h)', '氮气纯度 (%)', '输出排气压力 (MPa)', '配套空压机功率 (kW)', '部署与防爆形式'],
       ja: ['型式コード', '定格窒素流量 (Nm³/h)', '窒素純度 (%)', '吐出圧力 (MPa)', '圧縮機電力 (kW)', '設置形態'],
       es: ['Modelo', 'Caudal N2 (Nm³/h)', 'Pureza N2 (%)', 'Presión (MPa)', 'Potencia Compresor (kW)', 'Tipo de Instalación'],
@@ -642,6 +665,12 @@ $$Q_N = \\frac{Q_0 \\cdot (C_0 - C_1)}{C_1 - C_N} \\cdot K$$
         ['DT-600 / Dual Column', '600 Nm³/h', '98.0% – 99.5%', '0.7 – 0.8 MPa', '132 kW', 'Surface Permanent Station or Mobile Trailer'],
         ['DT-1000 / High Capacity', '1,000 Nm³/h', '98.0% – 99.0%', '0.8 – 1.0 MPa', '220 kW', 'Surface Central Inertization Plant'],
         ['DT-1500 / Heavy Duty', '1,500 Nm³/h', '97.0% – 98.5%', '0.8 – 1.2 MPa', '315 kW', 'Extra-Large Gassy Mine Dedicated Station'],
+      ],
+      ru: [
+        ['DT-300 / рудничные салазки', '300 Нм³/ч', '97,0 % – 99,5 %', '0,6 – 0,8 МПа', '75 кВт (с частотным приводом)', 'Подземные салазки Ex d I Mb'],
+        ['DT-600 / двухколонный', '600 Нм³/ч', '98,0 % – 99,5 %', '0,7 – 0,8 МПа', '132 кВт', 'Стационарная станция на поверхности или мобильный прицеп'],
+        ['DT-1000 / высокой производительности', '1 000 Нм³/ч', '98,0 % – 99,0 %', '0,8 – 1,0 МПа', '220 кВт', 'Центральная поверхностная станция инертизации'],
+        ['DT-1500 / тяжёлый класс', '1 500 Нм³/ч', '97,0 % – 98,5 %', '0,8 – 1,2 МПа', '315 кВт', 'Отдельная станция для крупных газообильных шахт'],
       ],
       zh: [
         ['DT-300 / 井下撬装型', '300 Nm³/h', '97.0% ～ 99.5%', '0.6 ～ 0.8 MPa', '75 kW (变频双螺杆)', '井下防爆型 (Ex d I Mb 矿用隔爆)'],
@@ -662,6 +691,7 @@ $$Q_N = \\frac{Q_0 \\cdot (C_0 - C_1)}{C_1 - C_N} \\cdot K$$
     },
     sec4Title: {
       en: '4. CMS Adsorption Cycle & Real-time Oxygen Telemetry Integration',
+      ru: '4. Цикл адсорбции CMS и интеграция с онлайн-телеметрией кислорода',
       zh: '4. 碳分子筛（CMS）吸附时序与井下氧气在线遥测系统',
       ja: '4. CMS吸着サイクルと坑内酸素濃度遠隔監視システム',
       es: '4. Ciclo de Adsorción CMS y Telemetría de Oxígeno en Tiempo Real',
@@ -677,6 +707,18 @@ $$Q_N = \\frac{Q_0 \\cdot (C_0 - C_1)}{C_1 - C_N} \\cdot K$$
           title: 'Underground Safety Telemetry Interface',
           recommend: 'Integration: Zirconia O2 Sensor + Modbus RS485 / Industrial Ethernet',
           reason: 'Triggers automatic nitrogen flow boosting if goaf oxygen rises above 7.0%, syncing with mine SCADA safety systems.',
+        },
+      ],
+      ru: [
+        {
+          title: 'Цикл короткоцикловой безнагревной адсорбции (две колонны A/B)',
+          recommend: 'Последовательность: адсорбция (60 с) → выравнивание давления (3 с) → десорбция и сброс (55 с)',
+          reason: 'Обеспечивает непрерывную подачу газа с регенерацией молекулярного сита и минимальными потерями воздуха.',
+        },
+        {
+          title: 'Интерфейс рудничной телеметрии безопасности',
+          recommend: 'Интеграция: циркониевый датчик O2 + Modbus RS485 / промышленный Ethernet',
+          reason: 'Автоматически увеличивает расход азота, если кислород в выработанном пространстве превышает 7,0 %, в связке с SCADA шахты.',
         },
       ],
       zh: [
@@ -719,12 +761,14 @@ $$Q_N = \\frac{Q_0 \\cdot (C_0 - C_1)}{C_1 - C_N} \\cdot K$$
     hasCalculator: 'nitrogen',
     ctaTitle: {
       en: 'Request Feichi FC-N2 Mining Safety Nitrogen Engineering Dossier',
+      ru: 'Запросить инженерное досье на шахтную азотную систему Feichi FC-N2',
       zh: '获取飞驰电气 FC-N2 系列注氮防灭火工程技术方案与煤安（MA）认证资料',
       ja: '飛馳電気 FC-N2 鉱山安全窒素システム技術資料・MA認証のお問い合わせ',
       es: 'Solicitar Expediente Técnico de Generación de Nitrógeno Feichi FC-N2',
     },
     ctaDesc: {
       en: 'Contact Technical Director Henry at Feichi for comprehensive flow sizing, piping friction loss calculations, and underground explosion-proof skid layout.',
+      ru: 'Свяжитесь с техническим директором Henry в Feichi для расчёта расхода, потерь давления в трубопроводе и компоновки подземных взрывозащищённых салазок.',
       zh: '联系飞驰电气项目负责人 Henry，获取采空区注氮阻力计算书、井下机房布置 CAD 图与成套报价单。',
       ja: '担当のHenryまでご連絡いただければ、流量計算書および坑内配置CAD図面を24時間以内に提供します。',
       es: 'Contacte al Ing. Henry para obtener cálculos de dimensionamiento, pérdidas de carga y planos CAD de equipos mineros.',
