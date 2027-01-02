@@ -38,7 +38,7 @@ export const RESOURCE_LOCALES: Record<string, string[]> = {
   'sf6-free-clean-air-and-solid-insulated-switchgear-engineering-guide': ['en', 'ru'],
   'sf6-free-solid-air-insulated-ring-main-unit-rmu-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'smart-vacuum-recloser-and-overhead-distribution-automation-guide': ['en', 'ru'],
-  'svg-statcom-high-voltage-reactive-power-compensation-guide': ['en', 'es', 'ja', 'zh'],
+  'svg-statcom-high-voltage-reactive-power-compensation-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'transformer-dissolved-gas-analysis-dga-and-dielectric-health-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'underground-coal-mine-flameproof-substation-kbsgzy-guide': ['en', 'es', 'ja', 'ru', 'zh'],
   'utility-scale-solar-pv-and-bess-1500v-mv-skid-substation-guide': ['en', 'ru'],
