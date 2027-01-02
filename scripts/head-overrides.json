@@ -2290,5 +2290,9 @@
   "/ru/resources/svg-statcom-high-voltage-reactive-power-compensation-guide": {
     "title": "SVG / STATCOM 6–35 кВ: каскадный H-bridge, отклик <5 мс | Feichi",
     "description": "STATCOM 6–35 кВ: CHB без повышающего трансформатора, ±1–100 Mvar, отклик <5 мс, фильтр 2–25 гармоник, КПД ≥98,8 %, −50 °C УХЛ1, IEC 61850 / ГОСТ 104."
+  },
+  "/zh/resources/mining-explosion-proof-mobile-substation-and-underground-distribution-guide": {
+    "title": "矿用隔爆移动变电站与井下配电系统设计指南 | Feichi",
+    "description": "矿用隔爆移动变电站与井下配电系统：6/10kV 进线、隔爆外壳、选择性漏电保护与长距离电缆电压损失计算。"
   }
 }
