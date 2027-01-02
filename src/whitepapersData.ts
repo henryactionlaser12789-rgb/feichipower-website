@@ -3698,12 +3698,14 @@ Key Feichi Solid Insulated RMU (SIS) Mechanical & Electrical Specifications:
     category: 'standards',
     categoryLabel: {
       en: 'Power Quality & Grid Stability (SVG / STATCOM / СТАТКОМ)',
+      ru: 'Качество электроэнергии и устойчивость сети (SVG / STATCOM / СТАТКОМ)',
       zh: '高压动态无功补偿与电网稳定 (SVG / STATCOM / СТАТКОМ)',
       ja: '電力品質・動的無効電力補償 (SVG / STATCOM)',
       es: 'Calidad de Energía y Compensación Reactiva (SVG / STATCOM)',
     },
     title: {
       en: '6kV–35kV High-Voltage Static Var Generator (SVG / STATCOM / СТАТКОМ / УКРМ): Cascaded H-Bridge Architecture, Sub-5ms Transient Response & Grid Compliance for Renewable Wind/Solar & Mining Metallurgy (IEEE 519 / ГОСТ 32144)',
+      ru: 'Статический генератор реактивной мощности (SVG / STATCOM / СТАТКОМ) 6–35 кВ: каскадная архитектура H-bridge, быстродействие < 5 мс и соответствие сетям IEEE 519 / ГОСТ 32144 для ВИЭ и горной металлургии',
       zh: '6kV–35kV 高压动态无功补偿装置（SVG / STATCOM / СТАТКОМ / УКРМ）：级联 H 桥架构、5ms 瞬态极速响应与大型新能源/矿山冶金电网合规工程指南',
       ja: '6kV〜35kV 高圧静止型無効電力発生装置（SVG / STATCOM）：カスケードHブリッジ構成・5ms超高速応答およびメガソーラー・風力・鉱山グリッド連系ガイド',
       es: 'Generadores Estáticos de Reactiva (SVG / STATCOM / СТАТКОМ) de 6kV–35kV: Arquitectura en Cascada H-Bridge, Respuesta Sub-5ms y Cumplimiento de Red para Minería y Renovables',
@@ -3717,6 +3719,7 @@ Key Feichi Solid Insulated RMU (SIS) Mechanical & Electrical Specifications:
     },
     author: {
       en: 'Feichi Power Quality & Grid Stability Engineering Dept (Lead: Henry)',
+      ru: 'Отдел качества электроэнергии и устойчивости сети Feichi (руководитель: Henry)',
       zh: '飞驰电气电能质量与电网稳定工程部（总工/外贸对接人：Henry）',
       ja: '飛馳電気 電力品質・系統連系技術部門（担当：Henry）',
       es: 'Departamento Técnico de Calidad de Energía Feichi (Lead: Henry)',
@@ -3730,12 +3733,14 @@ Key Feichi Solid Insulated RMU (SIS) Mechanical & Electrical Specifications:
     },
     summary: {
       en: 'Engineering design guide for 6kV, 10kV, 24kV, and 35kV chain-circuit cascaded H-bridge Static Var Generators (SVG / STATCOM / СТАТКОМ). Covers direct high-voltage grid connection without step-up transformers, continuous bi-directional (inductive to capacitive) reactive power regulation, sub-5ms dynamic response, active harmonic filtering up to the 25th harmonic, sub-zero Siberian containerization (-50°C УХЛ1), and dual IEC 61850 / GOST MEK 104 SCADA telemetry for utility renewables and heavy mining loads.',
+      ru: 'Техническое руководство по высоковольтным статическим генераторам реактивной мощности (SVG / STATCOM / СТАТКОМ) 6, 10, 24 и 35 кВ на каскадных мостах H-bridge: прямое подключение к сети без повышающих трансформаторов, непрерывное двунаправленное регулирование, отклик < 5 мс, активная фильтрация до 25-й гармоники, северное контейнерное исполнение (−50 °C УХЛ1) и телемеханика IEC 61850 / ГОСТ Р МЭК 60870-5-104.',
       zh: '系统拆解 6kV、10kV、24kV 及 35kV 级联 H 桥链式高压动态无功补偿装置（SVG / STATCOM / СТАТКОМ）的工程设计体系。涵盖无升压变压器直接高压并网、感性至容性连续平滑无级调节、<5ms 瞬态全响应时间、2~25 次谐波深度动态抑制、西伯利亚极寒集装箱舱体集成（-50°C УХЛ1）以及 IEC 61850 / 俄网 МЭК 104 远动监控，彻底解决海外新能源电站高低穿脱网与大型矿山电弧炉电网闪变痛点。',
       ja: '6kV〜35kV連系カスケードHブリッジ型SVG/STATCOMの技術設計書。昇圧変圧器なしでの直接高圧連系、遅れ〜進み連続無段階補償、5ms未満の高速過渡応答、25次までの高調波能動抑制、シベリア極寒コンテナ仕様（-50℃）を詳解。',
       es: 'Guía técnica integral para STATCOM / SVG de 6kV a 35kV con topología en puente H cascada. Regulación continua bidireccional (inductiva/capacitiva), tiempo de respuesta <5ms, mitigación activa de armónicos hasta el 25º orden y operación en contenedor ártico a -50°C.',
     },
     sec1Title: {
       en: '1. Topology & Operational Principle: Cascaded H-Bridge Chain Circuit vs Legacy SVC (TCR/FC)',
+      ru: '1. Топология и принцип работы: каскадный мост H-bridge (CHB) против устаревших SVC (TCR/FC)',
       zh: '1. 架构拓扑与工作原理：级联 H 桥链式拓扑 vs 传统晶闸管 SVC（TCR+FC）',
       ja: '1. 回路トポロジーと動作原理：カスケードHブリッジ方式 vs 従来型SVC（TCR+FC）',
       es: '1. Topología y Principio Operativo: Circuito en Cascada H-Bridge vs SVC Tradicional (TCR/FC)',
@@ -3747,6 +3752,12 @@ Feichi SVG systems utilize a modular chain-circuit cascaded H-bridge (CHB) topol
 • Direct High-Voltage Grid Coupling: Multiple single-phase power units (each containing an IGBT H-bridge and DC-link capacitor bank) are connected in series per phase. This enables direct connection to 6kV, 10kV, 24kV, or 35kV medium-voltage buses without bulky, lossy step-up coupling transformers.
 • Multilevel Phase-Shifted PWM Synthesis: By synthesizing step voltages from tens of cascaded power cells, the output waveform achieves pure sinusoidal quality ($THD_u < 1.0\%$), eliminating bulky LC passive output filters.
 • Voltage-Source Inverter (VSI) Dynamic Compensation: By controlling the amplitude and phase angle of the SVG output voltage relative to the grid voltage, the device instantaneously generates capacitive reactive current (when $U_{svg} > U_{grid}$) or absorbs inductive reactive current (when $U_{svg} < U_{grid}$) with continuous, step-less power factor correction ($\\cos\\varphi \\ge 0.98$).`,
+      ru: `Современные сети с высокой долей солнечной и ветровой генерации и тяжёлыми динамическими нагрузками (дуговые печи, шахтные подъёмы, прокатные станы) требуют сверхбыстрой динамической компенсации реактивной мощности. Статические генераторы реактивной мощности (SVG), известные в мире как STATCOM (Static Synchronous Compensator), — третье поколение технологий регулирования реактивной мощности.
+
+Системы SVG Feichi построены по модульной каскадной схеме H-bridge (CHB):
+• Прямое подключение к высокому напряжению: несколько однофазных силовых модулей (в каждом — IGBT H-мост и звено постоянного тока с конденсаторами) соединены последовательно в каждой фазе. Это позволяет подключаться напрямую к шинам 6, 10, 24 или 35 кВ без громоздких и потерьных повышающих трансформаторов.
+• Многоуровневая синусоидальная ШИМ со сдвигом по фазе: суммируя ступенчатые напряжения десятков ячеек, выходная форма волны получается практически синусоидальной ($THD_u < 1.0\%$) без громоздких пассивных LC-фильтров.
+• Динамическая компенсация от источника напряжения (VSI): управляя амплитудой и фазой выходного напряжения SVG относительно напряжения сети, устройство мгновенно генерирует ёмкостный реактивный ток (при $U_{svg} > U_{grid}$) или потребляет индуктивный (при $U_{svg} < U_{grid}$), обеспечивая непрерывную бесступенчатую коррекцию коэффициента мощности ($\\cos\\varphi \\ge 0.98$).`,
       zh: `随着高比例风电、光伏等新能源并网以及大型冲击性负荷（如矿山提升机、轧钢机、电弧炉）的普及，电网对毫秒级动态无功支撑与谐波治理提出了苛刻要求。静止同步无功发生器（SVG，国际通称 STATCOM）是继传统电容器组（FC）和晶闸管控制电抗器（SVC）之后的第三代电能质量治理技术。
 
 飞驰电气高压 SVG 采用成熟可靠的链式级联 H 桥（Cascaded H-Bridge, CHB）拓扑架构：
@@ -3758,6 +3769,7 @@ Feichi SVG systems utilize a modular chain-circuit cascaded H-bridge (CHB) topol
     },
     sec2Title: {
       en: '2. International Benchmarking (ABB PCS 6000, Siemens SVC PLUS, TGOOD): Ultra-Fast Response, N+1 Redundancy & Cold-Climate Containerization',
+      ru: '2. Международный бенчмаркинг (ABB PCS 6000, Siemens SVC PLUS, TGOOD): быстродействие, резервирование N+1 и северное контейнерное исполнение',
       zh: '2. 对标国际巨头（ABB PCS 6000、西门子 SVC PLUS 与特锐德 TGOOD）：极速响应、N+1 单元冗余与极寒集装箱化',
       ja: '2. グローバル先進基準ベンチマーク：超高速過渡応答・N+1冗長化バイパス・極寒コンテナ統合',
       es: '2. Benchmark con Gigantes Globales (ABB, Siemens, TGOOD): Respuesta Ultrarrápida, Redundancia N+1 y Contenedor Ártico',
@@ -3775,6 +3787,18 @@ Key Feichi High-Voltage SVG (STATCOM) Electrical Specifications:
 4. Harmonic Mitigation: 2nd through 25th harmonic active filtering (THD compliant with IEEE 519-2022)
 5. Efficiency at Full Load: $\\ge 98.8\%$ (Low switching losses with optimized IGBT driving)
 6. Communication & SCADA: Native IEC 61850 (GOOSE/MMS), GOST R MEK 60870-5-104, Modbus TCP`,
+      ru: `Сравнение с ведущими производителями силовой электроники (ABB PCS 6000 STATCOM, Siemens Energy SVC PLUS MMC, модульные SVG TGOOD):
+• Динамический отклик менее 5 мс: традиционный тиристорный SVC регулирует угол управления за 20–40 мс (1–2 периода сети), тогда как SVG Feichi выполняет полную переходную компенсацию за $\\le 5\,\\text{ms}$, эффективно подавляя фликер напряжения ($\\Delta U$) от дуги печи или порывов ветра.
+• Интеллектуальный электронный байпас N+1: каждый силовой модуль имеет быстрый тиристорный байпас. При отказе любого IGBT или конденсатора неисправный модуль шунтируется электронно за $< 1\,\\text{ms}$ без отключения высоковольтной системы. SVG автоматически снижает мощность или продолжает компенсацию без падения.
+• Арктическое наружное контейнерное E-House (−50 °C, УХЛ1): теплоизолированные ISO-укрытия с резервируемым контуром охлаждения (тепловые трубы/вода), PTC-подогревом и покрытием C5-M. Полное соответствие ГОСТ 32144-2013 и ГОСТ Р 58087-2018.
+
+Основные электрические параметры высоковольтного SVG (STATCOM) Feichi:
+1. Класс напряжения: 6 / 10 / 24 / 35 кВ (допуск сети от ±10 % до ±20 %)
+2. Диапазон мощности: от ±1,0 Mvar до ±100 Mvar (модульный многостоечный массив)
+3. Полное время отклика: $t_{resp} \\le 5\,\\text{ms}$ (ступенчатый отклик тока $\\le 1\,\\text{ms}$)
+4. Подавление гармоник: активная фильтрация со 2-й по 25-ю (соответствие IEEE 519-2022)
+5. КПД при полной нагрузке: $\\ge 98.8\%$ (низкие потери переключения при оптимизированном управлении IGBT)
+6. Связь и SCADA: нативные IEC 61850 (GOOSE/MMS), ГОСТ Р МЭК 60870-5-104, Modbus TCP`,
       zh: `全面对标国际顶级电能质量巨头（ABB PCS 6000 STATCOM、西门子能源 SVC PLUS 模块化多电平装置以及特锐德 TGOOD 模块化集装箱 SVG）：
 • 毫秒级极速动态响应（$t_{resp} \\le 5\,\\text{ms}$）：传统晶闸管 SVC 依靠调节触发角，响应时间通常需 20~40ms（1~2 个工频周期）；飞驰电气 SVG 采用全控型 IGBT 结合双 DSP+FPGA 全数字控制系统，全响应时间控制在 5ms 以内（瞬态电流阶跃响应 $< 1\,\\text{ms}$），彻底平抑电弧炉引弧瞬间或风机突变引起的母线闪变与电压跌落。
 • 智能 N+1 功率单元微秒级旁路：每个功率单元内置高速晶闸管旁路电子开关。当任一单元发生过温、IGBT 击穿或电容故障时，控制系统在 $< 1\,\\text{ms}$ 内触发硬件短路旁路，系统不跳闸不停机，自动重构平衡三相输出电压矢量，确保持续不间断供电。
@@ -3792,12 +3816,14 @@ Key Feichi High-Voltage SVG (STATCOM) Electrical Specifications:
     },
     sec3Title: {
       en: '3. Technical Comparison Matrix: Feichi Chain SVG (STATCOM) vs Traditional Thyristor SVC (TCR+FC) vs Passive Capacitor Bank (УКРМ)',
+      ru: '3. Матрица сравнения: цепной SVG Feichi (STATCOM), тиристорный SVC (TCR+FC) и батарея конденсаторов (УКРМ)',
       zh: '3. 技术参数与性能指标对照表：飞驰高压链式 SVG vs 传统晶闸管 SVC vs 传统固定电容器组 (УКРМ)',
       ja: '3. 性能対比表：飛馳高圧チェーン式SVG vs 従来型SVC（TCR+FC） vs 固定コンデンサ盤（UKRM）',
       es: '3. Matriz Comparativa Técnica: SVG/STATCOM Feichi vs SVC de Tiristores vs Banco de Condensadores (УКРМ)',
     },
     tableHeaders: {
       en: ['Performance Parameter', 'Feichi High-Voltage SVG (STATCOM)', 'Traditional Thyristor SVC (TCR + FC)', 'Fixed Capacitor Bank (УКРМ / MSC)'],
+      ru: ['Показатель', 'Высоковольтный SVG Feichi (STATCOM)', 'Традиционный тиристорный SVC (TCR + FC)', 'Батарея фиксированных конденсаторов (УКРМ / MSC)'],
       zh: ['核心技术指标', '飞驰电气高压链式 SVG (STATCOM)', '传统晶闸管控制静止无功补偿器 (SVC / TCR+FC)', '传统固定电容器投切柜 (УКРМ / MSC)'],
       ja: ['主要性能項目', '飛馳高圧チェーン式 SVG (STATCOM)', '従来型サイリスタ式 SVC (TCR+FC)', '固定コンデンサバンク (UKRM)'],
       es: ['Parámetro Técnico', 'Feichi SVG / STATCOM de Alta Tensión', 'SVC Tradicional con Tiristores (TCR+FC)', 'Banco Fijo de Condensadores (УКРМ)'],
@@ -3812,6 +3838,16 @@ Key Feichi High-Voltage SVG (STATCOM) Electrical Specifications:
         ['Footprint & Land Area', 'Compact modular container (100% baseline footprint)', 'Large outdoor yard (Requires 250%–400% land area for reactors)', 'Medium footprint (150% baseline)'],
         ['Sub-Zero Climate Adaptation', '-50°C to +55°C (ГОСТ 15150-69 УХЛ1 container ready)', '-25°C limit (Outdoor reactors suffer insulation cracking in cold)', '-30°C limit (Capacitor dielectric freezing breakdown)'],
         ['Operation & Maintenance', 'Modular hot-plug cells, zero oil/gas maintenance', 'High maintenance on outdoor cooling water and reactor bushings', 'Frequent fuse replacements & contactor pitting repairs'],
+      ],
+      ru: [
+        ['Принцип работы', 'IGBT-инвертор напряжения (каскадная схема CHB)', 'Тиристорный управляемый реактор + фиксированные конденсаторы', 'Конденсаторы, коммутируемые контакторами'],
+        ['Время динамического отклика', '< 5 мс (компенсация в реальном времени, внутри периода)', '20–40 мс (1–2 периода сети)', '1000–10 000 мс (медленная механическая ступень)'],
+        ['Характеристика реактивного выхода', 'Источник тока: линейный выход даже при низком напряжении ($I_{out} = I_{max}$)', 'Импедансный выход: реактивная мощность падает квадратично ($Q \\propto U^2$)', 'Импедансный выход: мощность обваливается при просадке напряжения'],
+        ['Гармоники', 'Активное подавление 2–25-й гармоник; THDu < 1,5 %', 'Сам генерирует мощные низкочастотные гармоники (нужны большие фильтры)', 'Склонность к резонансу и риску разрыва конденсаторов'],
+        ['Низковольтная поддержка (LVRT)', 'Высокая: при 20 % напряжения сети инжектирует 1,1× номинального ёмкостного тока', 'Слабая: выход падает при тяжёлых авариях сети', 'Отсутствует: немедленное отключение'],
+        ['Площадь и фундамент', 'Компактный модульный контейнер (100 % базы)', 'Большая открытая площадка (250–400 % площади под реакторами)', 'Средняя площадь (150 % базы)'],
+        ['Работа в морозе', '−50…+55 °C (контейнер по ГОСТ 15150-69 УХЛ1)', 'Предел −25 °C (реакторы на улице трескаются)', 'Предел −30 °C (замерзание диэлектрика)'],
+        ['Обслуживание', 'Модульные ячейки с горячей заменой, без масла и газа', 'Сложное обслуживание водяного охлаждения и вводов реакторов', 'Частая замена предохранителей и контактов'],
       ],
       zh: [
         ['工作机理与拓扑', '高压全控型 IGBT 电压源逆变器（链式级联 CHB）', '半控型晶闸管控制电抗器 + 固定电容器支路 (TCR+FC)', '交流接触器/复合开关投切电力电容器组 (MSC)'],
@@ -3846,6 +3882,7 @@ Key Feichi High-Voltage SVG (STATCOM) Electrical Specifications:
     },
     sec4Title: {
       en: '4. Critical Industrial Scenarios & Real-World Grid Stabilization Case Studies',
+      ru: '4. Ключевые промышленные сценарии и практические кейсы стабилизации сети',
       zh: '4. 典型工业与电网应用场景选型及实装配置案例',
       ja: '4. 代表的産業シナリオと系統安定化実装ソリューション',
       es: '4. Escenarios Industriales Críticos y Casos de Estudio de Estabilización de Red',
@@ -3871,6 +3908,28 @@ Key Feichi High-Voltage SVG (STATCOM) Electrical Specifications:
           title: 'Remote Siberian Oilfield Pumping Substations (GOST 32144-2013 / MEK 104 Telemetry)',
           recommend: 'Feichi E-House 6kV / ±5 Mvar SVG with Integrated IEC 60870-5-104 SCADA Gateway',
           reason: 'Provides automated power factor correction ($\\cos\\varphi \\ge 0.98$) and remote telemetry integration with central Rosseti / Gazprom power dispatch.',
+        },
+      ],
+      ru: [
+        {
+          title: 'Гибридная ветро-солнечная электростанция 200 МВт в Центральной Азии (Казахстан), соответствие LVRT',
+          recommend: 'Контейнерный SVG Feichi 35 кВ / ±40 Mvar с поддержкой LVRT < 5 мс',
+          reason: 'При просадке напряжения сети до 20 % быстро инжектирует реактивную мощность, удерживая напряжение в точке присоединения (PCC) и выполняя требования национального сетевого кодекса.',
+        },
+        {
+          title: 'Шахтные подъёмные машины и шаровые мельницы глубоких рудников Сибири (Норильск, Кузбасс, −50 °C)',
+          recommend: 'Арктический SVG Feichi 10 кВ / ±15 Mvar на салазках с изоляцией 150 мм и двумя контурами PTC-подогрева',
+          reason: 'Устраняет сильный фликер и несимметрию при пуске мощных двигателей, надёжно работая в условиях вечной мерзлоты.',
+        },
+        {
+          title: 'Дуговая сталеплавильная печь (EAF) и прокатный стан (фильтрация гармоник и фликера)',
+          recommend: 'Динамический SVG Feichi 10 кВ / ±30 Mvar с активной фильтрацией 2–25-й гармоник',
+          reason: 'Подавляет мгновенные броски реактивной мощности при плавлении шихты, снижая фликер напряжения более чем на 70 % и повышая производительность печи на 8–12 %.',
+        },
+        {
+          title: 'Удалённые нефтепромысловые подстанции Сибири (ГОСТ 32144-2013 / телемеханика МЭК 104)',
+          recommend: 'E-House SVG Feichi 6 кВ / ±5 Mvar со встроенным шлюзом IEC 60870-5-104',
+          reason: 'Обеспечивает автоматическую коррекцию коэффициента мощности ($\\cos\\varphi \\ge 0.98$) и удалённую телеметрию в центральную диспетчерскую.',
         },
       ],
       zh: [
@@ -3943,12 +4002,14 @@ Key Feichi High-Voltage SVG (STATCOM) Electrical Specifications:
     hasCalculator: 'sld',
     ctaTitle: {
       en: 'Download High-Voltage SVG Technical Specification & Request Power Quality Calculation Sheet',
+      ru: 'Скачать технические характеристики высоковольтного SVG и запросить расчёт качества электроэнергии',
       zh: '获取高压 SVG 动态无功补偿装置全套技术协议、系统图纸与电能质量计算书',
       ja: '高圧SVG技術仕様書ダウンロードおよび電力品質補償計算書の請求',
       es: 'Descargar Especificación Técnica de STATCOM/SVG y Solicitar Cálculo de Calidad de Energía',
     },
     ctaDesc: {
       en: 'Feichi Power Quality Engineering Team (Lead: Henry) provides harmonic simulation (IEEE 519), sizing calculations, single-line diagrams, and turnkey commercial proposals within 24 hours.',
+      ru: 'Отдел качества электроэнергии Feichi (руководитель — Henry) выполнит моделирование гармоник (IEEE 519), расчёт мощности, однолинейные схемы и коммерческое предложение в течение 24 часов.',
       zh: '飞驰电气电能质量技术工程部（总工/外贸对接人：Henry）将在 24 小时内为您提供完整的谐波仿真计算书（IEEE 519 / GOST 32144）、单线系统图、集装箱布置图与交钥匙报价。',
       ja: '飛馳電気電力品質エンジニアリング部門が24時間以内に高調波シミュレーション計算書、単線結線図、コンテナ外形図を提出します。',
       es: 'El departamento técnico de calidad de energía de Feichi entregará simulaciones de armónicos, diagramas unifilares y propuesta técnica y comercial en 24 horas.',

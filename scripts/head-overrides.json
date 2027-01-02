@@ -2286,5 +2286,9 @@
   "/ru/resources/sf6-free-solid-air-insulated-ring-main-unit-rmu-guide": {
     "title": "RMU без SF6: твёрдая изоляция SIS и сухой воздух | Feichi",
     "description": "Кольцевые пункты без элегаза: GWP=0, IAC AFLR 20 кА/1 с, −50…−60 °C по ГОСТ УХЛ1, IP67, 12–40,5 кВ, соответствие EU F-Gas 2024/573."
+  },
+  "/ru/resources/svg-statcom-high-voltage-reactive-power-compensation-guide": {
+    "title": "SVG / STATCOM 6–35 кВ: каскадный H-bridge, отклик <5 мс | Feichi",
+    "description": "STATCOM 6–35 кВ: CHB без повышающего трансформатора, ±1–100 Mvar, отклик <5 мс, фильтр 2–25 гармоник, КПД ≥98,8 %, −50 °C УХЛ1, IEC 61850 / ГОСТ 104."
   }
 }
