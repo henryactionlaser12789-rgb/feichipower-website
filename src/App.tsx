@@ -8297,7 +8297,7 @@ function CasesPage({ locale }: { locale: Locale }) {
   );
 }
 
-function WhitepaperKnowledgeHub({ locale, initialSlug, titleAs = 'h1' }: { locale: Locale; initialSlug?: string; titleAs?: 'h1' | 'h2' }) {
+function WhitepaperKnowledgeHub({ locale, initialSlug, titleAs = 'h1', reader = true }: { locale: Locale; initialSlug?: string; titleAs?: 'h1' | 'h2'; reader?: boolean }) {
   const HeadingTag = titleAs;
   const [selectedId, setSelectedId] = useState<string>(() => {
     const initial = initialSlug ? whitepapersList.find((p) => p.slug === initialSlug) : null;
@@ -8472,6 +8472,7 @@ function WhitepaperKnowledgeHub({ locale, initialSlug, titleAs = 'h1' }: { local
       </div>
 
       {/* Active Detailed Whitepaper Reader Container */}
+      {reader && (
       <article id="active-whitepaper-reader" className="whitepaper-container" style={{ background: 'var(--panel)', border: '1px solid var(--border)', borderRadius: '12px', padding: 'clamp(20px, 4vw, 40px)', marginTop: '20px' }}>
         <header className="whitepaper-header" style={{ borderBottom: '1px solid var(--border)', paddingBottom: '24px', marginBottom: '32px' }}>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', alignItems: 'center', marginBottom: '12px' }}>
@@ -8833,6 +8834,8 @@ function WhitepaperKnowledgeHub({ locale, initialSlug, titleAs = 'h1' }: { local
           </div>
         </div>
       </article>
+      )}
+
     </div>
   );
 }
@@ -8961,7 +8964,7 @@ function ResourcesPage({ locale }: { locale: Locale }) {
             />
 
             {/* 12-Week Interactive Engineering Knowledge Hub */}
-            <WhitepaperKnowledgeHub locale={locale} titleAs="h2" />
+            <WhitepaperKnowledgeHub locale={locale} titleAs="h2" reader={false} />
 
             <div style={{ marginTop: '60px' }}>
               <SectionTitle
