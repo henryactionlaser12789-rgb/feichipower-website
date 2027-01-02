@@ -9348,6 +9348,21 @@ const RFQ_SUBMIT_ERROR: Record<string, string> = {
   es: 'El envío automático falló. Use el botón de correo o WhatsApp abajo: su solicitud ya está preparada en el cuadro de vista previa.',
 };
 
+/** Optional document requests a buyer can tick; values stay in English so sales always reads a canonical list. */
+const DOC_REQUESTS: { key: string; label: Record<string, string> }[] = [
+  { key: 'GA drawings', label: { en: 'GA drawings', zh: '总图 / 外形图 GA', ru: 'Габаритные чертежи', es: 'Planos GA', ja: '外形図 (GA)' } },
+  { key: 'Single line diagram (SLD)', label: { en: 'Single line diagram (SLD)', zh: '一次系统单线图 SLD', ru: 'Однолинейная схема SLD', es: 'Esquema unifilar (SLD)', ja: '単線結線図 (SLD)' } },
+  { key: 'Type test reports', label: { en: 'Type test reports', zh: '型式试验报告', ru: 'Протоколы типовых испытаний', es: 'Informes de ensayos de tipo', ja: '形式試験報告書' } },
+  { key: 'Datasheet', label: { en: 'Datasheet', zh: '技术数据表 Datasheet', ru: 'Опросный лист / Datasheet', es: 'Ficha técnica (Datasheet)', ja: 'データシート' } },
+];
+const DOCS_HEADING: Record<string, string> = {
+  en: 'Documents to include with the quotation (optional)',
+  zh: '希望随报价一起提供的资料（可选）',
+  ru: 'Документы к коммерческому предложению (необязательно)',
+  es: 'Documentos que desea recibir con la cotización (opcional)',
+  ja: 'お見積りに添付する資料（任意）',
+};
+
 function InstantEngineeringInquiryGateway({ locale, defaultEquipment }: { locale: Locale; defaultEquipment?: string }) {
   const t = gatewayI18n[locale] || gatewayI18n.en;
   const [company, setCompany] = useState('');
@@ -9357,6 +9372,8 @@ function InstantEngineeringInquiryGateway({ locale, defaultEquipment }: { locale
   const [voltage, setVoltage] = useState('110kV / 35kV');
   const [location, setLocation] = useState('');
   const [notes, setNotes] = useState('');
+  const [docs, setDocs] = useState<string[]>([]);
+  const toggleDoc = (k: string) => setDocs((prev) => (prev.includes(k) ? prev.filter((x) => x !== k) : [...prev, k]));
   const [copied, setCopied] = useState(false);
   const [ticket, setTicket] = useState<string | null>(null);
   const [sending, setSending] = useState(false);
@@ -9372,6 +9389,7 @@ Voltage & Capacity: ${voltage}
 Project Location & Schedule: ${location || 'N/A'}
 Technical Specifications & Custom Demands:
 ${notes || 'Standard IEC / GOST Compliant configuration.'}
+Documents requested: ${docs.length ? docs.join(', ') : 'N/A'}
 --------------------------------------------------
 Generated at: ${new Date().toISOString().split('T')[0]}
 Direct Engineer Contact: Henry (henry@feichipower.com | +86 155 6620 6930)`;
@@ -9412,6 +9430,7 @@ Direct Engineer Contact: Henry (henry@feichipower.com | +86 155 6620 6930)`;
       'Voltage & capacity': voltage,
       'Project location': location || 'N/A',
       'Technical requirements': notes || 'Standard IEC / GOST compliant configuration.',
+      'Documents requested': docs.length ? docs.join(', ') : 'n/a',
       'Page URL': typeof window !== 'undefined' ? window.location.href : '',
       Locale: locale,
       Referrer: referrer,
@@ -9555,6 +9574,29 @@ Direct Engineer Contact: Henry (henry@feichipower.com | +86 155 6620 6930)`;
               placeholder="e.g. Altitude 2200m, Ambient temperature -45°C ~ +40°C, IEC 62271 & GOST compliant, dual redundant protection."
               style={{ width: '100%', padding: '10px 14px', background: '#040810', border: '1px solid #1e293b', borderRadius: '4px', color: '#fff', fontSize: '14px', resize: 'vertical' }}
             />
+          </div>
+
+          <div style={{ marginBottom: '24px' }}>
+            <div style={{ color: '#cbd5e1', fontSize: '13px', fontWeight: 700, marginBottom: '8px' }}>
+              {DOCS_HEADING[locale] || DOCS_HEADING.en}
+            </div>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
+              {DOC_REQUESTS.map((d) => {
+                const on = docs.includes(d.key);
+                return (
+                  <button
+                    type="button"
+                    key={d.key}
+                    aria-pressed={on}
+                    onClick={() => toggleDoc(d.key)}
+                    style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', padding: '8px 12px', borderRadius: '4px', border: on ? '1px solid #00e5ff' : '1px solid #1e293b', background: on ? 'rgba(0,229,255,0.12)' : '#040810', color: on ? '#00e5ff' : '#cbd5e1', fontSize: '13px', cursor: 'pointer' }}
+                  >
+                    <span aria-hidden="true">{on ? '✓' : '+'}</span>
+                    {d.label[locale] || d.label.en}
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
           <div style={{ background: '#040810', border: '1px solid #1e293b', borderRadius: '4px', padding: '14px', marginBottom: '24px' }}>
