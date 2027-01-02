@@ -9392,10 +9392,18 @@ Direct Engineer Contact: Henry (henry@feichipower.com | +86 155 6620 6930)`;
     setSubmitError(null);
     setSending(true);
     const newTicket = `FC-RFQ-${new Date().getFullYear()}-${Math.floor(100000 + Math.random() * 900000)}`;
+    // Reply-To: only when the buyer typed a real e-mail, so sales can hit Reply directly.
+    const replyTo = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact.trim()) ? contact.trim() : undefined;
+    // First-touch attribution helpers (UTM + external referrer), cheap and privacy-friendly.
+    const qs = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
+    const utm = qs ? ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content']
+      .map((k) => qs.get(k)).filter(Boolean).join(' / ') : '';
+    const referrer = typeof document !== 'undefined' && document.referrer ? document.referrer : 'direct';
     const payload = {
       _subject: `[Engineering RFQ] ${equipment} - ${company || 'Global Project'} (${newTicket})`,
       _template: 'table',
       _captcha: 'false',
+      ...(replyTo ? { _replyto: replyTo } : {}),
       'Ticket ID': newTicket,
       Company: company,
       'Contact person': name,
@@ -9406,6 +9414,8 @@ Direct Engineer Contact: Henry (henry@feichipower.com | +86 155 6620 6930)`;
       'Technical requirements': notes || 'Standard IEC / GOST compliant configuration.',
       'Page URL': typeof window !== 'undefined' ? window.location.href : '',
       Locale: locale,
+      Referrer: referrer,
+      UTM: utm || 'n/a',
     };
     const controller = new AbortController();
     const timeoutId = setTimeout(() => controller.abort(), 75000);
