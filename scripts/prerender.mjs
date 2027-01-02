@@ -211,6 +211,48 @@ function upsertProperty(html, property, content) {
   return html.replace('</head>', `    ${tag}\n  </head>`);
 }
 
+/** 读取本地图片像素尺寸：WebP / PNG / JPEG；读不到返回 null（跳过该图，不影响其它标签）。 */
+function readImageDims(buf) {
+  try {
+    if (buf.length > 30 && buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP') {
+      const type = buf.toString('ascii', 12, 16);
+      if (type === 'VP8X') return [1 + buf.readUIntLE(24, 3), 1 + buf.readUIntLE(27, 3)];
+      if (type === 'VP8 ') return [buf.readUInt16LE(26) & 0x3fff, buf.readUInt16LE(28) & 0x3fff];
+      if (type === 'VP8L') { const b = buf.readUInt32LE(21); return [(b & 0x3fff) + 1, ((b >> 14) & 0x3fff) + 1]; }
+      return null;
+    }
+    if (buf.length > 24 && buf.toString('ascii', 1, 4) === 'PNG') return [buf.readUInt32BE(16), buf.readUInt32BE(20)];
+    if (buf.length > 4 && buf[0] === 0xff && buf[1] === 0xd8) {
+      let i = 2;
+      while (i + 9 < buf.length) {
+        if (buf[i] !== 0xff) { i++; continue; }
+        const marker = buf[i + 1];
+        const len = buf.readUInt16BE(i + 2);
+        if (marker >= 0xc0 && marker <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(marker)) {
+          return [buf.readUInt16BE(i + 7), buf.readUInt16BE(i + 5)];
+        }
+        i += 2 + len;
+      }
+    }
+  } catch { /* ignore */ }
+  return null;
+}
+
+/** 给缺少 width/height 的 <img> 补上真实像素尺寸，减少图片加载时的布局偏移。 */
+function withImageDimensions(html) {
+  return html.replace(/<img\b[^>]*>/g, (tag) => {
+    if (/\swidth="/.test(tag) && /\sheight="/.test(tag)) return tag;
+    const m = tag.match(/\ssrc="(\/[^"]+)"/);
+    if (!m) return tag;
+    const rel = m[1].split('?')[0].replace(/^\/+/, '');
+    const file = path.join(distDir, rel);
+    if (!fs.existsSync(file)) return tag;
+    const dims = readImageDims(fs.readFileSync(file));
+    if (!dims || !dims[0] || !dims[1]) return tag;
+    return tag.replace(/\s*\/?>$/, (end) => ` width="${dims[0]}" height="${dims[1]}"${end}`);
+  });
+}
+
 async function main() {
   const template = fs.readFileSync(path.join(distDir, 'index.html'), 'utf8');
   const paths = readPaths();
@@ -278,7 +320,7 @@ async function main() {
           head.jsonLd = [buildFallbackLd(pathname, head, content, locale, allPaths)];
         }
         const alternates = ov?.hreflang || alternatesFor(pathname, allPaths);
-        const html = buildHtml(template, { pathname, locale, content, head, alternates });
+        const html = withImageDimensions(buildHtml(template, { pathname, locale, content, head, alternates }));
         const outPath = path.join(distDir, ...pathname.split('/').filter(Boolean), 'index.html');
         fs.mkdirSync(path.dirname(outPath), { recursive: true });
         fs.writeFileSync(outPath, html, 'utf8');
