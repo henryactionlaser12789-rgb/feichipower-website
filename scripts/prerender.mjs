@@ -158,6 +158,7 @@ function buildHtml(template, { pathname, locale, content, head, alternates }) {
   for (const [lang, url] of Object.entries(alternates || {})) {
     links += `    <link rel="alternate" hreflang="${escAttr(lang)}" href="${escAttr(url)}" />\n`;
   }
+  links += '    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />\n    <link rel="dns-prefetch" href="https://www.googletagmanager.com" />\n';
   html = html.replace('</head>', `${links}  </head>`);
 
   // Open Graph / Twitter share cards (per-page title, description, canonical URL)
